@@ -1,0 +1,21 @@
+# Compila o app de iPhone sem assinatura e põe na página de versões.
+name: App de iPhone
+on:
+  push: { branches: [main] }
+  workflow_dispatch:
+permissions: { contents: write }
+concurrency: { group: app, cancel-in-progress: true }
+jobs:
+  app:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: brew list ffmpeg >/dev/null 2>&1 || brew install ffmpeg
+      - run: node ferramentas/iphone.js jogo
+      - run: |
+          A=Payload/Eldaria.app; mkdir -p $A
+          xcrun -sdk iphoneos swiftc -O -parse-as-library -target arm64-apple-ios15.0 iphone/Main.swift -o $A/Eldaria
+          cp iphone/Info.plist $A/; plutil -convert binary1 $A/Info.plist; cp jogo/icone180.png $A/; cp -r jogo $A/jogo
+          zip -qry Eldaria_iPhone.ipa Payload
+      - run: gh release create v23 Eldaria_iPhone.ipa --title "Eldária 23" --notes "App de iPhone sem assinatura" || gh release upload v23 Eldaria_iPhone.ipa --clobber
+        env: { GH_TOKEN: '${{ github.token }}' }
