@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="reino.eldaria" android:versionCode="15" android:versionName="14.1">
+  <uses-sdk android:minSdkVersion="26" android:targetSdkVersion="34"/>
+  <!-- internet só para "Jogar com amigos"; o jogo inteiro está dentro do aplicativo -->
+  <uses-permission android:name="android.permission.INTERNET"/>
+  <uses-permission android:name="android.permission.VIBRATE"/>
+  <uses-feature android:glEsVersion="0x00030000" android:required="true"/>
+  <application android:label="Eldária" android:icon="@mipmap/icone" android:theme="@style/Tela" android:hardwareAccelerated="true" android:largeHeap="true" android:allowBackup="true" android:appCategory="game" android:usesCleartextTraffic="false">
+    <activity android:name=".Jogo" android:exported="true" android:screenOrientation="sensorLandscape" android:launchMode="singleTask" android:configChanges="orientation|screenSize|smallestScreenSize|screenLayout|keyboard|keyboardHidden|navigation|uiMode|density">
+      <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+    </activity>
+  </application>
+</manifest>

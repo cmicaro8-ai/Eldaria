@@ -1,0 +1,61 @@
+ELDÁRIA · MORADORES E INTELIGÊNCIA ARTIFICIAL
+
+O QUE MUDOU PARA QUEM JOGA
+São 1.023 pessoas em 24 vilas e nas estradas, mais 523 animais. Cada pessoa tem nome, idade, casa,
+ofício, família, amigos, rivais, 21 traços de personalidade, 16 emoções, 12 necessidades, dinheiro,
+bolsa, memória e opinião sobre você. Todas são adultas. Quem morre fica morto; com o tempo, alguém
+novo ocupa a vaga.
+  Rotina     acordam, trabalham, almoçam, compram, conversam, bebem na taverna e dormem em casa.
+  Ofícios    lavrador colhe, pedreiro conserta prédio quebrado, curandeiro trata ferido, guarda
+             patrulha, carroceiro leva mercadoria de uma vila a outra.
+  Reação     diante do mesmo susto, um foge, outro chama o guarda, outro trava, outro luta.
+  Combate    moradores usam as mesmas regras que você: guarda, postura, membros, sangramento, rendição.
+  Lei        crime precisa de testemunha. O guarda que viu vem falar: pague, aceite a cela, negue ou lute.
+  Memória    quem você salvou ou feriu lembra. A lembrança enfraquece e vira boato para os outros.
+  Economia   os preços sobem quando falta mercadoria. Você compra e vende nas bancas.
+  Missões    nascem do que acontece: falta de comida, ferido, obra parada, carta, covil, escolta, treino.
+  Ataques    bandidos saem de covis que ainda existem no mapa e atacam vilas. A vila se defende.
+
+TECLAS NOVAS
+E             falar com alguém          1 a 6   escolher a resposta
+O             diário: missões, vilas, amizades e notícias
+F8            painel de testes dos moradores
+Em Pausa há opções de balões de fala, vozes e qualidade automática dos moradores.
+
+PAINEL DE TESTES (F8)
+Mira em uma pessoa e mostra o que ela sente, quer e lembra. Provoca briga, assalto, evacuação, crime e
+multidão; mostra caminhos, campo de visão, objetivos e colisões; mede o tempo de cada parte.
+
+COMO FUNCIONA POR DENTRO (js/npc)
+dados       ofícios, traços, leis, preços, frequências: os números a ajustar ficam aqui
+mente       identidade, personalidade, emoções, necessidades, memória, relações, avaliação de ameaça
+decide      utilidade (o que mais importa agora), árvores de comportamento e planejador por objetivos
+mundo       relógio, agenda central, níveis de simulação, sentidos, emergências, rotina
+navega      caminhos por ladrilhos, montados aos poucos; escadas, portas, desvio de perigo
+sociedade   economia, lei, boatos, missões, viagens, ataques, conversas
+luta        ponte com as regras de combate já existentes; tática de grupo
+corpo       quem ganha corpo completo, poses, olhar, expressão do rosto
+multidao    pessoas desenhadas em lote, para muita gente ao mesmo tempo
+casa        camas de casal, esteiras; troca a cama que ninguém alcança
+sequela     membro perdido, curativo, perna de pau
+falas, som, tela   textos em português, falas em japonês, passos, balões, diário, painel
+dados/falas_jp.js  frases gravadas e seus equivalentes em português. Ver AUDIO-JP.md.
+liga        junta tudo ao jogo, grava e carrega
+Cérebro e corpo são separados: mente, decide, mundo e sociedade rodam sem navegador e sem 3D.
+
+NÍVEIS DE SIMULAÇÃO
+0 perto      corpo completo, decide várias vezes por segundo de jogo, desvia de pessoas
+1 médio      corpo ou lote, decide menos
+2 longe      lote, decide pouco
+3 fora       sem desenho; anda e trabalha por contas de tempo, mas a vida continua
+A troca tem folga nos limites para não piscar. Até 20 moradores lutam com corpo completo.
+O tempo gasto por quadro tem teto; o que não couber fica para o quadro seguinte.
+
+GRAVAÇÃO
+Guardada no navegador a cada 25 s (cerca de 0,3 MB no começo, 0,9 MB depois de um mês de jogo).
+Guarda só o que mudou em cada pessoa. Pausa > Mundo > Reconstruir o mundo traz todos de volta.
+
+O QUE JÁ FUNCIONA
+Moradores   tudo o que está acima.
+Amigos      js/rede/amigos.js: o anfitrião simula os moradores e manda posição e pose de quem está perto.
+Não há modelo de linguagem: as falas vêm de textos escritos e da situação de cada pessoa.

@@ -1,0 +1,256 @@
+ELDÁRIA 23
+
+COMO ABRIR
+1. Clique com o botão direito no ZIP e escolha "Extrair tudo".
+2. Entre na pasta Eldaria e abra o index.html no Chrome ou no Edge.
+Não precisa de internet, servidor nem instalação. Deixe todos os arquivos juntos na pasta.
+No celular (Android e iPhone), veja CELULAR.txt.
+
+CONTROLES
+W A S D       andar
+Mouse         olhar (o mouse trava ao entrar; Esc solta)
+Shift         correr, nadar rápido, voar rápido
+Espaço        pular; de novo no ar, segundo pulo; segure para planar
+Q             dash, no chão ou no ar
+F             voar e pousar (só no F)
+Q (voando)    descer no voo; na água, mergulhar
+Alt (segurar) perto de uma parede, escalar; solte para largar
+E             falar, ler, abrir portas, erguer objetos
+1 a 6         escolher a resposta na conversa (ou W/S e E)
+U             painel do aventureiro: nível, missões da guilda e relíquias
+O             diário: missões, vilas, amizades e notícias
+F8            painel de testes dos moradores
+G ou clique   arremessar o que está erguido
+
+COMBATE COM A KATANA
+O jogo começa com a katana na cintura. Todas as teclas abaixo mudam em Pausa.
+\             sacar e guardar (guardada, você luta com os punhos)
+Botão esq.    segure: emenda cinco cortes sozinho; o quinto derruba. Um clique dá um corte só
+Espaço + ataque  segurando os dois, a sequência termina lançando o inimigo para o alto
+No ar + ataque   corte de queda, que racha o chão
+Botão dir.    defender; no instante do golpe, apara e deixa o inimigo aberto
+Combo inimigo Preso num combo, clique o botão direito no ritmo dos golpes, um clique por golpe, na hora em que ele chega.
+              Cada acerto defende aquele golpe e gasta mais vigor que a defesa comum. Três seguidos quebram o combo.
+              Quanto maior o seu nível, mais erro de ritmo é perdoado. Clicar sem parar não funciona
+Q + direção   dash; dois seguidos, depois recarrega. O corpo continua olhando para a frente: para trás é um salto de costas.
+              Caído no chão, Q levanta rolando
+E (toque)     Passo Relâmpago: some e reaparece em zigue-zague até o inimigo à frente (alcança 22 m) e já corta.
+              Sem inimigo, leva você 14 m para onde estiver andando. Recarga de 3 s
+E (segurar)   Impulso carregado: segure, mire e solte. Vai para onde a câmera aponta, inclusive para o céu, para baixo e para os lados.
+              Carrega até 5 s: 14 m com um toque, 160 m no máximo.
+              Arranca pedras e torrões do chão conforme a carga: poucas num toque, dezenas com a carga cheia. O terreno em si fica inteiro.
+              Levanta poeira, deixa rastro e estoura a barreira do som. Pedra que acerta um inimigo machuca
+              Com um inimigo na mira ou travado (Tab), vai direto nele, dá o golpe e para. Não atravessa.
+              Com força, ele rompe a defesa do inimigo na hora. Fraco, fere e derruba; carregado, corta. Quem tem nível muito maior que o seu ainda segura um impulso fraco.
+              Olhando para os seus pés, vira um pisão. Apanhar durante a carga cancela
+Clique rápido Quanto mais rápido você clica, mais rápida e forte a espada fica. O nível conta junto:
+              nível 1 clicando sem parar vale o mesmo que nível 10 só segurando. Clicando mais que todos juntos,
+              você vence até um grupo e acerta todos em volta
+Nível         de 1 a 10, em Pausa > Combate. Já vem no máximo, com todas as magias no máximo
+E (aparece "Executar")  execução, com o inimigo de guarda quebrada ou quase sem vida, de perto.
+              Câmera lenta e de perto, com quatro finais sorteados. Clique, Espaço ou Enter pulam a cena.
+              Com "violência reduzida" ligada, a cena é curta e vista de longe
+1 a 4 são formas da espada. Aperte a mesma tecla de novo durante a forma para emendar a segunda.
+1             Meia-lua de Brasa; de novo: Anel do Meio-Dia
+2             Coluna Ascendente; de novo: Roda do Poente
+3             Chuva de Cortes; de novo: Passos da Miragem, que atravessa o inimigo
+4             Sol Partido; de novo: Dança dos Doze Sóis. Cada uma gasta 40 de Fluxo (barra azul)
+Z X C         magias dos três primeiros espaços (V B N, os outros três)
+Tab           travar a mira no inimigo, no chão ou voando; Tab de novo solta; segure para passar ao próximo
+5             infusão de fogo; segure com o Fluxo cheio para a Ressonância
+R             finta, durante um ataque; fora dele, segure para recuperar mana
+6 (segurar)   estancar a hemorragia
+L             trocar de arma
+J             invocar um inimigo; segure para trocar o tipo
+\ (segurar)   alternar para o cajado
+Barras ao lado dos lutadores: é a postura. Quando a do inimigo acaba, a guarda quebra.
+Dois golpes ao mesmo tempo podem abrir um debate de lâminas: clique sem parar. Quem perde leva o corte final.
+Quem está apanhando não ataca, não conjura e não foge até o combo do outro acabar. Vale para você e para eles.
+Membro perdido sangra até a morte: segure 6. Depois da morte você volta em 5 s, inteiro.
+
+LUTA NO CÉU
+Voando, a espada funciona como no chão: \ saca, botão esquerdo corta, botão direito defende, 1 a 4 são as formas.
+Com um inimigo na mira ou travado, o corte avança até ele, a até 24 m.
+A, D ou S + Q esquiva para o lado ou para trás. Dois toques rápidos no Q também esquivam. Q sozinho e seguro desce.
+Magias de arremesso perseguem o alvo travado ou o que estiver na mira. As dos inimigos também perseguem você, mas fazem curva aberta:
+esquive ou mude de direção quando estiverem perto. Voar reto não basta.
+Bordas vermelhas: um golpe ou magia está chegando, e o lado mais vermelho é o lado de onde vem. Desliga em Pausa > Combate.
+Lâmina ou magia que passa raspando faz um zunido rápido do lado em que passou.
+No celular, a espada continua nos botões durante o voo, e há um botão só para descer.
+
+ILHA DOS GUARDIÕES (PvP no céu)
+Fica no alto, a oeste de Valtherion: losango azul no mapa e triângulo azul na bússola. Aperte F e voe até lá.
+São cinco Guardiões, com 420 a 900 de vida. Eles voam, um pouco mais devagar que você, dão rasantes de espada,
+pousam, lutam no chão e seguem você até a terra. Até três lutam ao mesmo tempo.
+Usam as mesmas magias de ataque que você e pagam a mesma mana, mas a barra deles é menor (700 a 1000; a sua tem 1500).
+Por isso a Aniquilação Celestial, que pede 1500, não cabe na mana deles.
+Afaste-se bastante para eles desistirem. Vencidos, voltam depois de 40 minutos de jogo ou ao reconstruir o mundo.
+
+FERIDAS E DOR
+A magia abre a ferida onde passou: espada mágica corta, lança fura, bola abre um buraco queimado, que pode varar o corpo.
+Quem sobrevive geme, leva a mão ao ferimento e recua. Quase morto, larga a arma, ajoelha e pede misericórdia.
+Pedaços de prédio e árvores que caem machucam, derrubam ou matam quem estiver embaixo, inclusive você.
+
+CASTELO DE NOXARATH (a décima masmorra)
+Fica no extremo sul, no Império Demoníaco. São sete etapas: portões, quartel, arsenal, capela, salão dos generais, torre e trono.
+Cada andar tem gente mais forte que o de baixo, e a escada só abre quando o andar é vencido.
+O que você já venceu fica salvo, e vencer um andar devolve parte da vida e da mana.
+No alto está o Rei Demônio Noxarath, com três fases. Quem o derrota ganha a espada Presa da Noite.
+Quando ele cai, volta como criatura, na forma verdadeira. Essa segunda luta dá a Coroa de Noxarath.
+Pausa > Sua armadura e Sua espada trocam o equipamento. Você começa com a Armadura do Sol Partido:
+ela fecha cortes, segura parte da magia e solta você quando um grupo prende o seu corpo. Ela se gasta na luta.
+O castelo é uma estrutura de verdade: paredes, lajes e teto param as magias e quebram conforme a força do ataque.
+O estrago fica até você reconstruir o mundo.
+Difícil demais? Em Pausa, escolha "Sim, mais fracos" nos inimigos do reino.
+
+NOVIDADES DA VERSÃO 23
+Ribeira        vila nova na margem leste da capital, dos dois lados do Rio Aldren: enseada, cais de pedra, bastiões redondos,
+               pontes com torres, doca de madeira com carga, barranco de estacas com escada. Saia pelo portão leste da capital.
+Castelo do rio de frente para a água, sobre um cais de arcos: portão com grade e hera, torres de vários tipos, pátio dos canhões.
+               Dá para entrar no salão da escadaria, no salão de banquetes e na adega.
+Taverna        dois andares mobiliados, com quarto de hóspedes. A escada sobe de verdade.
+Casas          16 casas novas, cada uma com planta, telhado e enfeite próprios, espalhadas pela capital e pelas vilas.
+Luz            tochas e velas clareiam as paredes dos salões; de manhã e no fim da tarde há bruma no vale do rio.
+Império        os guardas do castelo do demônio, desde o portão, são mais fortes que as criaturas da floresta.
+
+NOVIDADES DA VERSÃO 22
+Monstros       goblins, orcs, trolls, esqueletos, mortos-vivos, golens, vampiros e demônios agora lutam como os espadachins:
+               combo, guarda, aparo, dash, disputa de lâminas e perda de membros. Cada um com a sua arma: katana, cutelo,
+               machado, espadão, lança, foice, arco, clava. Dois novos: o Oni espadachim e o Lanceiro infernal
+Feras          garra e presa também travam na sua lâmina. Clique rápido para vencer a disputa; quem perde fica aberto
+               Pelo, escama, contorno e feridas que aparecem conforme elas apanham
+Relevo         serras, vales, paredões e torres de pedra no lugar das planícies. O mapa pintado acompanha
+Valtherion     quarteirões de casas coladas, alcácer com torres altas, segunda muralha, cais com barcos e armazéns
+Masmorras      cada entrada tem fachada própria e um facho de luz que se vê de longe
+Quem já jogava recomeça na Vila dos Campos, porque o mapa mudou de novo. Teclas e opções continuam como estavam.
+
+O CONTINENTE DE ELDORIA
+Sete regiões, com criaturas cada vez mais fortes:
+Campos de Lúmen (1 a 10)          sua vila, fazendas, rios e a primeira masmorra
+Reino de Valdoria (10 a 30)       Valtherion, a capital de doze distritos, no centro do mapa
+Territórios dos Aventureiros (25 a 45)  floresta profunda, desfiladeiro e postos de fronteira
+Reino de Arkandor (40 a 60)       o porto Maré Dourada, Ferrobrasa, Astralis e a gelada Frostheim
+Terras Selvagens (55 a 75)        pântano venenoso, montanhas e o Vulcão Carmesim
+Floresta das Sombras (70 a 90)    vilas vazias e o começo do escuro
+Império Demoníaco (85 a 100)      o céu fica vermelho conforme você chega perto
+Você pode ir a qualquer lugar desde o começo, mas o jogo avisa quando a terra está muito acima do seu nível.
+
+AVENTUREIRO
+Derrotar criaturas, vencer masmorras e entregar missões dá experiência. Cada nível deixa você mais forte contra criaturas.
+Placas de madeira marcam os serviços das cidades. Chegue perto e aperte E:
+Guilda        missões de caça, masmorra, chefe e exploração. Reputação e prova de combate levam do posto F ao SSS
+Hospital      cura tudo por moedas            Banco      guarda moedas, que rendem um pouco por dia
+Academia      aula que dá experiência         Templo     bênção de 8 minutos para os seus golpes
+Forja         reforça a lâmina, até 5 vezes   Arena      três ondas com prêmio
+Carruagem     viagem a lugares já visitados   Beco       relíquias de origem duvidosa
+Relíquias: 24 ao todo. Cada chefe guarda uma. Aperte U e escolha até três para usar.
+Esse nível de aventureiro é separado do nível de luta de Pausa > Combate, que continua valendo contra pessoas.
+
+CRIATURAS E MASMORRAS
+Mais de cinquenta espécies, de gosmas a dragões. Círculo no chão avisa o golpe: saia antes de ele encher.
+Dez masmorras, com três a cinco andares: grades, alavancas, chaves, runas, espinhos, lava, salas secretas e chefe no fim.
+Chefe com escudo azul está protegido por cristais: quebre os cristais. Na metade da vida, todo chefe muda de comportamento.
+Se você cair lá dentro, volta na porta e os andares vencidos continuam vencidos.
+Nove chefes do mundo ficam em lugares fixos e voltam depois de 25 minutos de jogo.
+De tempos em tempos acontece alguma coisa: invasão de vila, festival com fogos, wyvern errante, Lua de Sangue.
+Neve, nevasca, chuva, neblina do pântano e cinzas mudam conforme a região.
+
+SEGREDOS
+Há vários escondidos pelo continente, e este arquivo não estraga a surpresa. Converse na Academia para ganhar pistas.
+
+RECONSTRUIR O MUNDO
+Pausa > Mundo > Reconstruir o mundo (clique duas vezes). Prédios, terreno, plantas, inimigos
+vencidos e o seu corpo voltam ao começo. Magias e opções continuam como estavam.
+
+MORADORES
+Cada pessoa do reino tem casa, ofício, família, humor e memória, e vive o dia dela sem você.
+Converse, negocie, aceite missões. Crime com testemunha traz o guarda. Quem morre fica morto.
+Explicação completa em MORADORES.txt; testes, medições e limites em RELATORIO-MORADORES.txt.
+
+INIMIGOS NO REINO
+Bandidos, falsos cobradores, salteadores, desertores, cavaleiros e cultistas ocupam 84 lugares fora
+das cidades. Quanto mais longe de Valtherion, mais fortes. Losangos vermelhos no mapa marcam os que
+você já encontrou; os claros estão em paz. Vencer um lugar devolve parte da vida e da mana, e ele
+fica vazio por 40 minutos de jogo. Afaste-se para fazê-los desistir.
+Se cair, você volta no povoado visitado mais próximo. O Obelisco da Restauração, na capital,
+devolve membros, armadura e espada.
+Em Pausa > Combate marcial: inimigos sim, mais fracos ou não.
+
+Para treinar: Pausa > Modo de testes. F9 abre o painel com espadachins, duelos e armaduras.
+
+MAGIA DE FOGO (24 magias, 6 equipadas por vez) - 6 espaços, em Z X C V B N
+K             grimório: ver, filtrar e trocar as seis magias
+Z a N         conjurar a magia do espaço; nas de carga, segure e solte (com o cajado, 1 a 6 também servem)
+Botão esq.    com o cajado, conjura a magia escolhida
+Botão dir. ou Backspace  cancelar sem gastar mana, ou desfazer a magia escolhida que ainda está no mundo
+R (segurar)   recuperar mana (parado no chão)
+O custo de mana sobe com o nível da carga. A Aniquilação Celestial gasta a barra inteira (1500): a bola negra se forma,
+desce devagar, despenca como um meteoro e abre um poço até o fundo da terra.
+No meio de uma carga, a tecla do Passo das Brasas, do Escudo, do Espelho ou do Sopro toma a
+vez na hora. Em Pausa > Vozes e volumes há a opção "Com o cajado, a tecla da magia já conjura".
+Novas: Maré Escarlate (C), uma onda gigante de fogo que varre o campo; Estrela Rubra (V), uma rocha em brasa que cai do céu;
+Fenda Vulcânica (B), uma fileira de jorros de lava. A Aniquilação Celestial, o Arsenal e o Julgamento Solar estão no grimório (K).
+Com o Escudo, o Espelho ou a Égide segurados, nada atinge você, de lado nenhum, até quebrarem ou você soltar.
+Quem está segurando a barreira também não consegue atacar.
+Defesas são paredes: espada, magia e corpo do inimigo não passam enquanto elas aguentarem. Segure a tecla para
+mantê-las de pé, gastando mana. Elas racham com o que recebem, e magia forte racha mais. Resistência:
+Espelho 80, Escudo 170, Muralha 240 a 680, Égide 900, Santuário 3200. O Espelho devolve a magia para quem lançou.
+Magias de área: com um inimigo na linha da mira, caem nele, e não atrás.
+Defesa perfeita: erga o Escudo ou o Espelho no instante do golpe.
+Égide: toque de novo para soltar a onda.   Fênix: depois que ela nasce, clique para atacar.
+Vórtice: continua seguindo a mira enquanto estiver escolhido.   Selo: até três no chão.
+
+MODO DE TESTES
+Em Pausa > Modo de testes. Leva ao Campo de Provas com torretas. F9 abre o painel: ataques,
+alvos, aliados, efeitos, evolução simulada, medições, colisores e cenário. Ao sair, tudo volta.
+
+Cada poder é declarado em japonês pelo próprio personagem.
+Obelisco da Restauração: na praça da capital. Toque nele (E) para refazer o reino inteiro.
+Campo de Provas: fora da muralha oeste da capital. Muros de cada material e bonecos; tudo
+se refaz sozinho.
+Tocar o obelisco e restaurar o reino também zera a espera de todas as magias.
+Em Pausa > Magia: cinemática completa, rápida ou desligada, tremor, clarões e partículas.
+Em Pausa > Vozes e volumes: escolha a voz das invocações e ajuste a dublagem, efeitos,
+moradores, ambiente, legenda e câmera calma. Em Pausa > Moradores, ligue ou desligue as falas.
+Veja AUDIO-JP.md para conferir os sons e a cobertura de diálogos.
+
+OUTROS
+M             mapa
+T             avançar uma hora
+H             esconder a interface
+Roda          distância da câmera
+
+SE FICAR LENTO
+A qualidade se ajusta sozinha. Se mesmo assim travar, veja se a "aceleração de hardware"
+está ligada em Configurações > Sistema do navegador. Em Pausa dá para escolher a qualidade
+e marcar "Mostrar fps".
+
+CRÉDITOS (de uso livre; CC0 quando não indicado)
+Herói e inimigos em estilo anime: corpo, roupa e cabelos das amostras do VRoid (pixiv, CC0)
+Moradores, animais, móveis, plantas e peças: Quaternius
+Movimentos de luta: Universal Animation Library 1 e 2, edição Standard (Quaternius, CC0)
+Katana, armaduras, efeitos, sangue e golpes de katana: criados para este jogo
+Gato: Vuena
+Texturas: Poly Haven e Quaternius, repintadas para este jogo
+Áudio da versão 13: gravações GameAudioGDC (Sonniss) e OpenGameArt (CC0), mixadas para este jogo.
+Vozes em japonês geradas com modelos do AivisHub (licença ACML 1.0).
+Detalhes em AUDIO-JP.md e audio/CREDITOS.txt.
+Letras japonesas: Noto Serif CJK (Google/Adobe, licença OFL)
+Motor 3D: three.js (licença MIT)
+
+CORTES E MUTILAÇÃO
+A katana corta onde a lâmina passa. Aponte a câmera para baixo para cortar pernas, reto para o tronco,
+para cima para pescoço e cabeça. Parte sem armadura abre na hora; com armadura, quebre a peça antes.
+Para diminuir ou desligar o sangue, use a opção de violência no menu de pausa.
+
+JOGAR COM AMIGOS
+Cada um abre o próprio index.html, com a mesma versão do jogo. Até 4 pessoas.
+1. Quem vai receber abre Pausa > Jogar com amigos > Convidar amigo e manda o código.
+2. O amigo escolhe Entrar com convite, cola o código, gera a resposta e manda de volta.
+3. Quem convidou cola a resposta e aperta Conectar. Um convite para cada amigo.
+Se estiverem na mesma rede, é só isso. Se estiverem em casas diferentes, os dois marcam antes "Amigo em
+outra casa". Nesse caso o jogo consulta um servidor público do Google só para achar o caminho; ele e o
+seu amigo veem seu endereço IP. Mande o código só para quem você conhece. Algumas redes não permitem.
+Y abre a conversa. Duelo entre amigos só vale se os dois marcarem a opção.
+O mundo é o do anfitrião. O seu fica guardado e volta quando você sai.
+Criaturas, masmorras e missões da guilda são de cada um: o seu amigo não vê as mesmas que você.

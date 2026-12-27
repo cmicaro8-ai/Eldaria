@@ -1,0 +1,6 @@
+// fotos do impulso: node testes/v17f.js parte
+require('./kit')((parte)=>{const j=jogo,f=MAR.f,P=j.P,E=MAR.tecla('avanco');K.w=480;K.h=330;document.body.classList.add('semhud');const [x,z]=j.G.provas.W(0,30);K.zera();K.tel('Backslash');K.tel('Backslash',0);K.anda(50);j.J.teleporte(x,z);const cy=P.cy=P.yaw=j.G.provas.a+[3.14,1.57,3.14][parte];P.cp=.05;K.anda(30);
+const cap=()=>{j.desenha();const g=j.ren().domElement,c=document.createElement('canvas');c.width=K.w;c.height=K.h;const s=Math.min(g.width/K.w,g.height/K.h);c.getContext('2d').drawImage(g,(g.width-K.w*s)/2,(g.height-K.h*s)/2,K.w*s,K.h*s,0,0,K.w,K.h);K.L.push(c)};
+if(parte===2)P.cp=-.9;if(parte===1){const [a,b]=[P.x,P.z];void a;void b}K.tel(E);const q={x:P.x,y:P.y,z:P.z};K.anda(parte===0?120:300);K.tel(E,0);
+for(let i=0;i<5;i++){K.anda(2);cap()}K.anda(8);const s=Math.sin(cy),c=Math.cos(cy),v=(d,la,al,o)=>{const m=j.cam(),x=q.x+s*d+c*la,z=q.z+c*d-s*la;m.position.set(x,j.T.hAt(x,z)+al,z);const ox=q.x+s*o,oz=q.z+c*o;m.lookAt(ox,j.T.hAt(ox,oz),oz);m.updateMatrixWorld();cap()};if(parte<2){v(4,9,4,14);K.anda(20);v(-6,3,3.5,16);v(12,14,9,24);K.anda(120);v(-6,0,4,16);v(10,7,3,22);v(20,24,18,30)}
+return{f:K.folha(4),falta:MAR.imp.por,e:MAR.S.erro&&String(MAR.S.erro.stack).slice(0,500)}},'v17f'+(process.argv[2]||0),{novo:1,arg:+process.argv[2]||0});

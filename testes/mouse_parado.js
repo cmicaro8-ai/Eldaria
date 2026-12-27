@@ -1,0 +1,10 @@
+// uso: node testes/mouse_parado.js : a câmera não pode continuar girando com o mouse parado (sem trava, na borda da tela, e depois de sair da janela)
+require('./kit')(async()=>{let UX=0,UY=0;const cala=e=>{if(e.isTrusted)e.stopImmediatePropagation()};window.addEventListener("mousemove",cala,true);const j=jogo,P=j.P,o={};j.G.comecou=true;j.G.paused=false;MAR.cfg.inimigos='nao';const mv=(x,y)=>(UX=x,UY=y,document.dispatchEvent(new MouseEvent('mousemove',{clientX:x,clientY:y,bubbles:true}))),anda=async(s,falso)=>{const t=performance.now();while(performance.now()-t<s*1000){if(falso)mv(UX,UY);j.passo(1/60);await new Promise(r=>setTimeout(r,16))}};
+// 1) preso na janela: gira com o movimento e para junto com ele
+const pr=(dx)=>{const e=new MouseEvent('mousemove',{clientX:5,clientY:5});Object.defineProperty(e,'movementX',{value:dx});Object.defineProperty(e,'movementY',{value:0});document.dispatchEvent(e)};
+{Object.defineProperty(document,'pointerLockElement',{configurable:true,get:()=>document.body});await anda(.2);const a=P.cy;for(let i=0;i<20;i++){pr(12);await anda(.02)}const g=Math.abs(P.cy-a);const b=P.cy;pr(900);const pulo=Math.abs(P.cy-b);const c=P.cy;await anda(1);o.preso={girouMexendo:+g.toFixed(2),puloFalso:+pulo.toFixed(3),paradoRad:+Math.abs(P.cy-c).toFixed(4)}}
+// 2) sem trava (o navegador recusou): só gira na borda enquanto o mouse se mexe
+Object.defineProperty(document,'pointerLockElement',{configurable:true,get:()=>null});document.dispatchEvent(new Event('pointerlockerror'));
+const W=innerWidth,H=innerHeight;K.anda(20);const mede=async()=>{const a=P.cy;await anda(1.5,1);return +Math.abs(P.cy-a).toFixed(4)};
+for(const [n,x] of [['centro',W/2],['bordaEsq',3],['bordaDir',W-3]]){mv(W/2,H/2);await anda(.2);const a=P.cy;for(let i=1;i<=10;i++){mv(W/2+(x-W/2)*i/10+(x===W/2?i*4:0),H/2);await anda(.02)}const girou=Math.abs(P.cy-a);await anda(.6);o[n]={girouMexendo:+girou.toFixed(2),paradoRad:await mede()}}
+document.documentElement.dispatchEvent(new MouseEvent('mouseleave'));document.dispatchEvent(new MouseEvent('mouseout',{relatedTarget:null}));o.fora=await mede();return o},'mouse',{novo:1})

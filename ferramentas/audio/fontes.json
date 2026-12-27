@@ -1,0 +1,1617 @@
+{
+"an_combo": {
+"ano": "2024",
+"arquivo": "Rogue Waves - Anime Studio/FGHTImpt_Fight Combo x4_RogueWaves_AnimeStudio.flac",
+"dur": 1.08
+},
+"an_swcut": {
+"ano": "2024",
+"arquivo": "Rogue Waves - Anime Studio/WEAPSwrd_Mecha Energy Sword Cut_RogueWaves_AnimeStudio.flac",
+"dur": 1.17
+},
+"an_whsh": {
+"ano": "2024",
+"arquivo": "Rogue Waves - Anime Studio/WHSH_Whoosh Synth Noise 28_RogueWaves_AnimeStudio.flac",
+"dur": 8.72
+},
+"an_laser": {
+"ano": "2024",
+"arquivo": "Doex Studio - 90s Anime SFX Pack/Laser_Beam_004.flac",
+"dur": 8.39
+},
+"an_npunch": {
+"ano": "2024",
+"arquivo": "Doex Studio - 90s Anime SFX Pack/Noise_Punch_006.flac",
+"dur": 2.06
+},
+"an_power": {
+"ano": "2024",
+"arquivo": "Doex Studio - 90s Anime SFX Pack/Short_PowerUp_005.flac",
+"dur": 9.56
+},
+"an_chdown": {
+"ano": "2024",
+"arquivo": "Rogue Waves - Anime Studio/DSGNMisc_Charge Down Classic 1_RogueWaves_AnimeStudio.flac",
+"dur": 2.51
+},
+"an_boom": {
+"ano": "2026",
+"arquivo": "Epic Stock Media - Anime Game/EXPLDsgn_Explosion Small Blast Enemy Death Crunchy Boom Cartoon Noisy Crash Impact Delay 03_ESM_AG.flac",
+"dur": 1.48
+},
+"an_punch": {
+"ano": "2026",
+"arquivo": "Epic Stock Media - Anime Game/FGHTImpt_Combat Punch Impact Light Hit Delay Crunchy Vintage Quick Smack 05_ESM_AG.flac",
+"dur": 1.06
+},
+"sw_drop": {
+"ano": "2015",
+"arquivo": "Soundopolis - Blades/Knife_Sword_Drop_Wood_Fienup_001.flac",
+"dur": 1.67
+},
+"sw_multi": {
+"ano": "2015",
+"arquivo": "Soundopolis - Blades/Knife_Sword_Hit_Multiple_Fienup_003.flac",
+"dur": 1.29
+},
+"sw_shing": {
+"ano": "2015",
+"arquivo": "Soundopolis - Blades/Knife_Sword_Shing_Fienup_001.flac",
+"dur": 2.3
+},
+"sw_mach": {
+"ano": "2015",
+"arquivo": "Soundopolis - Blades/Machete_Hit_Ring_Fienup_001.flac",
+"dur": 4.77
+},
+"sw_parry": {
+"ano": "2017",
+"arquivo": "Double Trouble Audio - Medieval Armor and Impacts/Weapon_Impact_Parry_01.flac",
+"dur": 0.92
+},
+"sw_holly": {
+"ano": "2017",
+"arquivo": "Soundopolis - Halloween 101/SH101_Sword Attack_Hollywood_Fienup_004.flac",
+"dur": 1.75
+},
+"sw_slide": {
+"ano": "2018",
+"arquivo": "L.A. Sounds – Transitions 001/Sword Slide Swish.flac",
+"dur": 1.12
+},
+"sw_gleam": {
+"ano": "2019",
+"arquivo": "L.A. Sounds - Transition Movement Pack 002/Sword Ring Scrape Gleam 02.flac",
+"dur": 3.17
+},
+"sw_unsh": {
+"ano": "2019",
+"arquivo": "Rock The Speakerbox - Hero/HERO - DESIGNED - SWORD Unsheathe.flac",
+"dur": 11.97
+},
+"sw_melee4": {
+"ano": "2019",
+"arquivo": "Sound Spark LLC – Gore/Melee_Sword_Attack_04.flac",
+"dur": 1.37
+},
+"sw_scr": {
+"ano": "2020",
+"arquivo": "344 Audio - Medieval Battle/Sword Scrapes Multiple, Battle, Metal, Slash, Draw.flac",
+"dur": 5.34
+},
+"sw_hit2": {
+"ano": "2020",
+"arquivo": "SmartSoundFX – Medieval/SWORD Hit Metal 02.flac",
+"dur": 0.88
+},
+"sw_sheath": {
+"ano": "2023",
+"arquivo": "David Dumais Audio - Melee Weapons Sound Effects Pack 1/METLFric_Designed Metal Sword Sheath 04_DDUMAIS_NONE.flac",
+"dur": 0.92
+},
+"sw_slash18": {
+"ano": "2023",
+"arquivo": "David Dumais Audio - Melee Weapons Sound Effects Pack 1/SWSH_Sword Slash Impact V2 Assorted 18_DDUMAIS_NONE.flac",
+"dur": 1.01
+},
+"sw_cuts": {
+"ano": "2026",
+"arquivo": "344 Audio - Historical Weapons Vol. 2/WEAPSwrd_Sword Slide Cuts, Metallic, Impact CM4 2_344 Audio_Medieval Weapons Vol 2.flac",
+"dur": 12.96
+},
+"sw_swscr": {
+"ano": "2026",
+"arquivo": "David Dumais Audio - Melee Weapons Sound Effects Pack 2/METLFric_SWING SCRAPE Swift Melee Weapon Swing With A Long Blade 14_DDUMAIS_MWP2.flac",
+"dur": 2.35
+},
+"sw_layer": {
+"ano": "2026",
+"arquivo": "Epic Stock Media - Tower Defense Game/DSGNStngr_Action Deploy Units Sword Slice Special Move Layered Swish 04_ESM_TDG.flac",
+"dur": 2.45
+},
+"sw_metalhit": {
+"ano": "2026",
+"arquivo": "David Dumais Audio - Melee Weapons Sound Effects Pack 2/METLImpt_METAL SWING HIT Weapon Swing To Metallic Body Impact And Resonant Tail 01_DDUMAIS_MWP2.flac",
+"dur": 2.93
+},
+"sw_shield": {
+"ano": "2024",
+"arquivo": "Justsoundeffects - Melee Weapons/WEAPArmr_Metal Shield Block Hits_JSE_MW.flac",
+"dur": 12.0
+},
+"sw_cap": {
+"ano": "2019",
+"arquivo": "2496SoundEffects - Super Heroes Sound Design/The Captain's Shield Metal Hit 5.flac",
+"dur": 2.35
+},
+"sw_foil": {
+"ano": "2015",
+"arquivo": "Eiravaein Works - Vaeyan II/FencingFoil,swoosh,roomambience,lively,quick,aggressive.M.flac",
+"dur": 0.8
+},
+"sw_knife13": {
+"ano": "2015",
+"arquivo": "Timothy McHugh - Gorification [HD]/gore - large metal knife muted ring - 13.flac",
+"dur": 0.81
+},
+"sw_knife34": {
+"ano": "2015",
+"arquivo": "Timothy McHugh - Gorification [HD]/gore - large metal knife muted ring - 34.flac",
+"dur": 0.56
+},
+"sw_knife8": {
+"ano": "2015",
+"arquivo": "Timothy McHugh - Gorification [HD]/gore - large metal knife ring - 8.flac",
+"dur": 2.29
+},
+"sw_kswing4": {
+"ano": "2015",
+"arquivo": "Timothy McHugh - Gorification [HD]/gore - metal knife swing - 4.flac",
+"dur": 0.6
+},
+"sw_kswing5": {
+"ano": "2015",
+"arquivo": "Timothy McHugh - Gorification [HD]/gore - metal knife swing - 5.flac",
+"dur": 1.07
+},
+"sw_kswing17": {
+"ano": "2015",
+"arquivo": "Timothy McHugh - Gorification [HD]/gore - metal knife swing - 17.flac",
+"dur": 0.33
+},
+"sw_kn4": {
+"ano": "2018",
+"arquivo": "Gamemaster Audio - Punch and Combat Sounds/whoosh_weapon_knife_swing_04.flac",
+"dur": 0.25
+},
+"sw_anvil5": {
+"ano": "2020",
+"arquivo": "Bluezone - Cinematic Metal Impacts/Bluezone_BC0258_cinematic_metal_anvil_impact_005.flac",
+"dur": 3.88
+},
+"sw_ringout": {
+"ano": "2019",
+"arquivo": "PMSFX - Industrial Terror/Metal_Ringout_DPA4060_10.flac",
+"dur": 2.5
+},
+"sw_mhit4": {
+"ano": "2019",
+"arquivo": "3maze - FINAL IMPACT/metal_hit_004.flac",
+"dur": 1.31
+},
+"sw_crash199": {
+"ano": "2017",
+"arquivo": "SoundBits - Just Impacts - Extension II/Metal_Hit_Crash_199.flac",
+"dur": 3.46
+},
+"sw_anvil": {
+"ano": "2017",
+"arquivo": "Mononeshot - MEDIEVAL, Smithy/MEDIEVAL, Smithy - 08 - Anvil hits - Tree hits.flac",
+"dur": 2.74
+},
+"wh_rod": {
+"ano": "2016",
+"arquivo": "SoundBits -  Just Whoosh 3 _ Whoosh Essentials/Whoosh_Rod_Pole_022.flac",
+"dur": 0.92
+},
+"wh_rope": {
+"ano": "2016",
+"arquivo": "SoundBits -  Just Whoosh 3 _ Whoosh Essentials/Swoosh_Rope_Whip_075.flac",
+"dur": 1.0
+},
+"wh_cloth": {
+"ano": "2016",
+"arquivo": "SoundBits -  Just Whoosh 3 _ Whoosh Essentials/Whoosh_Cloth_Leather_Fight_174.flac",
+"dur": 1.26
+},
+"wh_shave": {
+"ano": "2016",
+"arquivo": "SoundBits -  Just Whoosh 3 _ Whoosh Essentials/Whoosh_ShaverPassBy_005.flac",
+"dur": 3.44
+},
+"wh_act": {
+"ano": "2015",
+"arquivo": "Mechanical Wave - Hits Whoosh/Action Swish_HW 02.flac",
+"dur": 4.45
+},
+"wh_fast": {
+"ano": "2015",
+"arquivo": "Mechanical Wave - Hits Whoosh/Fast Action Swish_HW 05.flac",
+"dur": 2.3
+},
+"wh_swirl": {
+"ano": "2015",
+"arquivo": "Mechanical Wave - Hits Whoosh/Action Swirl Whoosh_HW 04.flac",
+"dur": 1.11
+},
+"wh_wp": {
+"ano": "2023",
+"arquivo": "CB Sound Design - Whoosh And Push/W_a_P_Spell_Whoosh_19.flac",
+"dur": 1.92
+},
+"wh_whip": {
+"ano": "2018",
+"arquivo": "Airborne Sound - Eclectic Whooshes/Whoosh,Sound Design,Whip By,Airy to Whine,High.flac",
+"dur": 1.78
+},
+"wh_air": {
+"ano": "2019",
+"arquivo": "Articulated Sounds - Magic Elements vol.1/MAGIC AIR Large Whoosh, Swirl, Wind Gust, Foliage 01.flac",
+"dur": 2.29
+},
+"wh_cor": {
+"ano": "2017",
+"arquivo": "Bluezone Corporation - Cinematic Trailer Sound Effects/Bluezone-BC0226-whoosh-impact-012.flac",
+"dur": 2.98
+},
+"wh_cor5": {
+"ano": "2017",
+"arquivo": "Bluezone Corporation - Cinematic Trailer Sound Effects/Bluezone-BC0226-whoosh-impact-005.flac",
+"dur": 2.85
+},
+"wh_fire": {
+"ano": "2026",
+"arquivo": "Epic Stock Media - Elemental Mutation Whooshes and Impacts/FIREWhsh_Whoosh Fire Deep Growl Monster Saturated Crisp 03_ESM_EMWI.flac",
+"dur": 2.48
+},
+"wh_tr": {
+"ano": "2017",
+"arquivo": "Glitchedtones - Whooshes & Transitions/Whoosh Transition 049.flac",
+"dur": 1.79
+},
+"wh_dop": {
+"ano": "2017",
+"arquivo": "Glitchedtones - Whooshes & Transitions/Whoosh Transition Doppler FX 002.flac",
+"dur": 4.0
+},
+"wh_rise": {
+"ano": "2018",
+"arquivo": "L.A. Sounds – Transitions 001/Long Rising Whoosh.flac",
+"dur": 1.11
+},
+"ex_l8": {
+"ano": "2017",
+"arquivo": "Gamemaster Audio -  Explosion Sound Pack/explosion_large_08.flac",
+"dur": 3.72
+},
+"ex_l7": {
+"ano": "2018",
+"arquivo": "Gamemaster Audio - Guns, Bullets and Explosions/explosion_large_07.flac",
+"dur": 2.57
+},
+"ex_nt": {
+"ano": "2017",
+"arquivo": "Gamemaster Audio -  Explosion Sound Pack/explosion_large_no_tail_03.flac",
+"dur": 1.3
+},
+"ex_med": {
+"ano": "2017",
+"arquivo": "Gamemaster Audio -  Explosion Sound Pack/explosion_med_long_tail_01.flac",
+"dur": 3.1
+},
+"ex_far": {
+"ano": "2017",
+"arquivo": "Gamemaster Audio -  Explosion Sound Pack/explosion_far_distant_02.flac",
+"dur": 3.65
+},
+"ex_mort": {
+"ano": "2015",
+"arquivo": "Coll Anderson - Guns/EFX EXT Mortar Explosion 08.flac",
+"dur": 9.85
+},
+"ex_mag": {
+"ano": "2015",
+"arquivo": "Mechanical Wave - Sci-Fi-Invaders/Heavy Magical Explosion_SI 03.flac",
+"dur": 4.5
+},
+"ex_e8": {
+"ano": "2018",
+"arquivo": "Olivier Girardot - Guns & Explosions/Explosion 8.flac",
+"dur": 12.0
+},
+"ex_plh": {
+"ano": "2019",
+"arquivo": "MatiasMacSD - Eradication - Small Pack/Planet_Explosion_High-12.flac",
+"dur": 6.64
+},
+"ex_pll": {
+"ano": "2019",
+"arquivo": "MatiasMacSD - Eradication - Small Pack/Planet_Explosion_Low-04.flac",
+"dur": 22.89
+},
+"ex_wz": {
+"ano": "2017",
+"arquivo": "Bluezone Corporation - War Zone (Designed Explosions)/Bluezone-BC0214-explosion-whooshe-003.flac",
+"dur": 8.01
+},
+"ex_wz20": {
+"ano": "2017",
+"arquivo": "Bluezone Corporation - War Zone (Designed Explosions)/Bluezone-BC0214-explosion-whooshe-020.flac",
+"dur": 8.95
+},
+"ex_mine": {
+"ano": "2017",
+"arquivo": "Bluezone Corporation - War Zone (Designed Explosions)/Bluezone-BC0214-beep-mine-explosion-007.flac",
+"dur": 8.56
+},
+"ex_db5": {
+"ano": "2018",
+"arquivo": "Lukas Tvrdon - Distant Blast/Distant Blast 05.flac",
+"dur": 6.51
+},
+"ex_db38": {
+"ano": "2018",
+"arquivo": "Lukas Tvrdon - Distant Blast/Distant Blast 38.flac",
+"dur": 6.99
+},
+"ex_swt": {
+"ano": "2016",
+"arquivo": "SoundMorph - INTERVENTION/Explosives - Sweetners_07.flac",
+"dur": 4.69
+},
+"ex_crack": {
+"ano": "2019",
+"arquivo": "Rock The Speakerbox - Broken/BROKEN - CK - EXPLOSION Boomy Crack.flac",
+"dur": 42.26
+},
+"ex_warp": {
+"ano": "2018",
+"arquivo": "c2caudio – Sci Fi Audio Samples/Explosion Warped.flac",
+"dur": 17.65
+},
+"ex_sci4": {
+"ano": "2017",
+"arquivo": "MatiasMacSD - THE WEAPONS - SCI-FI WEAPONS/Weapon Bomb Explosion Sci-Fi Plasma-04.flac",
+"dur": 2.17
+},
+"ex_short19": {
+"ano": "2020",
+"arquivo": "David Dumais Audio - Magic Sound FX Pack 1/Magic_Explosion_Short19.flac",
+"dur": 1.14
+},
+"ex_9": {
+"ano": "2019",
+"arquivo": "BlueZone - District 10 Mothership Sound Effects/Bluezone_BC0244_explosion_009_01.flac",
+"dur": 1.43
+},
+"ex_how": {
+"ano": "2019",
+"arquivo": "Airborne Sound - Battlefield Howitzers/Howitzer,M101,C1,105 mm,Distant,Right Side,Shot,Pound,Thick.flac",
+"dur": 4.42
+},
+"ex_fw": {
+"ano": "2026",
+"arquivo": "Ivo Vicic - Fireworks FX/13 Fireworks_powerful explosions_multiples in a row_near.flac",
+"dur": 24.19
+},
+"mg_charge": {
+"ano": "2018",
+"arquivo": "Gamemaster Audio - Magic and Spell Sounds/casting_charge_matter_grow_04.flac",
+"dur": 1.17
+},
+"mg_portal": {
+"ano": "2018",
+"arquivo": "Gamemaster Audio - Magic and Spell Sounds/dark_portal_wind_effect_04.flac",
+"dur": 7.22
+},
+"mg_surge": {
+"ano": "2018",
+"arquivo": "Gamemaster Audio - Magic and Spell Sounds/electric_surge_blast_04.flac",
+"dur": 1.92
+},
+"mg_wblast": {
+"ano": "2018",
+"arquivo": "Gamemaster Audio - Magic and Spell Sounds/water_blast_projectile_spell_03.flac",
+"dur": 1.22
+},
+"mg_ground": {
+"ano": "2019",
+"arquivo": "Articulated Sounds - Magic Elements vol.1/GROUND IMPACT Large, Falling Rocks, Various 04.flac",
+"dur": 5.31
+},
+"mg_iceblk": {
+"ano": "2019",
+"arquivo": "Articulated Sounds - Magic Elements vol.1/MAGIC ICE Whoosh, Ice Bloc, Debris 01.flac",
+"dur": 2.35
+},
+"mg_grim": {
+"ano": "2019",
+"arquivo": "Articulated Sounds - Magic Elements vol.1/MAGIC GENERIC Haunted Old Grimoire, Open, Flip Through, Close 01.flac",
+"dur": 4.86
+},
+"mg_tele": {
+"ano": "2019",
+"arquivo": "Impact Soundworks - Super FX 8 and 16-bit Video Game SFX/Magic_Teleport.flac",
+"dur": 2.39
+},
+"mg_black": {
+"ano": "2019",
+"arquivo": "Rock The Speakerbox - Sorcery/SORCERY - DESIGNED - MAGIC BLACK Summon Necromancer.flac",
+"dur": 9.21
+},
+"mg_elec": {
+"ano": "2019",
+"arquivo": "Rock The Speakerbox - Sorcery/SORCERY - DESIGNED - MAGIC ELECTRIC Cast Large.flac",
+"dur": 22.82
+},
+"mg_dopp": {
+"ano": "2019",
+"arquivo": "Sound Spark LLC – Magic Spells, Buffs and Attacks/Arcane_Spell_Doppler_Shift_03.flac",
+"dur": 2.99
+},
+"mg_life": {
+"ano": "2019",
+"arquivo": "Sound Spark LLC – Magic Spells, Buffs and Attacks/Dark_Spell_Life_Tap_03.flac",
+"dur": 2.75
+},
+"mg_dragon": {
+"ano": "2019",
+"arquivo": "Sound Spark LLC – Magic Spells, Buffs and Attacks/Fire_Spell_Dragon_Trap_03.flac",
+"dur": 3.23
+},
+"mg_icebuff": {
+"ano": "2019",
+"arquivo": "Sound Spark LLC – Magic Spells, Buffs and Attacks/Ice_Spell_Ice_Spell_Buff_Positive_02.flac",
+"dur": 1.88
+},
+"mg_shim": {
+"ano": "2020",
+"arquivo": "Articulated Sounds - Magic Elements vol.2/MAGIC GENERIC Texture, Shimmer, Processed Glass, Reversed Layer, Disturbing, High.flac",
+"dur": 22.13
+},
+"mg_airamb": {
+"ano": "2020",
+"arquivo": "David Dumais Audio - Air Magic 1/Magic_Ambience_Air19.flac",
+"dur": 9.56
+},
+"mg_aircharm": {
+"ano": "2020",
+"arquivo": "David Dumais Audio - Air Magic 1/Magic_Spells_CastLong_Air_Charm02.flac",
+"dur": 9.67
+},
+"mg_airwh": {
+"ano": "2020",
+"arquivo": "David Dumais Audio - Air Magic 1/Magic_Spells_CastShort_Air_Whistling04.flac",
+"dur": 2.56
+},
+"mg_airimp": {
+"ano": "2020",
+"arquivo": "David Dumais Audio - Air Magic 1/Magic_Spells_Impact_Air24.flac",
+"dur": 2.56
+},
+"mg_eamb": {
+"ano": "2020",
+"arquivo": "David Dumais Audio - Electricity Magic 1/Magic_Ambience_Electricity01.flac",
+"dur": 12.5
+},
+"mg_ecast": {
+"ano": "2020",
+"arquivo": "David Dumais Audio - Electricity Magic 1/Magic_Spells_CastLong_Electricity11.flac",
+"dur": 4.23
+},
+"mg_eshort": {
+"ano": "2020",
+"arquivo": "David Dumais Audio - Electricity Magic 1/Magic_Spells_CastShort_Electricity_General08.flac",
+"dur": 2.9
+},
+"mg_eimp": {
+"ano": "2020",
+"arquivo": "David Dumais Audio - Electricity Magic 1/Magic_Spells_Impact_Electricity25.flac",
+"dur": 9.22
+},
+"mg_iamb": {
+"ano": "2020",
+"arquivo": "David Dumais Audio - Ice & Frost Magic 1/Magic_Ambience_Ice05.flac",
+"dur": 21.0
+},
+"mg_frost": {
+"ano": "2020",
+"arquivo": "David Dumais Audio - Ice & Frost Magic 1/Magic_Spells_CastLong_Frost03.flac",
+"dur": 3.04
+},
+"mg_ishort": {
+"ano": "2020",
+"arquivo": "David Dumais Audio - Ice & Frost Magic 1/Magic_Spells_CastShort_Ice_General24.flac",
+"dur": 2.43
+},
+"mg_iimp": {
+"ano": "2020",
+"arquivo": "David Dumais Audio - Ice & Frost Magic 1/Magic_Spells_Impact_Ice13.flac",
+"dur": 2.76
+},
+"mg_iamb9": {
+"ano": "2020",
+"arquivo": "David Dumais Audio - Magic Sound FX Pack 1/Magic_Ambience_Ice09.flac",
+"dur": 15.33
+},
+"mg_eloop": {
+"ano": "2020",
+"arquivo": "David Dumais Audio - Magic Sound FX Pack 1/Magic_Bonus_ElectricityLoop33.flac",
+"dur": 9.12
+},
+"mg_trans": {
+"ano": "2020",
+"arquivo": "David Dumais Audio - Magic Sound FX Pack 1/Magic_Transformation03.flac",
+"dur": 3.14
+},
+"mg_menace": {
+"ano": "2020",
+"arquivo": "David Dumais Audio - Spells Magic 1/Magic_Ambience_Spells_Menacing05.flac",
+"dur": 18.98
+},
+"mg_dark": {
+"ano": "2020",
+"arquivo": "David Dumais Audio - Spells Magic 1/Magic_Spells_CastLong_Combo_Dark02.flac",
+"dur": 5.72
+},
+"mg_push": {
+"ano": "2020",
+"arquivo": "David Dumais Audio - Spells Magic 1/Magic_Spells_CastShort_Push14.flac",
+"dur": 1.33
+},
+"mg_creat": {
+"ano": "2020",
+"arquivo": "David Dumais Audio - Spells Magic 1/Magic_Spells_Impact_Creation20.flac",
+"dur": 1.23
+},
+"mg_wcombo": {
+"ano": "2020",
+"arquivo": "David Dumais Audio - Water Magic 1/Magic_Spells_CastLong_Combo_WaterCombo02.flac",
+"dur": 5.36
+},
+"mg_wgen": {
+"ano": "2020",
+"arquivo": "David Dumais Audio - Water Magic 1/Magic_Spells_CastLong_Water_General05.flac",
+"dur": 4.76
+},
+"mg_wshort": {
+"ano": "2020",
+"arquivo": "David Dumais Audio - Water Magic 1/Magic_Spells_CastShort_Water_General07.flac",
+"dur": 3.46
+},
+"mg_wlow": {
+"ano": "2020",
+"arquivo": "David Dumais Audio - Water Magic 1/Magic_Spells_Impact_Water_Low23.flac",
+"dur": 3.13
+},
+"mg_bells": {
+"ano": "2023",
+"arquivo": "344 Audio - Cymbals From Hell Vol. 3/BELLMisc_Chimes, Atmos, Dark Magic, Unsetting, Magical 01_344 Audio_Cymbals From Hell Vol 3.flac",
+"dur": 16.44
+},
+"mg_harp": {
+"ano": "2023",
+"arquivo": "CB Sound Design - Dreamcatcher - The Sound of Dreams & Magic/Harp_Glissando_10b.flac",
+"dur": 11.62
+},
+"mg_pad": {
+"ano": "2023",
+"arquivo": "CB Sound Design - Dreamcatcher - The Sound of Dreams & Magic/Synth_Pad_12.flac",
+"dur": 20.29
+},
+"mg_airbrk": {
+"ano": "2023",
+"arquivo": "David Dumais Audio - Magic Sound FX Pack 2/MagicPack2_Air_Soundscapes_Broken002.flac",
+"dur": 14.45
+},
+"mg_meteor": {
+"ano": "2023",
+"arquivo": "David Dumais Audio - Magic Sound FX Pack 2/MagicPack2_Earth_MeteorShower003.flac",
+"dur": 28.21
+},
+"mg_spell2": {
+"ano": "2023",
+"arquivo": "David Dumais Audio - Magic Sound FX Pack 2/MagicPack2_ElectricitySpells_Spell2-002.flac",
+"dur": 2.76
+},
+"mg_wexp": {
+"ano": "2023",
+"arquivo": "David Dumais Audio - Magic Sound FX Pack 2/MagicPack2_WaterExplosions_Explosion2-004.flac",
+"dur": 3.37
+},
+"mg_splash": {
+"ano": "2023",
+"arquivo": "Rogue Waves - Druid Magic/MAGElem_Water Spell Splash Attack Medium 2_RogueWaves_DruidMagic.flac",
+"dur": 3.65
+},
+"mg_darkatk": {
+"ano": "2023",
+"arquivo": "Rogue Waves - Druid Magic/MAGEvil_Dark Spell Dark Energy Attack_RogueWaves_DruidMagic.flac",
+"dur": 1.98
+},
+"mg_xmas": {
+"ano": "2026",
+"arquivo": "344 Audio - Christmas Vol. 1/MAGMisc_Magic Christmas Bells 2_344 Audio_Christmas.flac",
+"dur": 17.79
+},
+"mg_stng": {
+"ano": "2026",
+"arquivo": "Epic Stock Media - Anime Game/DSGNStngr_Power Up Bright Positive Successful Light Saturation Crash Shimmer 05_ESM_AG.flac",
+"dur": 1.52
+},
+"mg_goodcast": {
+"ano": "2017",
+"arquivo": "Alexander Ahura -  Groats Part1/Magic Effect-000.flac",
+"dur": 4.88
+},
+"en_barr": {
+"ano": "2017",
+"arquivo": "SoundMorph - ENERGY/Energy - defense barrier activation idle&stop.flac",
+"dur": 39.31
+},
+"en_ff": {
+"ano": "2017",
+"arquivo": "SoundMorph - ENERGY/Energy - force_field_5_loop.flac",
+"dur": 38.82
+},
+"en_fuse": {
+"ano": "2017",
+"arquivo": "SoundMorph - ENERGY/Energy - electric_fuse-08.flac",
+"dur": 5.95
+},
+"en_charge": {
+"ano": "2019",
+"arquivo": "Chris Logsdon - Sci-Fi SFX Pack/EnergyGun_Charge1.flac",
+"dur": 6.14
+},
+"en_cne24": {
+"ano": "2019",
+"arquivo": "PMSFX - Cinenergy/PM_CNE_24.flac",
+"dur": 5.69
+},
+"en_cne76": {
+"ano": "2019",
+"arquivo": "PMSFX - Cinenergy/PM_CNE_76.flac",
+"dur": 8.32
+},
+"en_cne87": {
+"ano": "2019",
+"arquivo": "PMSFX - Cinenergy/PM_CNE_87.flac",
+"dur": 8.82
+},
+"en_cne99": {
+"ano": "2019",
+"arquivo": "PMSFX - Cinenergy/PM_CNE_99.flac",
+"dur": 3.86
+},
+"en_bassloop": {
+"ano": "2020",
+"arquivo": "Sound Spark LLC - Electric Arcs and Energy/Electric_Arc_Deep_Bass_Seamless_Loop_02.flac",
+"dur": 10.0
+},
+"en_shock": {
+"ano": "2020",
+"arquivo": "Sound Spark LLC - Electric Arcs and Energy/Electric_Arc_Reverberant_Shock_Long_05.flac",
+"dur": 3.65
+},
+"en_warble": {
+"ano": "2020",
+"arquivo": "Sound Spark LLC - Electric Arcs and Energy/Electric_Energy_Ambient_Warble_Powerup_03.flac",
+"dur": 2.6
+},
+"en_erosion": {
+"ano": "2020",
+"arquivo": "Sound Spark LLC - Electric Arcs and Energy/Electric_Energy_Bit_Erosion_Blast_Powerup_01.flac",
+"dur": 4.71
+},
+"en_arc": {
+"ano": "2024",
+"arquivo": "BluezoneCorp - High Voltage/Bluezone_BC0299_electricity_surge_discharge_electrical_arc_crackling_002_01.flac",
+"dur": 3.52
+},
+"en_drone": {
+"ano": "2018",
+"arquivo": "Bluezone Corporation -  Subspace Distortion - Sci Fi Cinematic Samples/Bluezone_BC0233_ambience_energy_drone_020.flac",
+"dur": 33.93
+},
+"en_plasma": {
+"ano": "2024",
+"arquivo": "Rescopic Sound - Sci-Fi Energy Weapons/SCIWeap_Flyby Plasma J 01_RSCPC_SFEW.flac",
+"dur": 2.61
+},
+"en_pulse": {
+"ano": "2024",
+"arquivo": "Rescopic Sound - Sci-Fi Energy Weapons/SCIWeap_Shot Pulse YR 05_RSCPC_SFEW.flac",
+"dur": 1.42
+},
+"en_blast": {
+"ano": "2019",
+"arquivo": "Airborne Sound - Power Accents/Whoosh,Sound Design,Blast,Energy,Crispy,Very Slow,Crackling Approach.flac",
+"dur": 4.71
+},
+"sb_04": {
+"ano": "2018",
+"arquivo": "Fox Audio Post-Production - Sub Sonic Bass – Mini Library/SFX_Sub_Sonic_Bass_04.flac",
+"dur": 2.83
+},
+"sb_09": {
+"ano": "2018",
+"arquivo": "Fox Audio Post-Production - Sub Sonic Bass – Mini Library/SFX_Sub_Sonic_Bass_09.flac",
+"dur": 5.14
+},
+"sb_18": {
+"ano": "2018",
+"arquivo": "Fox Audio Post-Production - Sub Sonic Bass – Mini Library/SFX_Sub_Sonic_Bass_18.flac",
+"dur": 5.88
+},
+"sb_28": {
+"ano": "2018",
+"arquivo": "Fox Audio Post-Production - Sub Sonic Bass – Mini Library/SFX_Sub_Sonic_Bass_28.flac",
+"dur": 4.75
+},
+"sb_low10": {
+"ano": "2019",
+"arquivo": "344 Audio - Low Frequency Elements/Explosive Hit 10 Filtered, Low End.flac",
+"dur": 1.52
+},
+"sb_quake": {
+"ano": "2018",
+"arquivo": "Olivier Girardot - Guns & Explosions/Earthquake 3 - Big.flac",
+"dur": 46.0
+},
+"sb_volc": {
+"ano": "2018",
+"arquivo": "Olivier Girardot - Guns & Explosions/Volcano Eruption 1.flac",
+"dur": 26.95
+},
+"sb_drone": {
+"ano": "2019",
+"arquivo": "L.A. Sounds - Transition Movement Pack 002/Distorted Sub Drone Medium.flac",
+"dur": 3.21
+},
+"im_006": {
+"ano": "2016",
+"arquivo": "Bluezone - Cinematic Tension Sound Effects/Bluezone-BC0212-impact-007.flac",
+"dur": 4.0
+},
+"im_004": {
+"ano": "2017",
+"arquivo": "Bluezone Corporation - Cinematic Trailer Sound Effects/Bluezone-BC0226-hit-impact-004.flac",
+"dur": 2.8
+},
+"im_003": {
+"ano": "2017",
+"arquivo": "Bluezone Corporation - Titanium - Cinematic Trailer Samples/Bluezone-BC0224-impact-003.flac",
+"dur": 3.1
+},
+"im_016": {
+"ano": "2017",
+"arquivo": "Bluezone Corporation - Titanium - Cinematic Trailer Samples/Bluezone-BC0224-impact-016.flac",
+"dur": 2.84
+},
+"im_063": {
+"ano": "2017",
+"arquivo": "SoundBits - Whooshes & Impacts 2/Impacts_063.flac",
+"dur": 5.82
+},
+"im_082": {
+"ano": "2017",
+"arquivo": "SoundBits - Whooshes & Impacts 2/Impacts_082.flac",
+"dur": 5.26
+},
+"im_h02": {
+"ano": "2024",
+"arquivo": "Jake Fielding - Haunted Metal Vol.1 - Cinematic Hits & Impacts/DSGNBoom_Cinematic Metallic Hit, Boom, Trailer, Sub_JF_Haunted Metal Vol 1_02.flac",
+"dur": 9.44
+},
+"im_h18": {
+"ano": "2024",
+"arquivo": "Jake Fielding - Haunted Metal Vol.1 - Cinematic Hits & Impacts/DSGNBoom_Cinematic Metallic Hit, Boom, Trailer, Sub_JF_Haunted Metal Vol 1_18.flac",
+"dur": 12.93
+},
+"im_h60": {
+"ano": "2024",
+"arquivo": "Jake Fielding - Haunted Metal Vol.1 - Cinematic Hits & Impacts/DSGNBoom_Cinematic Metallic Hit, Boom, Trailer, Sub_JF_Haunted Metal Vol 1_60.flac",
+"dur": 9.04
+},
+"im_h78": {
+"ano": "2024",
+"arquivo": "Jake Fielding - Haunted Metal Vol.1 - Cinematic Hits & Impacts/DSGNBoom_Cinematic Metallic Hit, Boom, Trailer, Sub_JF_Haunted Metal Vol 1_78.flac",
+"dur": 11.13
+},
+"im_cht96": {
+"ano": "2016",
+"arquivo": "SoundBits -  Cinematic Hits & Transitions 2/CHT2_Cinematic_Hit_096.flac",
+"dur": 12.06
+},
+"im_cht214": {
+"ano": "2016",
+"arquivo": "SoundBits -  Cinematic Hits & Transitions 2/CHT2_Cinematic_Hit_214.flac",
+"dur": 13.92
+},
+"im_chime": {
+"ano": "2019",
+"arquivo": "Airborne Sound - Crisis Accents/Impact,Sound Design,Hit,Chime,Resonant Hit,Chime Accent,Tinkle,Fast.flac",
+"dur": 6.01
+},
+"im_big6": {
+"ano": "2018",
+"arquivo": "Wakerone - Trailer Pack/6 Big Metal Hit .flac",
+"dur": 12.86
+},
+"im_scifi": {
+"ano": "2015",
+"arquivo": "Mechanical Wave - Hits Whoosh/Heavy Sci-Fi Hit_HW 09.flac",
+"dur": 10.76
+},
+"im_thun": {
+"ano": "2015",
+"arquivo": "SoundMorph - Bloody Nightmare/Bloody Nightmare - Horror Impacts - LFO Thunder.flac",
+"dur": 11.54
+},
+"rk_hit": {
+"ano": "2015",
+"arquivo": "Mechanical Wave - Rock Brick and Dirt/Hit Rock Debris_RBD 02.flac",
+"dur": 1.93
+},
+"rk_drop": {
+"ano": "2015",
+"arquivo": "Mechanical Wave - Rock Brick and Dirt/Drop Rock On Rock Debris_RBD 03.flac",
+"dur": 3.14
+},
+"rk_brick": {
+"ano": "2015",
+"arquivo": "Mechanical Wave - Rock Brick and Dirt/Debris Brick_RBD 02.flac",
+"dur": 1.22
+},
+"rk_scree": {
+"ano": "2015",
+"arquivo": "Mechanical Wave - Rock Brick and Dirt/Scree Rock_RBD 06.flac",
+"dur": 9.82
+},
+"rk_smash": {
+"ano": "2015",
+"arquivo": "Mechanical Wave - Rock Brick and Dirt/Smash Rock On Debris_RBD 04.flac",
+"dur": 2.74
+},
+"rk_tumble": {
+"ano": "2016",
+"arquivo": "Alexander Kopeikin - Rocks/rock tumble down debris long 06.flac",
+"dur": 5.26
+},
+"rk_stream": {
+"ano": "2016",
+"arquivo": "Alexander Kopeikin - Rocks/rocks stream down heavy 02.flac",
+"dur": 10.4
+},
+"rk_soil": {
+"ano": "2016",
+"arquivo": "Alexander Kopeikin - Rocks/soil and dirt debris heavy 13.flac",
+"dur": 2.35
+},
+"rk_crumb": {
+"ano": "2017",
+"arquivo": "Mechanical Wave - Rock,Brick and Dirt - Part 02/Crumbling Rock Slide_RBDII 07.flac",
+"dur": 4.53
+},
+"rk_slide": {
+"ano": "2018",
+"arquivo": "Soundrangers - Foley Elements Rocks, Dirt And Stone/rockslide_02.flac",
+"dur": 5.84
+},
+"rk_dirt": {
+"ano": "2018",
+"arquivo": "Soundrangers - Foley Elements Rocks, Dirt And Stone/dirt_collapse_05.flac",
+"dur": 3.96
+},
+"rk_sky": {
+"ano": "2019",
+"arquivo": "Olivier Girardot - Natural Disasters/Rocks Falling from the Sky.flac",
+"dur": 10.22
+},
+"rk_evo": {
+"ano": "2018",
+"arquivo": "Gregor Quendel - Designed Rocks/Designed Rocks - RAW08.flac",
+"dur": 5.0
+},
+"rk_erad": {
+"ano": "2016",
+"arquivo": "Mattia Cellotto - Rocks Momentum/Eradicated Tree - Stones Large Impacts Debris - 1 Meter. Debris,Stones,Soil,Impact,Rock,Impact,Fall,Various_04.flac",
+"dur": 13.24
+},
+"rk_door": {
+"ano": "2017",
+"arquivo": "SoundMorph - Portals/Door - Stone Long 02.flac",
+"dur": 5.33
+},
+"rk_tomb": {
+"ano": "2019",
+"arquivo": "Rock The Speakerbox - Hero/HERO - DESIGNED - TOMB Slide Open.flac",
+"dur": 24.82
+},
+"rk_raise": {
+"ano": "2018",
+"arquivo": "Gregor Quendel - Designed Rocks/Designed Rocks - ELEM027 - Texture - Granular 3.flac",
+"dur": 3.76
+},
+"rk_ledge": {
+"ano": "2018",
+"arquivo": "FLYSOUND – Ice Fury/IC0318 KETTLEBELL SMASH DEBRIS 02.flac",
+"dur": 2.79
+},
+"th_boom": {
+"ano": "2015",
+"arquivo": "Soundopolis - Natures Fury_Thunder/Thunder_Boom_Fienup_005.flac",
+"dur": 36.93
+},
+"th_crack": {
+"ano": "2015",
+"arquivo": "Soundopolis - Natures Fury_Thunder/Thunder_Crack_Fienup_016.flac",
+"dur": 30.36
+},
+"th_deep": {
+"ano": "2015",
+"arquivo": "Soundopolis - Natures Fury_Thunder/Thunder_Rumble_Deep_Fienup_003.flac",
+"dur": 37.02
+},
+"th_mid": {
+"ano": "2015",
+"arquivo": "Soundopolis - Natures Fury_Thunder/Thunder_Rumble_Mid_Fienup_024.flac",
+"dur": 5.12
+},
+"th_big": {
+"ano": "2018",
+"arquivo": "Soundrangers – Thunder/thunder_mountainous_big_crack_02.flac",
+"dur": 8.2
+},
+"th_strike": {
+"ano": "2018",
+"arquivo": "Soundrangers – Thunder/thunder_strike_03.flac",
+"dur": 15.39
+},
+"th_clap": {
+"ano": "2018",
+"arquivo": "Soundrangers – Thunder/thunder_clap_04.flac",
+"dur": 14.67
+},
+"fi_ign": {
+"ano": "2018",
+"arquivo": "Gregor Quendel – Designed Fire/Designed Fire - Impacts - Large, ignition 03.flac",
+"dur": 12.05
+},
+"fi_burst": {
+"ano": "2018",
+"arquivo": "Gregor Quendel – Designed Fire/Designed Fire - Swooshes - Burst, evolving 34.flac",
+"dur": 10.32
+},
+"fi_rumble": {
+"ano": "2018",
+"arquivo": "Gregor Quendel – Designed Fire/Designed Fire - Textures - Rumbling, glitch.flac",
+"dur": 34.0
+},
+"fi_wind": {
+"ano": "2018",
+"arquivo": "Gregor Quendel – Designed Fire/Designed Fire - Winds - Binaural, swoosh, waves 02.flac",
+"dur": 16.05
+},
+"fi_flamer": {
+"ano": "2018",
+"arquivo": "SoundMorph - STEAMPUNK WEAPONS/Steampunk Weapons - Firestorm Flamer - set_1.flac",
+"dur": 3.29
+},
+"fi_stove": {
+"ano": "2018",
+"arquivo": "UberDuo - The Cabin Audio Playset/FireCracklingInAWoodstove.flac",
+"dur": 15.02
+},
+"fi_loop": {
+"ano": "2026",
+"arquivo": "Epic Stock Media - Synthesized Nature Loops and Sounds/FIREBurn_Loop Elements Fire Crackling Crunchy Flame Burn 03_ESM_SNLS.flac",
+"dur": 12.35
+},
+"fi_orc": {
+"ano": "2020",
+"arquivo": "Bluezone - Mountain Dweller - Orc Sound Effects/Bluezone_BC0261_mountain_dweller_texture_fire_whoosh_003.flac",
+"dur": 2.25
+},
+"fi_drone": {
+"ano": "2017",
+"arquivo": "Zero-G - Dark Skies - Cinematic Ambiences/Firedrone - Firedrone 3.flac",
+"dur": 11.0
+},
+"fi_burner": {
+"ano": "2017",
+"arquivo": "Digital Rain Lab - Driving Forces/Gas Burner Stereo 4.flac",
+"dur": 26.01
+},
+"fi_steam": {
+"ano": "2018",
+"arquivo": "Airborne Sound - Variety 1 Sound Effects/Steam Blast,Tube or Pipe,Distant.flac",
+"dur": 4.01
+},
+"fi_smold": {
+"ano": "2017",
+"arquivo": "SoundBits - The Blacksmith/Smoldering_Metal_In_Water_Bucket_08.flac",
+"dur": 6.99
+},
+"fo_pig": {
+"ano": "2015",
+"arquivo": "Coll Anderson - Pig/EFX SD Pig 02 Snort 18.flac",
+"dur": 1.97
+},
+"fo_goat": {
+"ano": "2018",
+"arquivo": "Gamemaster Audio - Animal Sounds/goat_call_03.flac",
+"dur": 0.56
+},
+"fo_rooster": {
+"ano": "2018",
+"arquivo": "Fox Audio Post-Production - Countryside – Nature & Field/Amb_Countryside_Day_Rooster_Birds.flac",
+"dur": 272.0
+},
+"fo_cat": {
+"ano": "2020",
+"arquivo": "Soundholder - Cat - Meow Library/animals cat blue meow 14 mono 96kHz.flac",
+"dur": 1.5
+},
+"fo_cat2": {
+"ano": "2020",
+"arquivo": "Soundholder - Cat - Meow Library/animals cat Fiona 31 meow mono 192kHz.flac",
+"dur": 2.5
+},
+"fo_dog": {
+"ano": "2015",
+"arquivo": "Coll Anderson - Dog/EFX INT Dog Snarling 24 C.flac",
+"dur": 7.78
+},
+"fo_horse": {
+"ano": "2017",
+"arquivo": "G4F SFX - Horses/G4F SFX06 - HORSES - Whinny distant 01.flac",
+"dur": 9.66
+},
+"fo_snort": {
+"ano": "2017",
+"arquivo": "G4F SFX - Horses/G4F SFX06 - HORSES - Snort 03.flac",
+"dur": 3.84
+},
+"fo_hoofs": {
+"ano": "2023",
+"arquivo": "Dramatic Cat - Horse Carriage - Draft Horse/FEETHors_Draft Horse Trot On Concrete 03 STEREO_DRCA_HOCA_UsiPro.flac",
+"dur": 40.89
+},
+"fo_wolf": {
+"ano": "2018",
+"arquivo": "Articulated Sounds - Winter Forest Ambience/WINTER Forest night dark moon with distant wolves howls, North Laurentian Woods, Canada_LOOP.LR.flac",
+"dur": 104.09
+},
+"fo_raven": {
+"ano": "2018",
+"arquivo": "Articulated Sounds - Winter Forest Ambience/WINTER Forest day raven calls reverberating and other birds chirps with some wind, North Laurentian Woods, Canada_LOOP.LR.flac",
+"dur": 121.58
+},
+"fo_crow": {
+"ano": "2018",
+"arquivo": "Articulated Sounds - Winter Forest Ambience/WINTER Forest morning crow calls echoing and various birds chirps, North Laurentian Woods, Canada_LOOP.LR.flac",
+"dur": 90.39
+},
+"fo_owl": {
+"ano": "2018",
+"arquivo": "Discover Oregon - American Desert Birds/Owls 2016 Owl Chirp + Flyby.flac",
+"dur": 27.99
+},
+"fo_cart": {
+"ano": "2023",
+"arquivo": "Dramatic Cat - Horse Carriage - Draft Horse/VEHWagn_Wood Cart Roll On Stone Pavement In Courtyard 03_DRCA_HOCA_Kmr81i.flac",
+"dur": 16.46
+},
+"fo_cartw": {
+"ano": "2019",
+"arquivo": "Sound Ex Machina - Rolling Objects/Wooden cart rolling on concrete 04.flac",
+"dur": 2.53
+},
+"fo_bookop": {
+"ano": "2019",
+"arquivo": "PMSFX - Books Alive/PM_BA_BOOK_0_29 Book, Open, Paper.flac",
+"dur": 1.47
+},
+"fo_page": {
+"ano": "2017",
+"arquivo": "The Soundcatcher - Paperlife/Paper_Pergament_Pages_Turn_Flip_20.flac",
+"dur": 1.07
+},
+"fo_cork": {
+"ano": "2015",
+"arquivo": "Soundopolis - Foley Plus_Full/Champagne_Cork_Pop_Fienup_001.flac",
+"dur": 0.15
+},
+"fo_bow": {
+"ano": "2019",
+"arquivo": "Eiravaein Works - Nocked/Nocked,archery,firing,loose,crossbow1,carbonbolt,atbow,snap,buzz,airy,bright,alt.flac",
+"dur": 0.64
+},
+"fo_xbow": {
+"ano": "2018",
+"arquivo": "SoundMorph - FUTURE WEAPONS 3/Future Weapons 3 - Crossbow -Arrow Hit 2.flac",
+"dur": 1.62
+},
+"fo_arrow": {
+"ano": "2019",
+"arquivo": "2496SoundEffects - Super Heroes Sound Design/Hawk's Arrow Flies Bow and Arrow shoot 2.flac",
+"dur": 1.65
+},
+"fo_chain": {
+"ano": "2017",
+"arquivo": "Soundopolis - Heavy Metal!/Chain Movement_On Metal_Variety_Fienup_001.flac",
+"dur": 17.61
+},
+"fo_chain10": {
+"ano": "2017",
+"arquivo": "SoundBits - The Blacksmith/Metal_Chain_Hit_10.flac",
+"dur": 2.42
+},
+"fo_chaindrop": {
+"ano": "2015",
+"arquivo": "Mechanical Wave - Foley Session 01/Chain Metal Drop On Floor_VS 02.flac",
+"dur": 0.87
+},
+"fo_chmail": {
+"ano": "2017",
+"arquivo": "Double Trouble Audio - Medieval Armor and Impacts/Chainmail_Impact_Hard_03.flac",
+"dur": 0.64
+},
+"fo_chscrape": {
+"ano": "2017",
+"arquivo": "Joshua Reinhardt - Ultimate Cloth and Prop Collection/PR CHAINS_SCRAPE 4_416.L.flac",
+"dur": 28.2
+},
+"fo_heart": {
+"ano": "2019",
+"arquivo": "Sound Spark LLC – Forge Sound Design Toolkit/Heart_Beat_02.flac",
+"dur": 6.31
+},
+"fo_heartl": {
+"ano": "2018",
+"arquivo": "Airborne Sound - Human/Heartbeat,Sound Design,Pulse,Throb,Steady,Accelerate,Panic,Fear.flac",
+"dur": 56.62
+},
+"fo_cloth": {
+"ano": "2016",
+"arquivo": "3maze -  The Closet/shake_clothing_001.flac",
+"dur": 0.61
+},
+"fo_clothm": {
+"ano": "2017",
+"arquivo": "Articulated Sounds - Ice Skating/ICE Skater cloth move 10.flac",
+"dur": 1.26
+},
+"fo_leather": {
+"ano": "2019",
+"arquivo": "Rock The Speakerbox - Hero/HERO - CK - ARMOR Leather Walk.flac",
+"dur": 18.3
+},
+"fo_coin": {
+"ano": "2020",
+"arquivo": "The Sound Pack Tree - Money/Drop Couple of Gold Coins on Coins 03.flac",
+"dur": 1.07
+},
+"fo_bag": {
+"ano": "2020",
+"arquivo": "The Sound Pack Tree - Money/Lift Coin Bag 01.flac",
+"dur": 1.96
+},
+"fo_wood13": {
+"ano": "2024",
+"arquivo": "Mechanical Wave - Lumberjack/WOODBrk_Tree Crack and Fall-13_MWSFX_TJ.flac",
+"dur": 4.61
+},
+"fo_wood7": {
+"ano": "2024",
+"arquivo": "Mechanical Wave - Lumberjack/WOODBrk_Large Tree Heavy Fall-07_MWSFX_LJ.flac",
+"dur": 11.86
+},
+"fo_snap": {
+"ano": "2024",
+"arquivo": "InMotionAudio - Wood/WOODBrk_Snap09_InMotionAudio_Wood.flac",
+"dur": 2.07
+},
+"fo_woodp": {
+"ano": "2017",
+"arquivo": "Double Trouble Audio - Tools and Wood/Small Wood Pile, Smash.flac",
+"dur": 1.31
+},
+"fo_woodbr": {
+"ano": "2019",
+"arquivo": "Rock The Speakerbox - Broken/BROKEN - DESIGNED - WOOD Break Small.flac",
+"dur": 19.28
+},
+"fo_woodd": {
+"ano": "2019",
+"arquivo": "Matt Script - You Me & Debris/wood_breaking_cracking_snapping_breaking_peeling_bones_break_snap_crack_13.flac",
+"dur": 1.33
+},
+"fo_mine": {
+"ano": "2019",
+"arquivo": "Rock The Speakerbox - Broken/BROKEN - DESIGNED - MINE SHAFT Wood Metal Stress Very Long 06.flac",
+"dur": 23.86
+},
+"fo_hammer": {
+"ano": "2015",
+"arquivo": "Eiravaein Works - Ilmarinen/Ilmarinen,blacksmith,forge,lighthammer,anvil,hotiron,rattle,taphammer,belts,gears,ambiance.flac",
+"dur": 10.84
+},
+"fo_anvil1": {
+"ano": "2015",
+"arquivo": "Eiravaein Works - Ilmarinen/Ilmarinen,blacksmith,forge,hammer,anvil,strike,loose,ringing,splash,iron,thin.M.flac",
+"dur": 0.43
+},
+"fo_carp": {
+"ano": "2015",
+"arquivo": "Soundopolis - Tools:Construction 01/Hammer_Multiple_Exterior_Fienup_013.flac",
+"dur": 5.86
+},
+"fo_saw": {
+"ano": "2017",
+"arquivo": "Digital Rain Lab - Woodwork/hand sawing metal 2 stereo .flac",
+"dur": 14.71
+},
+"fo_glass": {
+"ano": "2015",
+"arquivo": "Soundopolis - Glass Smash Full/Glass_Break_Pane_702T_Fienup_005.flac",
+"dur": 2.33
+},
+"fo_glassv": {
+"ano": "2015",
+"arquivo": "Soundopolis - Glass Smash Full/Glass_Break_Vase_D50_Fienup_003.flac",
+"dur": 8.59
+},
+"fo_glassd": {
+"ano": "2019",
+"arquivo": "Airborne Sound - Elements Glass/Glass,Crush,Debris,Compress,Constant,Heavy,Violent,Uneasy,Neumann.flac",
+"dur": 18.03
+},
+"fo_dive": {
+"ano": "2015",
+"arquivo": "Soundopolis - Water 01/Splash_Dive_Fienup_002.flac",
+"dur": 20.67
+},
+"fo_bath": {
+"ano": "2018",
+"arquivo": "Airborne Sound - Bathroom/Water,Splashes,Bath Tub,Roomy,Dunk,Slow,Hard,x3.flac",
+"dur": 14.74
+},
+"fo_ubub": {
+"ano": "2015",
+"arquivo": "Soundopolis - Underwater/Underwater_Bubbles_Deep_Fienup_016.flac",
+"dur": 3.18
+},
+"fo_ubub2": {
+"ano": "2015",
+"arquivo": "Soundopolis - Underwater/Underwater_Bubbles_Fienup_026.flac",
+"dur": 3.9
+},
+"fo_umot": {
+"ano": "2015",
+"arquivo": "Soundopolis - Underwater/Underwater_Motion_Fienup_024.flac",
+"dur": 10.42
+},
+"fo_wave": {
+"ano": "2017",
+"arquivo": "Chris Skyes - The Black Sea/SFX Medium Wave Splash on Rocks 12.flac",
+"dur": 7.85
+},
+"fo_punch1": {
+"ano": "2016",
+"arquivo": "SoundBits -  Just Gore _ Add On/Stab_Punch_Hit_136.flac",
+"dur": 0.55
+},
+"fo_punch2": {
+"ano": "2015",
+"arquivo": "Coll Anderson - Gore/EFX SD GORE Punch 02 B.M.flac",
+"dur": 3.09
+},
+"fo_gore1": {
+"ano": "2015",
+"arquivo": "Timothy McHugh - Gorification [HD]/gore - flesh guts gore impact blood squirt wet - hard - 49.flac",
+"dur": 4.25
+},
+"fo_gore2": {
+"ano": "2015",
+"arquivo": "Timothy McHugh - Gorification [HD]/gore - crunchy flesh impact and blood squirt - hard -  8.flac",
+"dur": 1.5
+},
+"fo_gore3": {
+"ano": "2015",
+"arquivo": "Timothy McHugh - Gorification [HD]/gore - flesh and bone crunch wet - hard - 4.flac",
+"dur": 4.64
+},
+"fo_gore4": {
+"ano": "2015",
+"arquivo": "Timothy McHugh - Gorification [HD]/gore - flesh and bone crunch - hard - 5.flac",
+"dur": 1.43
+},
+"fo_blade1": {
+"ano": "2015",
+"arquivo": "Timothy McHugh - Gorification [HD]/gore - large metal blade wet stab slash and remove from flesh - hard - 1.flac",
+"dur": 3.16
+},
+"fo_blade14": {
+"ano": "2015",
+"arquivo": "Timothy McHugh - Gorification [HD]/gore - large metal blade wet stab slash and remove from flesh - medium - 14.flac",
+"dur": 1.02
+},
+"fo_blade4": {
+"ano": "2015",
+"arquivo": "Timothy McHugh - Gorification [HD]/gore - large metal blade wet stab slash and remove from flesh - hard - 4.flac",
+"dur": 3.4
+},
+"fo_splat": {
+"ano": "2016",
+"arquivo": "SoundBits -  Just Gore _ Add On/Splatter_Splat_153.flac",
+"dur": 1.77
+},
+"fo_ripp": {
+"ano": "2016",
+"arquivo": "SoundBits -  Just Gore _ Add On/Crunch_Rip_024.flac",
+"dur": 2.44
+},
+"fo_guts": {
+"ano": "2015",
+"arquivo": "Timothy McHugh - Gorification [HD]/gore - flesh guts gore movements wet - 22.flac",
+"dur": 3.11
+},
+"fo_headb": {
+"ano": "2019",
+"arquivo": "Rock The Speakerbox - Melee/MELEE - DESIGNED - HEADBUTT Crack.flac",
+"dur": 6.13
+},
+"fo_hk1": {
+"ano": "2015",
+"arquivo": "NoizBoy - Hong Kong Action Kit - Hit Kit #1/Seq 2.1 Hit #1 96 HK1.flac",
+"dur": 0.37
+},
+"fo_hk2": {
+"ano": "2015",
+"arquivo": "NoizBoy - Hong Kong Action Kit - Hit Kit #1/Seq 2.1 Hit #2 96 HK1.flac",
+"dur": 0.37
+},
+"fo_hk27": {
+"ano": "2015",
+"arquivo": "NoizBoy - Hong Kong Action Kit - Hit Kit #1/Seq 2.27 Hit #1 96 HK1.flac",
+"dur": 0.33
+},
+"fo_hk15": {
+"ano": "2015",
+"arquivo": "NoizBoy - Hong Kong Action Kit - Hit Kit #1/Seq1.15 Hit #1 96 HK1.flac",
+"dur": 0.37
+},
+"fo_hkspin": {
+"ano": "2015",
+"arquivo": "NoizBoy - Hong Kong Action Kit - Hit Kit #2/HKAP2 Spin Hit 1a.flac",
+"dur": 3.59
+},
+"fo_door": {
+"ano": "2017",
+"arquivo": "Resonance Sound Design - ASSORTED FOLEY ELEMENTS/DOORS_WOOD_GATE_OPEN_2.flac",
+"dur": 1.94
+},
+"fo_dopen": {
+"ano": "2016",
+"arquivo": "3maze -  Doors, Locks and Drawers/door_open_004.flac",
+"dur": 0.75
+},
+"fo_dclose": {
+"ano": "2016",
+"arquivo": "3maze -  Doors, Locks and Drawers/door_close_003.flac",
+"dur": 0.67
+},
+"fo_speak": {
+"ano": "2015",
+"arquivo": "TheLibrarybyEmptySea - Gateway Part1/wood_door_viewing_slide_speakeasy_open_close_01.flac",
+"dur": 4.02
+},
+"fo_bell10": {
+"ano": "2018",
+"arquivo": "CB_Sounddesign – ACTIVATION UI & HUD Sound Effects Library/Bell_10_b.flac",
+"dur": 1.31
+},
+"fo_millbell": {
+"ano": "2017",
+"arquivo": "The Soundcatcher - Antique Mills/ANTIQUE_MILL_BELL_RING_01.flac",
+"dur": 14.88
+},
+"fo_dragon1": {
+"ano": "2015",
+"arquivo": "Varazuvi - Hollywood Dragons/Dragon Mouth Flutter 2.flac",
+"dur": 2.27
+},
+"fo_monroar": {
+"ano": "2015",
+"arquivo": "RDGSFX002 - Creatures/Creature Roar 13.M.flac",
+"dur": 4.04
+},
+"fo_roar5": {
+"ano": "2015",
+"arquivo": "RDGSFX002 - Creatures/Roar Dry 5.M.flac",
+"dur": 2.07
+},
+"fo_growl": {
+"ano": "2015",
+"arquivo": "RDGSFX002 - Creatures/Growl Dry 14.M.flac",
+"dur": 2.88
+},
+"fo_troll": {
+"ano": "2017",
+"arquivo": "Gamemaster Audio - Troll Monster Vocalizations/troll_monster_growl_long_05.flac",
+"dur": 4.1
+},
+"fo_mon009": {
+"ano": "2016",
+"arquivo": "SoundBits -  Screams & Shouts 2 - Monsters/Monster_Roar_Growl_009.flac",
+"dur": 4.36
+},
+"fo_sea26": {
+"ano": "2015",
+"arquivo": "TheLibrarybyEmptySea - SeaMonsters 2/TheLibrarybyMTC_GrowlMonster_Roar_26_96k.flac",
+"dur": 3.02
+},
+"fo_slime": {
+"ano": "2015",
+"arquivo": "Mattia Cellotto - The Borax Experiment/Gore,Slime,Creature,Meat,Blood,Medium,Movement,Various09.flac",
+"dur": 1.88
+},
+"fo_borax": {
+"ano": "2015",
+"arquivo": "Mattia Cellotto - The Borax Experiment/Borax,Impact,Slime,Gore,Various22.flac",
+"dur": 1.96
+},
+"fo_giant": {
+"ano": "2019",
+"arquivo": "BlueZone - Organic Lifeform Textures/Bluezone_BC0249_045_organic_texture_giant_animal.flac",
+"dur": 3.57
+},
+"fo_sheep": {
+"ano": "2019",
+"arquivo": "Spectravelers - Summer Mountains/Summer_Mountains_Ambience_Altitude_Sheep_Herd_Bells_Distants_Marmots_Wind.flac",
+"dur": 297.12
+},
+"am_wtree": {
+"ano": "2017",
+"arquivo": "Hzandbits - Wind In Trees/Wind,Ext,Breeze,Treeline,Whoosh,Noise,Constant.flac",
+"dur": 150.08
+},
+"am_wgrass": {
+"ano": "2017",
+"arquivo": "Hzandbits - Wind In Trees/Wind,Ext,Breeze,Grass,Tall,Rustle,Buffeting.flac",
+"dur": 110.82
+},
+"am_wmtn": {
+"ano": "2020",
+"arquivo": "Articulated Sounds - Rare Winds/WEATHER WIND Mountain Slope, Strong, Inside Jacket Hood, Sustained Blustery, Gusty, Binaural, Patagonia, LOOP.flac",
+"dur": 48.08
+},
+"am_wdes": {
+"ano": "2018",
+"arquivo": "Soundrangers - Wind/wind_desert_01_60_loop.flac",
+"dur": 60.81
+},
+"am_hurr": {
+"ano": "2017",
+"arquivo": "Studio238 - Ambiences 1/EXT_AMBIENCE_Hurricane Winds Through Trees_2.flac",
+"dur": 197.41
+},
+"am_bird": {
+"ano": "2019",
+"arquivo": "Borys Peter - Rural zone/countryside bird morning chorus Quadro.flac",
+"dur": 121.18
+},
+"am_bird2": {
+"ano": "2017",
+"arquivo": "West Wolf - Nature Sounds/NS01_007_Forest birds.flac",
+"dur": 98.0
+},
+"am_birdf": {
+"ano": "2019",
+"arquivo": "Sound Spark LLC – Nature and Urban Ambiences/Forest_Scrub_Forest_Ambience_With_Birds.flac",
+"dur": 203.1
+},
+"am_crick": {
+"ano": "2018",
+"arquivo": "Soundrangers - Nature Ambience/forest_alpine_crickets_01_60_loop.flac",
+"dur": 61.51
+},
+"am_crick2": {
+"ano": "2017",
+"arquivo": "RedSonic - Crickets and Frogs/amb_crickets_multiple_south_france_01.flac",
+"dur": 71.92
+},
+"am_rain": {
+"ano": "2017",
+"arquivo": "Double Trouble Audio - Rain and Thunder/RATH - Rain Hard Loop 08.flac",
+"dur": 19.75
+},
+"am_rainth": {
+"ano": "2015",
+"arquivo": "Mechanical Wave - Ambience and Weather/Rain Thunder So Far_MB 06.flac",
+"dur": 85.54
+},
+"am_river": {
+"ano": "2018",
+"arquivo": "Soundrangers - Hydrology Streams, Rivers And Lakes/river_alpine_03_60.flac",
+"dur": 60.63
+},
+"am_stream": {
+"ano": "2018",
+"arquivo": "Soundrangers - Hydrology Streams, Rivers And Lakes/stream_08_60_loop.flac",
+"dur": 61.39
+},
+"am_sea": {
+"ano": "2015",
+"arquivo": "Soundopolis - Water Ambiences 01/Beach_Ocean_Waves_Fienup_001.flac",
+"dur": 203.07
+},
+"am_fall": {
+"ano": "2015",
+"arquivo": "Soundopolis - Water Ambiences 01/Waterfall_Rainforest_Fienup_002.flac",
+"dur": 55.06
+},
+"am_fall2": {
+"ano": "2020",
+"arquivo": "Bluezone - Wilderness - Flowing Water/Bluezone_BC0259_wilderness_flowing_water_waterfall_small_002.flac",
+"dur": 40.0
+},
+"am_storm": {
+"ano": "2019",
+"arquivo": "dmt3p - Forest Orchestra/Windy storm with trees rustling and bird croaking.flac",
+"dur": 168.83
+},
+"am_crowdb": {
+"ano": "2015",
+"arquivo": "Coll Anderson - Battle Crowd/EFX EXT GROUP Battle Steady Fighting 03 A.flac",
+"dur": 49.46
+},
+"am_crowdc": {
+"ano": "2015",
+"arquivo": "Coll Anderson - Battle Crowd/EFX EXT GROUP Battle Cry 03 A.flac",
+"dur": 13.86
+},
+"an_level": {
+"ano": "2026",
+"arquivo": "344 Audio - Anime Fight Voices Vol. 1/VOXMale_Boxer Level Up 1_344 Audio_Anime Fight Voices.flac",
+"dur": 5.2
+},
+"an_yell": {
+"ano": "2026",
+"arquivo": "344 Audio - Anime Fight Voices Vol. 1/VOXMale_Male Adventurer, Active Yell 19_344 Audio_Anime Fight Voices.flac",
+"dur": 0.44
+},
+"an_warr": {
+"ano": "2026",
+"arquivo": "344 Audio - Anime Fight Voices Vol. 1/VOXMale_Warrior Opponent Attack, 'Ai yah' 2_344 Audio_Anime Fight Voices.flac",
+"dur": 0.92
+},
+"an_fwarr": {
+"ano": "2026",
+"arquivo": "344 Audio - Anime Fight Voices Vol. 2/VOXFem_Anime, Adult Warrior Breaths 40_344 Audio_Anime Fight Voices Vol 2.flac",
+"dur": 0.91
+},
+"an_felf": {
+"ano": "2026",
+"arquivo": "344 Audio - Anime Fight Voices Vol. 2/VOXFem_Anime, Warrior Elf Princess Aggressive Yell_344 Audio_Anime Fight Voices Vol 2_14.flac",
+"dur": 1.6
+},
+"an_fex": {
+"ano": "2026",
+"arquivo": "344 Audio - Anime Fight Voices Vol. 2/VOXFem_Anime, Schoolgirl Fight Exhale 15_344 Audio_Anime Fight Voices Vol 2.flac",
+"dur": 0.67
+}
+}

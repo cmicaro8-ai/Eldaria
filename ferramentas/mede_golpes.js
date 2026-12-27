@@ -1,0 +1,12 @@
+require('./lib').abre().then(async t=>{await require('./est')(t.p);
+const R=await t.p.evaluate(()=>{const e=EST(),T=e.T,B=e.h.bones,h=e.h;const out={fps:60,espada:{},punho:{},corpo:{}};const V=()=>new T.Vector3();const c=e.c||(e.c={});
+const poe=(n,t)=>{h.mix.stopAllAction();const a=h.mix.clipAction(c[n]||(c[n]=DADOS.animacoes[n]?decod(n):jogo.GE.CL[n]));a.reset().play();a.time=t;h.mix.update(0);h.root.updateMatrixWorld(true);return a.getClip().duration};
+const f=x=>+x.toFixed(3);
+for(const n of ['Sword_Regular_A','Sword_Regular_B','Sword_Regular_C','Sword_Attack','Sword_Heavy_Combo','Sword_Dash','Sword_Block','Sword_Idle']){const d=poe(n,0),N=Math.round(d*60)+1,L=[];for(let i=0;i<N;i++){poe(n,Math.min(d-1e-4,i/60));const p=new T.Vector3(-.035,.1,0).applyMatrix4(B.hand_r.matrixWorld),q=new T.Vector3(-.035,.1,1).applyMatrix4(B.hand_r.matrixWorld).sub(p).normalize();L.push(...p.toArray().map(f),...q.toArray().map(f))}out.espada[n]=L}
+for(const n of ['Punch_Jab','Punch_Cross','Melee_Hook','Melee_Hook_Rec','OverhandThrow','Shield_OneShot']){const d=poe(n,0),N=Math.round(d*60)+1,L=[];for(let i=0;i<N;i++){poe(n,Math.min(d-1e-4,i/60));const a=B.middle_01_l.getWorldPosition(V()),b=B.middle_01_r.getWorldPosition(V());L.push(...a.toArray().map(f),...b.toArray().map(f))}out.punho[n]=L}
+poe('Sword_Idle',0);for(const n of ['Head','neck_01','spine_03','spine_02','spine_01','pelvis','upperarm_l','lowerarm_l','hand_l','middle_01_l','upperarm_r','lowerarm_r','hand_r','middle_01_r','thigh_l','calf_l','foot_l','ball_l','thigh_r','calf_r','foot_r','ball_r'])out.corpo[n]=B[n].getWorldPosition(V()).toArray().map(f);
+return out});
+require('fs').writeFileSync(require('path').resolve(__dirname,'../Eldaria/dados/golpes.js'),'// Trajetória da lâmina (origem e direção) e dos punhos, medida nos clipes a 60 q/s, no espaço do corpo. Gerado por ferramentas/mede_golpes.\n(typeof window!=="undefined"?window:globalThis).DADOS=(typeof window!=="undefined"?window:globalThis).DADOS||{};DADOS.golpes='+JSON.stringify(R)+';\n');
+for(const n in R.espada){const L=R.espada[n],N=L.length/6;let s='';let pr=null;for(let i=0;i<N;i++){const p=[0,1,2].map(k=>L[i*6+k]+L[i*6+3+k]*.95);if(pr&&i%2==0){const v=Math.hypot(...p.map((x,k)=>x-pr[k]))*30;s+=(i/60).toFixed(2)+':'+v.toFixed(0)+'('+p.map(x=>x.toFixed(1)).join()+') '}if(i%2==0)pr=p}console.log(n,'\n ',s)}
+for(const n in R.punho){const L=R.punho[n],N=L.length/6;let s='';for(let i=0;i<N;i+=3)s+=(i/60).toFixed(2)+':L'+L[i*6+2].toFixed(2)+' R'+L[i*6+5].toFixed(2)+' | ';console.log(n,s)}
+await t.fim()})

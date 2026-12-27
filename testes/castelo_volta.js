@@ -1,0 +1,6 @@
+// uso: REINO=1 node testes/castelo_volta.js : o castelo quebrado é guardado, volta igual e se reconstrói no "resetar o mundo"
+require('./kit')(()=>{const j=jogo,C=CASTELO,V=(p,y)=>new MOTOR.THREE.Vector3(p.x,p.y+y,p.z),o={},R=[];const T=(n,v,x)=>R.push((v?'OK ':'FALHA ')+n+(v?'':' '+JSON.stringify(x??null)));MAR.cfg.inimigos='nao';const p=C.ponto(-1,0,42);j.J.teleporte(p.x,p.z);K.anda(20);
+const mort=()=>C.it.map(i=>i.ob?.mortas||0),q=C.ponto(1,C.andares[1].S,0),fr=C.ponto(0,0,23);for(const a of [q,fr]){j.PO.impacto(V(a,3),{R:6,en:160,dano:0,semAlvo:1,imp:5,dir:new MOTOR.THREE.Vector3(0,0,1),esc:1,treme:0});K.anda(20)}
+const m1=mort();T('duas pancadas quebram dois andares',m1[0]>50&&m1[1]>50,m1);const vaz=j.PH.solido(fr.x,fr.y+3,fr.z,.1);o.vaz=vaz;const dist=j.J.teleporte;dist(p.x+900,p.z+900);K.anda(60);dist(p.x,p.z);K.anda(60);T('ir longe e voltar mantém o estrago',JSON.stringify(mort())===JSON.stringify(m1),mort());
+j.restaura(true);K.anda(60);T('resetar o mundo reconstrói tudo',mort().every(x=>!x)&&C.it.every(i=>!i.caiu),[mort(),C.it.map(i=>i.caiu)]);j.PO.impacto(V(fr,3),{R:6,en:160,dano:0,semAlvo:1,imp:5,dir:new MOTOR.THREE.Vector3(0,0,1),esc:1,treme:0});K.anda(20);T('quebra de novo depois de reconstruído',mort()[0]>m1[0]*.6,[mort(),m1]);
+o.erro=MAR.S.erro&&String(MAR.S.erro.stack).slice(0,500);return{R,...o}},'castelo_volta',{novo:1});

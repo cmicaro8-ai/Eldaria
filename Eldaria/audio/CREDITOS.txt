@@ -1,0 +1,460 @@
+ELDÁRIA 13 · CRÉDITOS E LICENÇAS DO ÁUDIO
+
+Todo o banco de áudio da versão 12 foi trocado. Nada foi retirado de anime, de jogo comercial ou dos vídeos
+enviados: os vídeos serviram para medir volume, grave, brilho e ritmo, e os sons foram montados do zero
+com gravações licenciadas.
+
+1. EFEITOS E AMBIENTES: GameAudioGDC (Sonniss)
+   Gravações profissionais dos pacotes gratuitos que a Sonniss publica na época da GDC.
+   Licença: uso livre em projetos, inclusive comerciais, sem obrigação de atribuição. Não é permitido
+   revender ou redistribuir as gravações avulsas nem usá-las para treinar inteligência artificial.
+   Página: https://sonniss.com/gameaudiogdc
+   Neste jogo elas aparecem cortadas, somadas e mixadas em outros sons. Não extraia os bancos para
+   distribuir como biblioteca de sons.
+
+2. EFEITOS E MÚSICAS: OpenGameArt (todos CC0 1.0, atribuição por cortesia)
+   Weapons and Apparel SFX Library, Jan Schupke (vehiclemusic.eu): choques e lâminas
+   10 impact/shield blocks, StarNinjas: defesa. opengameart.org/content/10-impactshield-blocks
+   Wood crack, hit, destruction, independent.nu ljudbank: madeira
+   Different steps on wood, stone, leaves, gravel and mud, qubodup: passos
+   42 snow and gravel footsteps, gravação de Corsica_S, edição de Iwan Gabovitch: passos na neve
+   Water splash and sand footsteps (autor não informado na página): água e areia
+   Epic Boss Battle, Juhani Junkala (publicada por KaadmY): tema de batalha
+   Determined Pursuit, Tozan: tema de duelo
+   Medieval: Exploration, -Ryu-: tema de exploração
+   Hot Springs Town, caesura: tema da noite
+
+3. VOZES EM JAPONÊS
+   Geradas para este jogo com Style-Bert-VITS2 e modelos de voz publicados no AivisHub (hub.aivis-project.com).
+   Os textos das invocações e das falas foram escritos para o Eldária.
+   Modelos: 澤原 玄二郎 e 阿井田 茂 (khirio), Lux (Lami), みちのくあいり (kozukata_gakuen),
+   凛音エル (kokuren), ろてじん 長老ボイス (Rotejin).
+   Licença dos modelos: ACML 1.0 (Aivis Common Model License). Permite usar o áudio gerado, inclusive em
+   jogos. O crédito é opcional. É proibido usar as vozes para se passar por pessoas.
+   Nenhuma voz imita dublador ou personagem existente.
+
+4. FERRAMENTAS
+   Receita de cada som: ferramentas/audio, no código-fonte. Codificação: Ogg Vorbis (ffmpeg).
+
+LISTA DAS GRAVAÇÕES DA SONNISS QUE ENTRARAM NA MIXAGEM
+
+[GDC 2015] Coll Anderson - Battle Crowd
+   EFX EXT GROUP Battle Steady Fighting 03 A  ->  multidao
+[GDC 2015] Coll Anderson - Dog
+   EFX INT Dog Snarling 24 C  ->  cao
+[GDC 2015] Coll Anderson - Pig
+   EFX SD Pig 02 Snort 18  ->  porco
+[GDC 2015] Eiravaein Works - Ilmarinen
+   Ilmarinen,blacksmith,forge,hammer,anvil,strike,loose,ringing,splash,iron,thin.M  ->  martelo
+   Ilmarinen,blacksmith,forge,lighthammer,anvil,hotiron,rattle,taphammer,belts,gears,ambiance  ->  martelo2
+[GDC 2015] Mattia Cellotto - The Borax Experiment
+   Borax,Impact,Slime,Gore,Various22  ->  slime
+   Gore,Slime,Creature,Meat,Blood,Medium,Movement,Various09  ->  slime
+[GDC 2015] Mechanical Wave - Foley Session 01
+   Chain Metal Drop On Floor_VS 02  ->  corrente_corre
+[GDC 2015] Mechanical Wave - Hits Whoosh
+   Action Swirl Whoosh_HW 04  ->  arranque, arranque4, c_vento, kvento0, kvento4, orbe_solta
+   Action Swish_HW 02  ->  kvento0, kvento1, kvento2, kvento3, kvento4, kvento5 e mais 4
+   Fast Action Swish_HW 05  ->  corrente_corre, imp_some, kgume0, kgume1, kgume2, kgume3 e mais 14
+[GDC 2015] Mechanical Wave - Rock Brick and Dirt
+   Debris Brick_RBD 02  ->  explode_p2, quebra_gelo, quebra_pedra
+   Drop Rock On Rock Debris_RBD 03  ->  quebra_pedra
+   Hit Rock Debris_RBD 02  ->  explode_p, quebra_pedra, rachadura
+   Scree Rock_RBD 06  ->  cinza_sai, entulho, explode_g2, explode_m3
+   Smash Rock On Debris_RBD 04  ->  atravessa, quebraG, rachadura
+[GDC 2015] NoizBoy - Hong Kong Action Kit - Hit Kit #1
+   Seq 2.1 Hit #1 96 HK1  ->  martelo2, soco
+   Seq 2.1 Hit #2 96 HK1  ->  soco4
+   Seq 2.27 Hit #1 96 HK1  ->  soco3
+   Seq1.15 Hit #1 96 HK1  ->  impacto, martelo, negar, soco2
+[GDC 2015] RDGSFX002 - Creatures
+   Creature Roar 13.M  ->  dragao
+   Growl Dry 14.M  ->  rosnado
+   Roar Dry 5.M  ->  fenix_canto
+[GDC 2015] SoundMorph - Bloody Nightmare
+   Bloody Nightmare - Horror Impacts - LFO Thunder  ->  coluna_ini, explode_x
+[GDC 2015] Soundopolis - Blades
+   Knife_Sword_Drop_Wood_Fienup_001  ->  quebra_metal
+   Knife_Sword_Hit_Multiple_Fienup_003  ->  kchoq3, kchoq9
+   Knife_Sword_Shing_Fienup_001  ->  duelo_ini, espada_forma, imp_some, kguarda, ksaca, lamina_forma e mais 1
+   Machete_Hit_Ring_Fienup_001  ->  kchoq4, kchoq6, kchoq8
+[GDC 2015] Soundopolis - Foley Plus_Full
+   Champagne_Cork_Pop_Fienup_001  ->  garrafa
+[GDC 2015] Soundopolis - Glass Smash Full
+   Glass_Break_Pane_702T_Fienup_005  ->  barreira_rompe, quebraG, quebra_vidro
+   Glass_Break_Vase_D50_Fienup_003  ->  c_gelo, espelho_abre, quebra_gelo
+[GDC 2015] Soundopolis - Natures Fury_Thunder
+   Thunder_Boom_Fienup_005  ->  trovao2
+   Thunder_Rumble_Deep_Fienup_003  ->  coluna_fim, explode_longe, explode_x, negro_fim, trovao, trovao2
+   Thunder_Rumble_Mid_Fienup_024  ->  trovao2
+[GDC 2015] Soundopolis - Tools:Construction 01
+   Hammer_Multiple_Exterior_Fienup_013  ->  martelada
+[GDC 2015] Soundopolis - Underwater
+   Underwater_Bubbles_Deep_Fienup_016  ->  mergulho
+   Underwater_Bubbles_Fienup_026  ->  bolhas, gota
+   Underwater_Motion_Fienup_024  ->  nado
+[GDC 2015] Soundopolis - Water 01
+   Splash_Dive_Fienup_002  ->  agua, agua2, agua_sai, c_agua, mergulho, passo_agua e mais 3
+[GDC 2015] Soundopolis - Water Ambiences 01
+   Beach_Ocean_Waves_Fienup_001  ->  mar
+   Waterfall_Rainforest_Fienup_002  ->  cachoeira
+[GDC 2015] TheLibrarybyEmptySea - Gateway Part1
+   wood_door_viewing_slide_speakeasy_open_close_01  ->  porta
+[GDC 2015] TheLibrarybyEmptySea - SeaMonsters 2
+   TheLibrarybyMTC_GrowlMonster_Roar_26_96k  ->  dragao
+[GDC 2015] Timothy McHugh - Gorification [HD]
+   gore - crunchy flesh impact and blood squirt - hard -  8  ->  corta
+   gore - flesh and bone crunch - hard - 5  ->  cortaGrave
+   gore - flesh and bone crunch wet - hard - 4  ->  corta2
+   gore - large metal blade wet stab slash and remove from flesh - hard - 1  ->  corta
+   gore - large metal blade wet stab slash and remove from flesh - hard - 4  ->  corta2
+   gore - large metal blade wet stab slash and remove from flesh - medium - 14  ->  cortaGrave, imp_golpe
+   gore - large metal knife muted ring - 34  ->  corta
+   gore - metal knife swing - 17  ->  fenix_asa, kgume0, kgume1, kgume2, kgume3, kgume4 e mais 36
+   gore - metal knife swing - 4  ->  asa, kvento0, kvento1, kvento2, kvento3, kvento4 e mais 3
+[GDC 2016] 3maze -  Doors, Locks and Drawers
+   door_close_003  ->  fecha
+   door_open_004  ->  bau, porta
+[GDC 2016] 3maze -  The Closet
+   shake_clothing_001  ->  grito, pouso, queda, rolar, salto
+[GDC 2016] Alexander Kopeikin - Rocks
+   rock tumble down debris long 06  ->  desaba, entulho, explode_g, explode_m2, explode_x, negro_fim
+   rocks stream down heavy 02  ->  entulho2, explode_g2, explode_x, negro_onda
+   soil and dirt debris heavy 13  ->  explode_m2, muro_firma, pouso, pouso_forte, quebra_terra, queda e mais 2
+[GDC 2016] Bluezone - Cinematic Tension Sound Effects
+   Bluezone-BC0212-impact-007  ->  carga_max, explode_g, explode_g2, explode_x, imp_boom1, imp_boom2 e mais 7
+[GDC 2016] Mattia Cellotto - Rocks Momentum
+   Eradicated Tree - Stones Large Impacts Debris - 1 Meter. Debris,Stones,Soil,Impact,Rock,Impact,Fall,Various_04  ->  c_terra
+[GDC 2016] SoundBits -  Cinematic Hits & Transitions 2
+   CHT2_Cinematic_Hit_096  ->  circulo_grande, coracao_abre, duelo_ini, max_solar
+   CHT2_Cinematic_Hit_214  ->  max_aeternum, wave
+[GDC 2016] SoundBits -  Just Gore _ Add On
+   Crunch_Rip_024  ->  cortaGrave
+   Splatter_Splat_153  ->  corta, corta2, cortaGrave
+   Stab_Punch_Hit_136  ->  barril, corta2, soco, soco3
+[GDC 2016] SoundBits -  Just Whoosh 3 _ Whoosh Essentials
+   Whoosh_Cloth_Leather_Fight_174  ->  arranque, arranque2, arranque3, arranque4, asa, fenix_asa e mais 1
+   Whoosh_Rod_Pole_022  ->  kvento1, kvento6
+   Whoosh_ShaverPassBy_005  ->  rajada, voo
+[GDC 2016] SoundBits -  Screams & Shouts 2 - Monsters
+   Monster_Roar_Growl_009  ->  dragao
+[GDC 2017] Alexander Ahura -  Groats Part1
+   Magic Effect-000  ->  domo_abre, espada_forma, purifica, santuario_abre
+[GDC 2017] Articulated Sounds - Ice Skating
+   ICE Skater cloth move 10  ->  roupa
+[GDC 2017] Bluezone Corporation - Cinematic Trailer Sound Effects
+   Bluezone-BC0226-hit-impact-004  ->  barreira_bate, circulo1, espada_forma, espelho_abre, kchoq5, selo_acorda e mais 1
+   Bluezone-BC0226-whoosh-impact-005  ->  imp_voo
+   Bluezone-BC0226-whoosh-impact-012  ->  airburst
+[GDC 2017] Bluezone Corporation - Titanium - Cinematic Trailer Samples
+   Bluezone-BC0224-impact-016  ->  bate, circulo0, corrente_prende, domo_abre, explode_p3, kchoq1 e mais 7
+[GDC 2017] Bluezone Corporation - War Zone (Designed Explosions)
+   Bluezone-BC0214-explosion-whooshe-003  ->  explode_x, negro_fim
+   Bluezone-BC0214-explosion-whooshe-020  ->  negro_solta
+[GDC 2017] Digital Rain Lab - Driving Forces
+   Gas Burner Stereo 4  ->  fogo, sol
+[GDC 2017] Digital Rain Lab - Woodwork
+   hand sawing metal 2 stereo   ->  serra
+[GDC 2017] Double Trouble Audio - Medieval Armor and Impacts
+   Chainmail_Impact_Hard_03  ->  corrente_prende
+   Weapon_Impact_Parry_01  ->  espelho_reflete, kchoq0, kchoq2, kchoq6, kchoq9, perfeita e mais 1
+[GDC 2017] Double Trouble Audio - Rain and Thunder
+   RATH - Rain Hard Loop 08  ->  chuva
+[GDC 2017] Double Trouble Audio - Tools and Wood
+   Small Wood Pile, Smash  ->  barril, caixa, quebra_madeira, tronco_chao
+[GDC 2017] G4F SFX - Horses
+   G4F SFX06 - HORSES - Snort 03  ->  cavalo2
+   G4F SFX06 - HORSES - Whinny distant 01  ->  cavalo
+[GDC 2017] Gamemaster Audio -  Explosion Sound Pack
+   explosion_far_distant_02  ->  airburst, explode_longe
+   explosion_large_08  ->  atravessa, coluna_ini, explode_m3, selo_estoura
+   explosion_large_no_tail_03  ->  cinza_chega, explode_p2, imp_boom1, imp_boom2, imp_golpe, orbe_solta2 e mais 2
+   explosion_med_long_tail_01  ->  explode_g
+[GDC 2017] Gamemaster Audio - Troll Monster Vocalizations
+   troll_monster_growl_long_05  ->  rosnado
+[GDC 2017] Glitchedtones - Whooshes & Transitions
+   Whoosh Transition 049  ->  arranque3, kvento2
+   Whoosh Transition Doppler FX 002  ->  arranque2, espada_voa, fenix_mergulho, imp_voo, lanca_forte, lanca_solta e mais 1
+[GDC 2017] Hzandbits - Wind In Trees
+   Wind,Ext,Breeze,Grass,Tall,Rustle,Buffeting  ->  vento
+   Wind,Ext,Breeze,Treeline,Whoosh,Noise,Constant  ->  arvores
+[GDC 2017] MatiasMacSD - THE WEAPONS - SCI-FI WEAPONS
+   Weapon Bomb Explosion Sci-Fi Plasma-04  ->  explode_m2, raio_sol, vortice_solta
+[GDC 2017] Mechanical Wave - Rock,Brick and Dirt - Part 02
+   Crumbling Rock Slide_RBDII 07  ->  entulho2
+[GDC 2017] Mononeshot - MEDIEVAL, Smithy
+   MEDIEVAL, Smithy - 08 - Anvil hits - Tree hits  ->  martelo, martelo2
+[GDC 2017] RedSonic - Crickets and Frogs
+   amb_crickets_multiple_south_france_01  ->  grilos
+[GDC 2017] Resonance Sound Design - ASSORTED FOLEY ELEMENTS
+   DOORS_WOOD_GATE_OPEN_2  ->  bau
+[GDC 2017] SoundBits - Just Impacts - Extension II
+   Metal_Hit_Crash_199  ->  barreira_rompe, explode_g, explode_g2, explode_m, explode_m2, explode_m3 e mais 6
+[GDC 2017] SoundBits - The Blacksmith
+   Metal_Chain_Hit_10  ->  corrente_prende, quebra_metal
+   Smoldering_Metal_In_Water_Bucket_08  ->  chama_forma, cinza_mira, fogo, selo_traca
+[GDC 2017] SoundBits - Whooshes & Impacts 2
+   Impacts_063  ->  golem
+   Impacts_082  ->  circulo2
+[GDC 2017] SoundMorph - ENERGY
+   Energy - defense barrier activation idle&stop  ->  escudo, ressoa
+   Energy - force_field_5_loop  ->  coluna, sol
+[GDC 2017] SoundMorph - Portals
+   Door - Stone Long 02  ->  circulo2, golem, muro_ergue, rachadura
+[GDC 2017] Soundopolis - Halloween 101
+   SH101_Sword Attack_Hollywood_Fienup_004  ->  kchoq2
+[GDC 2017] Soundopolis - Heavy Metal!
+   Chain Movement_On Metal_Variety_Fienup_001  ->  corrente_corre
+[GDC 2017] Studio238 - Ambiences 1
+   EXT_AMBIENCE_Hurricane Winds Through Trees_2  ->  imp_carga, tempestade
+[GDC 2017] The Soundcatcher - Paperlife
+   Paper_Pergament_Pages_Turn_Flip_20  ->  livro, ui
+[GDC 2017] West Wolf - Nature Sounds
+   NS01_007_Forest birds  ->  passaros
+[GDC 2018] Airborne Sound - Bathroom
+   Water,Splashes,Bath Tub,Roomy,Dunk,Slow,Hard,x3  ->  agua_sai, garrafa, nado, passo_agua, passo_agua2, passo_agua3 e mais 2
+[GDC 2018] Airborne Sound - Eclectic Whooshes
+   Whoosh,Sound Design,Whip By,Airy to Whine,High  ->  imp_some, kgume0, kgume1, kgume2, kgume3, kgume4 e mais 4
+[GDC 2018] Airborne Sound - Human
+   Heartbeat,Sound Design,Pulse,Throb,Steady,Accelerate,Panic,Fear  ->  coracao_abre, coracao_pulsa
+[GDC 2018] Airborne Sound - Variety 1 Sound Effects
+   Steam Blast,Tube or Pipe,Distant  ->  cinza_sai, escudo_baixa, sem_mana, vapor
+[GDC 2018] Articulated Sounds - Winter Forest Ambience
+   WINTER Forest day raven calls reverberating and other birds chirps with some wind, North Laurentian Woods, Canada_LOOP.LR  ->  corvo
+   WINTER Forest morning crow calls echoing and various birds chirps, North Laurentian Woods, Canada_LOOP.LR  ->  corvo2
+   WINTER Forest night dark moon with distant wolves howls, North Laurentian Woods, Canada_LOOP.LR  ->  uivo
+[GDC 2018] Bluezone Corporation -  Subspace Distortion - Sci Fi Cinematic Samples
+   Bluezone_BC0233_ambience_energy_drone_020  ->  imp_carga, negro_coroa
+[GDC 2018] CB_Sounddesign – ACTIVATION UI & HUD Sound Effects Library
+   Bell_10_b  ->  sino
+[GDC 2018] Discover Oregon - American Desert Birds
+   Owls 2016 Owl Chirp + Flyby  ->  coruja
+[GDC 2018] Fox Audio Post-Production - Countryside – Nature & Field
+   Amb_Countryside_Day_Rooster_Birds  ->  galo
+[GDC 2018] Fox Audio Post-Production - Sub Sonic Bass – Mini Library
+   SFX_Sub_Sonic_Bass_18  ->  circulo2, mana_ini
+   SFX_Sub_Sonic_Bass_28  ->  portal
+[GDC 2018] Gamemaster Audio - Animal Sounds
+   goat_call_03  ->  ovelha
+[GDC 2018] Gamemaster Audio - Guns, Bullets and Explosions
+   explosion_large_07  ->  barreira_rompe, explode_g2, explode_m, lanca_forte, muro_ergue
+[GDC 2018] Gamemaster Audio - Magic and Spell Sounds
+   casting_charge_matter_grow_04  ->  orbe_conj
+   dark_portal_wind_effect_04  ->  circulo_grande, portal
+   electric_surge_blast_04  ->  carga_max, coracao_abre, tecnica
+   water_blast_projectile_spell_03  ->  airburst, arranque3, atravessa, cinza_chega, espada_voa, explode_m3 e mais 5
+[GDC 2018] Gamemaster Audio - Punch and Combat Sounds
+   whoosh_weapon_knife_swing_04  ->  kchoq0, kchoq1, kchoq2, kchoq3, kchoq4, kchoq5 e mais 4
+[GDC 2018] Gregor Quendel - Designed Rocks
+   Designed Rocks - RAW08  ->  rachadura, selo_traca
+[GDC 2018] Gregor Quendel – Designed Fire
+   Designed Fire - Impacts - Large, ignition 03  ->  carga, chama_forma, coluna, escudo_ergue, purifica, vapor
+   Designed Fire - Swooshes - Burst, evolving 34  ->  coracao_abre, fenix_onda, max_solar, muro_ergue, sopro_fogo, vortice_solta
+   Designed Fire - Textures - Rumbling, glitch  ->  cachoeira, coluna, imp_carga, sol, vortice
+   Designed Fire - Winds - Binaural, swoosh, waves 02  ->  vortice
+[GDC 2018] L.A. Sounds – Transitions 001
+   Long Rising Whoosh  ->  suga
+   Sword Slide Swish  ->  kgume0, kgume1, kgume2, kgume3, kgume4, kgume5 e mais 2
+[GDC 2018] Lukas Tvrdon - Distant Blast
+   Distant Blast 38  ->  imp_boom1, imp_boom2
+[GDC 2018] Olivier Girardot - Guns & Explosions
+   Earthquake 3 - Big  ->  chao_treme, circulo_grande, coluna, imp_carga, max_obscurus, muro_ergue e mais 3
+   Explosion 8  ->  explode_g, explode_x, negro_fim
+   Volcano Eruption 1  ->  chao_treme, dragao, explode_x, negro_onda
+[GDC 2018] SoundMorph - FUTURE WEAPONS 3
+   Future Weapons 3 - Crossbow -Arrow Hit 2  ->  flecha, ui
+[GDC 2018] SoundMorph - STEAMPUNK WEAPONS
+   Steampunk Weapons - Firestorm Flamer - set_1  ->  chama, fenix_mergulho, orbe_solta2, sopro_fogo
+[GDC 2018] Soundrangers - Foley Elements Rocks, Dirt And Stone
+   dirt_collapse_05  ->  c_terra, coluna_fim, entulho, explode_g, explode_m, muro_ergue e mais 3
+   rockslide_02  ->  entulho2, explode_g, explode_m
+[GDC 2018] Soundrangers - Hydrology Streams, Rivers And Lakes
+   river_alpine_03_60  ->  rio
+   stream_08_60_loop  ->  rio
+[GDC 2018] Soundrangers - Nature Ambience
+   forest_alpine_crickets_01_60_loop  ->  grilos
+[GDC 2018] Soundrangers - Wind
+   wind_desert_01_60_loop  ->  vento, voo
+[GDC 2018] Soundrangers – Thunder
+   thunder_clap_04  ->  trovao
+   thunder_mountainous_big_crack_02  ->  explode_g, imp_boom2, wave
+   thunder_strike_03  ->  c_raio, max_aeternum, trovao
+[GDC 2018] Wakerone - Trailer Pack
+   6 Big Metal Hit   ->  desaba, rachadura
+[GDC 2019] 2496SoundEffects - Super Heroes Sound Design
+   Hawk's Arrow Flies Bow and Arrow shoot 2  ->  arco
+   The Captain's Shield Metal Hit 5  ->  lamina_forma
+[GDC 2019] 344 Audio - Low Frequency Elements
+   Explosive Hit 10 Filtered, Low End  ->  airburst, arranque, arranque2, arranque3, arranque4, barreira_bate e mais 49
+[GDC 2019] 3maze - FINAL IMPACT
+   metal_hit_004  ->  kchoq0, kchoq5, perfeita
+[GDC 2019] Airborne Sound - Battlefield Howitzers
+   Howitzer,M101,C1,105 mm,Distant,Right Side,Shot,Pound,Thick  ->  explode_longe
+[GDC 2019] Airborne Sound - Crisis Accents
+   Impact,Sound Design,Hit,Chime,Resonant Hit,Chime Accent,Tinkle,Fast  ->  carga_max, escudo_ergue, mana_cheia, missao, perfeita
+[GDC 2019] Airborne Sound - Elements Glass
+   Glass,Crush,Debris,Compress,Constant,Heavy,Violent,Uneasy,Neumann  ->  quebra_vidro
+[GDC 2019] Airborne Sound - Power Accents
+   Whoosh,Sound Design,Blast,Energy,Crispy,Very Slow,Crackling Approach  ->  coluna_ini, imp_boom1, imp_boom2
+[GDC 2019] Articulated Sounds - Magic Elements vol.1
+   GROUND IMPACT Large, Falling Rocks, Various 04  ->  c_terra
+   MAGIC AIR Large Whoosh, Swirl, Wind Gust, Foliage 01  ->  asa, c_vento, fenix_asa, imp_voo, levita, moinho e mais 1
+   MAGIC GENERIC Haunted Old Grimoire, Open, Flip Through, Close 01  ->  circulo_grande, max_obscurus
+   MAGIC ICE Whoosh, Ice Bloc, Debris 01  ->  c_gelo, quebra_gelo
+[GDC 2019] BlueZone - District 10 Mothership Sound Effects
+   Bluezone_BC0244_explosion_009_01  ->  c_raio, explode_m, explode_p3, explode_x, quadro
+[GDC 2019] BlueZone - Organic Lifeform Textures
+   Bluezone_BC0249_045_organic_texture_giant_animal  ->  golem
+[GDC 2019] Chris Logsdon - Sci-Fi SFX Pack
+   EnergyGun_Charge1  ->  carga, imp_carga
+[GDC 2019] Eiravaein Works - Nocked
+   Nocked,archery,firing,loose,crossbow1,carbonbolt,atbow,snap,buzz,airy,bright,alt  ->  arco
+[GDC 2019] Impact Soundworks - Super FX 8 and 16-bit Video Game SFX
+   Magic_Teleport  ->  cinza_chega
+[GDC 2019] L.A. Sounds - Transition Movement Pack 002
+   Distorted Sub Drone Medium  ->  coluna_ini, explode_g, explode_g2, explode_x, fenix_onda, max_aeternum e mais 8
+   Sword Ring Scrape Gleam 02  ->  brilho, espelho_abre, fenix_canto, ksaca, perfeita, zumbido
+[GDC 2019] MatiasMacSD - Eradication - Small Pack
+   Planet_Explosion_High-12  ->  explode_g2, fenix_onda
+[GDC 2019] Matt Script - You Me & Debris
+   wood_breaking_cracking_snapping_breaking_peeling_bones_break_snap_crack_13  ->  quebra_madeira
+[GDC 2019] Olivier Girardot - Natural Disasters
+   Rocks Falling from the Sky  ->  chao_treme, desaba, explode_x
+[GDC 2019] PMSFX - Books Alive
+   PM_BA_BOOK_0_29 Book, Open, Paper  ->  livro
+[GDC 2019] PMSFX - Cinenergy
+   PM_CNE_24  ->  lanca_forte
+   PM_CNE_87  ->  barreira_rompe, domo_abre
+[GDC 2019] PMSFX - Industrial Terror
+   Metal_Ringout_DPA4060_10  ->  brilho, circulo0, espelho_reflete, imp_golpe, kchoq0, kchoq1 e mais 10
+[GDC 2019] Rock The Speakerbox - Broken
+   BROKEN - CK - EXPLOSION Boomy Crack  ->  imp_boom1, imp_boom2
+   BROKEN - DESIGNED - MINE SHAFT Wood Metal Stress Very Long 06  ->  desaba
+   BROKEN - DESIGNED - WOOD Break Small  ->  arvore_cai, desaba, quebra_madeira
+[GDC 2019] Rock The Speakerbox - Hero
+   HERO - CK - ARMOR Leather Walk  ->  queda, rolar
+   HERO - DESIGNED - SWORD Unsheathe  ->  ksaca
+[GDC 2019] Rock The Speakerbox - Melee
+   MELEE - DESIGNED - HEADBUTT Crack  ->  caixa, fecha, pouso, quebra_madeira, quebra_metal, quebra_pedra e mais 3
+[GDC 2019] Rock The Speakerbox - Sorcery
+   SORCERY - DESIGNED - MAGIC BLACK Summon Necromancer  ->  negro_coroa, negro_solta
+   SORCERY - DESIGNED - MAGIC ELECTRIC Cast Large  ->  c_raio
+[GDC 2019] Sound Ex Machina - Rolling Objects
+   Wooden cart rolling on concrete 04  ->  moinho
+[GDC 2019] Sound Spark LLC – Gore
+   Melee_Sword_Attack_04  ->  corta, cortaGrave
+[GDC 2019] Sound Spark LLC – Magic Spells, Buffs and Attacks
+   Arcane_Spell_Doppler_Shift_03  ->  atravessa
+   Dark_Spell_Life_Tap_03  ->  purifica, restaura
+   Fire_Spell_Dragon_Trap_03  ->  chama, sopro_fogo
+[GDC 2019] dmt3p - Forest Orchestra
+   Windy storm with trees rustling and bird croaking  ->  tempestade, vortice
+[GDC 2020] 344 Audio - Medieval Battle
+   Sword Scrapes Multiple, Battle, Metal, Slash, Draw  ->  raspa, trava
+[GDC 2020] Articulated Sounds - Magic Elements vol.2
+   MAGIC GENERIC Texture, Shimmer, Processed Glass, Reversed Layer, Disturbing, High  ->  circulo1, cristal_ceu, mana_cheia, santuario
+[GDC 2020] Articulated Sounds - Rare Winds
+   WEATHER WIND Mountain Slope, Strong, Inside Jacket Hood, Sustained Blustery, Gusty, Binaural, Patagonia, LOOP  ->  tempestade, voo
+[GDC 2020] Bluezone - Mountain Dweller - Orc Sound Effects
+   Bluezone_BC0261_mountain_dweller_texture_fire_whoosh_003  ->  chama, chama_forma, cinza_chega, corrente_corre, explode_p3, fenix_asa e mais 8
+[GDC 2020] Bluezone - Wilderness - Flowing Water
+   Bluezone_BC0259_wilderness_flowing_water_waterfall_small_002  ->  cachoeira
+[GDC 2020] David Dumais Audio - Air Magic 1
+   Magic_Ambience_Air19  ->  imp_carga, portal
+   Magic_Spells_CastLong_Air_Charm02  ->  fenix_canto, max_aeternum
+   Magic_Spells_CastShort_Air_Whistling04  ->  arranque2, cinza_sai, levita
+   Magic_Spells_Impact_Air24  ->  airburst, c_vento, imp_boom1, imp_boom2, vortice_solta
+[GDC 2020] David Dumais Audio - Electricity Magic 1
+   Magic_Ambience_Electricity01  ->  ressoa
+   Magic_Spells_CastLong_Electricity11  ->  imp_carga, selo_traca
+   Magic_Spells_CastShort_Electricity_General08  ->  carga_max, cinza_mira, escudo_baixa, escudo_ergue, imp_pulso
+   Magic_Spells_Impact_Electricity25  ->  explode_g2, imp_boom1, imp_boom2
+[GDC 2020] David Dumais Audio - Ice & Frost Magic 1
+   Magic_Ambience_Ice05  ->  mana_carga, santuario
+   Magic_Spells_CastLong_Frost03  ->  c_gelo, espelho_abre
+   Magic_Spells_CastShort_Ice_General24  ->  circulo0, levita, mana_ini
+   Magic_Spells_Impact_Ice13  ->  selo_estoura
+[GDC 2020] David Dumais Audio - Magic Sound FX Pack 1
+   Magic_Ambience_Ice09  ->  negro_ceu
+   Magic_Bonus_ElectricityLoop33  ->  carga, coluna, imp_carga, mana_carga, negro_coroa
+   Magic_Explosion_Short19  ->  arranque, arranque2, arranque3, arranque4, espelho_reflete, explode_m2 e mais 7
+   Magic_Transformation03  ->  circulo1, max_solar
+[GDC 2020] David Dumais Audio - Spells Magic 1
+   Magic_Ambience_Spells_Menacing05  ->  negro_ceu, silencio
+   Magic_Spells_CastLong_Combo_Dark02  ->  max_obscurus, negro_fim
+   Magic_Spells_CastShort_Push14  ->  arranque4, cinza_sai, escudo_baixa, imp_pulso, sem_mana
+[GDC 2020] David Dumais Audio - Water Magic 1
+   Magic_Spells_CastLong_Combo_WaterCombo02  ->  lanca_forte
+   Magic_Spells_CastLong_Water_General05  ->  domo_abre
+   Magic_Spells_CastShort_Water_General07  ->  arranque, imp_some, orbe_solta2
+   Magic_Spells_Impact_Water_Low23  ->  wave
+[GDC 2020] SmartSoundFX – Medieval
+   SWORD Hit Metal 02  ->  kchoq1, kchoq7
+[GDC 2020] Sound Spark LLC - Electric Arcs and Energy
+   Electric_Arc_Deep_Bass_Seamless_Loop_02  ->  mana_carga
+   Electric_Arc_Reverberant_Shock_Long_05  ->  negro_pulso
+[GDC 2020] Soundholder - Cat - Meow Library
+   animals cat Fiona 31 meow mono 192kHz  ->  gato2
+   animals cat blue meow 14 mono 96kHz  ->  gato
+[GDC 2020] The Sound Pack Tree - Money
+   Drop Couple of Gold Coins on Coins 03  ->  moeda
+[GDC 2023] 344 Audio - Cymbals From Hell Vol. 3
+   BELLMisc_Chimes, Atmos, Dark Magic, Unsetting, Magical 01_344 Audio_Cymbals From Hell Vol 3  ->  circulo_grande, santuario_abre
+[GDC 2023] CB Sound Design - Dreamcatcher - The Sound of Dreams & Magic
+   Harp_Glissando_10b  ->  bau, fenix_canto, lugar, mana_cheia, missao, purifica e mais 1
+   Synth_Pad_12  ->  cristal_ceu, lugar, santuario, santuario_abre
+[GDC 2023] CB Sound Design - Whoosh And Push
+   W_a_P_Spell_Whoosh_19  ->  kvento5
+[GDC 2023] David Dumais Audio - Magic Sound FX Pack 2
+   MagicPack2_Air_Soundscapes_Broken002  ->  coluna_fim, restaura, suga
+   MagicPack2_Earth_MeteorShower003  ->  fenix_mergulho
+   MagicPack2_ElectricitySpells_Spell2-002  ->  circulo2
+   MagicPack2_WaterExplosions_Explosion2-004  ->  explode_m2, fenix_onda
+[GDC 2023] David Dumais Audio - Melee Weapons Sound Effects Pack 1
+   METLFric_Designed Metal Sword Sheath 04_DDUMAIS_NONE  ->  kguarda
+[GDC 2023] Dramatic Cat - Horse Carriage - Draft Horse
+   VEHWagn_Wood Cart Roll On Stone Pavement In Courtyard 03_DRCA_HOCA_Kmr81i  ->  carro
+[GDC 2023] Rogue Waves - Druid Magic
+   MAGElem_Water Spell Splash Attack Medium 2_RogueWaves_DruidMagic  ->  c_agua
+   MAGEvil_Dark Spell Dark Energy Attack_RogueWaves_DruidMagic  ->  negro_solta
+[GDC 2024] BluezoneCorp - High Voltage
+   Bluezone_BC0299_electricity_surge_discharge_electrical_arc_crackling_002_01  ->  c_raio
+[GDC 2024] Doex Studio - 90s Anime SFX Pack
+   Laser_Beam_004  ->  raio_sol
+   Noise_Punch_006  ->  imp_golpe, impacto
+[GDC 2024] InMotionAudio - Wood
+   WOODBrk_Snap09_InMotionAudio_Wood  ->  passo_folha, passo_folha2, passo_folha3, passo_folha4
+[GDC 2024] Jake Fielding - Haunted Metal Vol.1 - Cinematic Hits & Impacts
+   DSGNBoom_Cinematic Metallic Hit, Boom, Trailer, Sub_JF_Haunted Metal Vol 1_02  ->  negro_solta
+   DSGNBoom_Cinematic Metallic Hit, Boom, Trailer, Sub_JF_Haunted Metal Vol 1_18  ->  imp_boom1, imp_boom2, max_obscurus, negro_pulso
+   DSGNBoom_Cinematic Metallic Hit, Boom, Trailer, Sub_JF_Haunted Metal Vol 1_60  ->  lugar
+   DSGNBoom_Cinematic Metallic Hit, Boom, Trailer, Sub_JF_Haunted Metal Vol 1_78  ->  santuario_abre
+[GDC 2024] Justsoundeffects - Melee Weapons
+   WEAPArmr_Metal Shield Block Hits_JSE_MW  ->  bate, corrente_prende
+[GDC 2024] Mechanical Wave - Lumberjack
+   WOODBrk_Large Tree Heavy Fall-07_MWSFX_LJ  ->  arvore_cai, desaba, tronco_chao
+   WOODBrk_Tree Crack and Fall-13_MWSFX_TJ  ->  arvore_cai, barril, entulho
+[GDC 2024] Rescopic Sound - Sci-Fi Energy Weapons
+   SCIWeap_Flyby Plasma J 01_RSCPC_SFEW  ->  imp_voo, mana_ini
+   SCIWeap_Shot Pulse YR 05_RSCPC_SFEW  ->  barreira_bate, escudo_ergue, selo_acorda
+[GDC 2024] Rogue Waves - Anime Studio
+   WEAPSwrd_Mecha Energy Sword Cut_RogueWaves_AnimeStudio  ->  imp_golpe, imp_some
+[GDC 2026] 344 Audio - Anime Fight Voices Vol. 1
+   VOXMale_Warrior Opponent Attack, 'Ai yah' 2_344 Audio_Anime Fight Voices  ->  grito
+[GDC 2026] 344 Audio - Anime Fight Voices Vol. 2
+   VOXFem_Anime, Adult Warrior Breaths 40_344 Audio_Anime Fight Voices Vol 2  ->  ofego
+[GDC 2026] 344 Audio - Christmas Vol. 1
+   MAGMisc_Magic Christmas Bells 2_344 Audio_Christmas  ->  cristal_ceu
+[GDC 2026] 344 Audio - Historical Weapons Vol. 2
+   WEAPSwrd_Sword Slide Cuts, Metallic, Impact CM4 2_344 Audio_Medieval Weapons Vol 2  ->  corta2, espada_voa, imp_some, kgume0, kgume1, kgume2 e mais 8
+[GDC 2026] David Dumais Audio - Melee Weapons Sound Effects Pack 2
+   METLFric_SWING SCRAPE Swift Melee Weapon Swing With A Long Blade 14_DDUMAIS_MWP2  ->  raspa, trava
+   METLImpt_METAL SWING HIT Weapon Swing To Metallic Body Impact And Resonant Tail 01_DDUMAIS_MWP2  ->  barreira_bate, quebraG
+[GDC 2026] Epic Stock Media - Anime Game
+   DSGNStngr_Power Up Bright Positive Successful Light Saturation Crash Shimmer 05_ESM_AG  ->  espelho_reflete, selo_acorda
+   EXPLDsgn_Explosion Small Blast Enemy Death Crunchy Boom Cartoon Noisy Crash Impact Delay 03_ESM_AG  ->  explode_p, imp_boom1, imp_boom2, orbe_conj, quadro
+   FGHTImpt_Combat Punch Impact Light Hit Delay Crunchy Vintage Quick Smack 05_ESM_AG  ->  explode_p2, imp_golpe, impacto, soco4
+[GDC 2026] Epic Stock Media - Synthesized Nature Loops and Sounds
+   FIREBurn_Loop Elements Fire Crackling Crunchy Flame Burn 03_ESM_SNLS  ->  escudo, fogo
+[GDC 2026] Epic Stock Media - Tower Defense Game
+   DSGNStngr_Action Deploy Units Sword Slice Special Move Layered Swish 04_ESM_TDG  ->  imp_golpe

@@ -1,0 +1,187 @@
+ELDÁRIA · NOTAS DO PODER 6 E DAS VOZES
+
+ONDE MEXER
+Os valores ficam em js/jogo.js. Procure "genese": mana, tempo dos estágios, dano, duração,
+espera (rec, em segundos), distância mínima e máxima. A área nasce da conta raio do poder 5
+x raiz de 20 (25 m -> 111,8 m), então muda sozinha se o poder 5 mudar.
+As vozes estão em dados/som_voz_*.js. Nomes, momentos e intensidade ficam
+na tabela VOZES, também em js/jogo.js.
+
+ESTÁGIOS (área em relação ao máximo)
+I 3 s, 4 círculos, 150 de mana, 10%      II 6 s, 8, 300, 20%      III 10 s, 12, 500, 35%
+IV 14 s, 18, 750, 50%    V 18 s, 24, 1000, 70%    VI 22 s, 30, 1250, 85%    VII 25 s, 36, 1500, 100%
+Círculos auxiliares: até 256 nas qualidades Alta e Ultra, menos nas mais leves. Os principais
+são sempre os mesmos. Dano e área não mudam com a qualidade.
+
+REFERÊNCIA HISTÓRICA DO CÓDIGO-FONTE ANTERIOR À EDIÇÃO JP
+negro.js (poder 6), voz.js (vozes). Alterados: poderes, efeito, circulo, cine, terreno, veg,
+estrutura, audio, jogador, hud, provas, core, main.
+
+
+ELDÁRIA · EXPANSÃO DO FOGO (15 MAGIAS NOVAS)
+
+ARQUITETURA (código-fonte separado por arquivo; no jogo tudo está reunido em js/jogo.js)
+magias     registro central: nomes, elemento, classificação, categorias, números, camadas de
+           atributos, regras contra monstros e contra jogadores, matriz de cancelamento
+estados    efeitos temporários com origem, duração, acúmulo, resistência e remoção
+barreira   integridade, interceptação, sobra de dano, ruptura; vale para as quatro defesas
+combate    projéteis de outros donos, dano em jogador e aliados, devolução
+formas     funil, correntes, lâminas, vulto do personagem
+chamas     13 magias; fenix: Santuário e Fênix; arena, grimorio, icones: interface e testes
+Alterados: poderes, circulo (três cores), voz, provas, hud, jogador, main, estilo, pagina
+
+ATRIBUTOS
+Valor = base x nível x melhoria x personagem x equipamento x efeito temporário x regra de
+combate. A base nunca muda. Hoje só a base, os efeitos e a simulação da arena estão em uso.
+
+O QUE FOI TESTADO (medido em execução automática)
+Seis espaços, sétima recusada, sem repetição, troca sem zerar recarga; mana das magias de
+toque; escudo normal, perfeito, rompido e pelas costas; muralha 40 e 120, aliado atrás dela;
+espelho perfeito e tardio, flecha e golpe forte recusados, sem devolução dupla; passo e
+cinzas contra paredes e em 60 pontos da capital; sopro 12, lâminas 60, vórtice 150, correntes
+25, selo 35; prisão de 3 s, 1,65 s e 0,75 s e depois imune, 1,05 s em chefe, 1,2 s contra
+jogador; égide nos quatro lados e onda de 30 mais a energia; santuário de 1200, 12 s; fênix
+com cinco investidas; purificação por grau; cancelamentos, fila, combos, limpeza no fim.
+As seis magias antigas mantêm os valores de antes.
+
+DESEMPENHO
+Lógica por quadro num computador de teste sem placa de vídeo: média de 1 a 3 ms por magia,
+pico de 35 ms com o vórtice dentro da capital. Memória estável em uso repetido. A taxa de
+quadros numa GTX 750 Ti não foi medida.
+
+LIMITAÇÕES
+Não há inimigos fora da arena, então defesas e controle só têm uso real nela por enquanto.
+Sem multijogador: as regras contra jogadores existem apenas como números.
+A barreira deixa passar o próprio jogador e as magias dele, de propósito.
+
+COMBATE COM ESPADA E PUNHOS
+Ver COMBATE-MARCIAL.txt. Assets novos e licenças em MANIFESTO-ASSETS.txt.
+Moradores: MORADORES.txt e RELATORIO-MORADORES.txt.
+"Sem multijogador" continua valendo. Já existem inimigos fora da arena (js/marcial/reino.js).
+
+VERSÃO 12: AMIGOS PELA REDE (js/rede/amigos.js)
+As linhas acima que dizem "sem multijogador" valem só para as versões anteriores.
+WebRTC com dois canais: um confiável (golpes, eventos, conversa) e um rápido (posições). Cada computador
+resolve o dano no próprio corpo; o anfitrião resolve inimigos e moradores. Corpo de fora é um lutador com
+f.longe, que o núcleo não simula. Toda mensagem tem formato, faixa de valores e frequência conferidos.
+Testes: testes/amigos.js e testes/amigos_moradores.js, no código-fonte.
+
+VERSÃO 13: ÁUDIO E ABALO (js/jogo.js)
+Mixer: função A. Sons por nome em dados/som_indice.js; pacotes lidos sob demanda. Ver AUDIO-JP.md.
+Abalo: procure "---------- abalo". Tudo sai de reservas fixas: até 64 blocos, 3 rachas e 3 cúpulas, menos nas
+qualidades leves. abalo(ponto, força) é chamado por toda explosão; a força vai de 0,5 a 6.
+  1,25 ou mais: blocos de terra, onda que dobra árvores e capim
+  1,7: lajes na borda e chão rachado      2: cúpula, parede de poeira, bola de fogo
+  2,6: quadro de impacto e câmera lenta curta      3: faixas de cinema
+levita(): pedras que sobem enquanto o poder carrega. succao(): o silêncio antes do golpe.
+Opções respeitadas: tremor, reduzir clarões, menos partículas, cinemática e qualidade.
+
+VERSÃO 14: DESEMPENHO (js/leve.js)
+O gargalo medido era o processador, não a placa de vídeo. Números em RELATORIO-DESEMPENHO.pdf.
+  junta      pessoas e bichos viram menos malhas ao carregar (animais com cor por vértice, userData.tinge)
+  aquece     corta, explode e quebra exemplos na tela de carga: nenhum efeito precisa ser compilado durante a luta
+  antes/depois  só durante o desenho, troca corpos distantes por versões leves e tira o que está fora da tela
+  sombra     o mapa de sombras recebe a versão mais simples e só quem está na área
+  fixos      sol, vento e névoa vão uma vez por quadro para cada efeito (marca _fx)
+  solta      devolve a memória de cada lutador que sai de cena
+js/motor3d.js tem dois ajustes sobre o three.js: a marca _fx/_se no envio de valores e a marca _v, que pula ossos vazios.
+Se trocar a versão do three.js, refaça os dois.
+Regra ao criar efeito novo: ponha um exemplo dele em LEVE.aquece, senão a primeira vez dele trava.
+O número de luzes não pode mudar durante o jogo: isso recompila todos os efeitos.
+O ajuste automático só baixa a resolução quando quem atrasa é a placa de vídeo (LEVE.st.js).
+Pausa > Mostrar fps mostra: fps, tempo do processador (mundo + desenho), chamadas de desenho e triângulos.
+
+VERSÃO 14.1: MOVIMENTO, VOZ E EXPLOSÃO
+Câmera: segue1() mantém o mesmo atraso com quadros curtos ou longos. Antes ele variava e o personagem pulava na tela.
+Sombra: refeita em todo quadro enquanto o personagem se move; parado, a cada dois.
+compasso(): em telas de 120 Hz ou mais que não mantêm a taxa, desenha uma vez a cada duas, sempre no mesmo passo.
+Voz: o grito de um golpe cede lugar à fala da magia. As falas das magias equipadas ficam sempre na memória (fixaVozes).
+Explosão: sem câmera lenta. No celular, sem o filtro de cor na tela inteira. Corpos atingidos entram um por quadro.
+Fumaça e fogo diminuem só quando o aparelho está abaixo de uns 42 quadros por segundo.
+
+VERSÃO 15: CASTELO, TÁTICA E IPHONE
+js/castelo.js monta o prédio (modelos, colisores, pontos por andar e selos). As etapas e os inimigos ficam em CAST, js/marcial/reino.js.
+Inimigos com 'tat' (0 a 3) usam I.tatica: pressionam, medem, chamam o golpe, recuam, punem erro e cruzam lâminas.
+'nivel' (0 a 6) libera magias, com custo em I.CUSTO e execução em M.magiaIni. instinto(): defesa reflexa do espadachim treinado.
+A armadura imperial tem 'sela': ver selada() em nucleo.js (sangramento, queimadura, magia e fôlego).
+Mouse: o navegador repete avisos de movimento sem o cursor sair do lugar. Eles são ignorados em entrada(); teste em testes/mouse_parado.js.
+iPhone: node ferramentas/iphone.js monta a edição em saida/iphone, com sons em AAC. Testada no WebKitGTK, não num iPhone de verdade.
+
+VERSÃO 16: TECLAS, BARREIRAS, DEBATE E FORMAS DA ESPADA
+Teclas: G.espacoDe() liga Z X C V B N aos espaços de magia. Teclas trocadas em versões antigas voltam ao padrão uma vez (cfg v 10).
+Barreiras: números em NUM, js/jogo.js (resist, gasto por segundo). sustenta() mantém enquanto a tecla está apertada; segura() barra corpos; mundo.barreira(), em combate.js, para a espada.
+Debate: REGRAS.confronto em dados.js (chance, dura, empurra) e debate()/passoDebate() em nucleo.js.
+Combo: reage() em nucleo.js. Contra o jogador, um inimigo prende por vez; há limite de golpes e 0,7 s livre ao levantar.
+Formas: campo 'segunda' de cada técnica em dados.js; salto, cambalhota e giro em N.arco e corpo.js; fogo em X.forma, chama.js.
+Passo Relâmpago (E): REGRAS.avanco (alc, livre, rec). Fitas de luz: X.fita/X.segueFitas. Grande-angular: X.abre(graus, tempo).
+Testes no jogo: testes/v16.js 0 a 3; quadros das poses: testes/formas_ver.js e testes/dash_ver.js.
+
+VERSÃO 17: IMPULSO, NÍVEL, FORÇA DO CLIQUE E MAGIAS NOVAS
+Impulso: js/marcial/impulso.js (M.imp). Estado 'impulso' com fases carga, corre e fim. Alcance e velocidade: alcance(p) e veloc(p). A mira é mira(p).
+Rastro: fila de nós que estouram atrás do corpo; vala em G.abalo.sulco, grama em limpaMato, blocos e rachas das reservas fixas.
+Som do impulso: trocado na versão 18.1 por gravações do banco.
+Força do clique: D.NIVEL em dados.js; ritmo, pressao, velGolpe, disputa e desvia em nucleo.js. Impacto contra lutadores: atropela.
+Nível: cfg.nivel de 1 a 10 (M.poeNivel). Também liga os degraus de CAMADAS.nivel['*'], que valem para todas as magias.
+Barreira pessoal: M.guardado(), em combate.js, protege de todos os lados e trava o ataque de quem segura.
+Magias: FAZ.mare, FAZ.fenda e FAZ.estrela em js/jogo.js. As malhas nascem em iniNovas(), para compilar no carregamento.
+Falas novas: ferramentas/audio/nov17.py e voz17.py acrescentam aos bancos sem refazer o resto. Falas geradas depois disso por monta.py precisam incluir as três.
+Testes no jogo: testes/v17.js 0 a 3; testes/v17m.js 0 a 2 (magias); testes/v17f.js (fotos do impulso).
+
+VERSÃO 18: IMPULSO QUE PERSEGUE, EXECUÇÃO, CASTELO E PVP
+Sons do impulso: imp_* no banco de luta, receitas em ferramentas/audio/r18.py e banco18.py. Nada é gerado na hora.
+Impulso: não mexe mais no terreno. Escolhe o alvo pela mira ou pelo Tab, persegue e golpeia; com menos de metade da carga não mata de uma vez quem está acima de 40% de vida.
+Execução: js/marcial/execucao.js (M.cine) cuida de câmera, tempo, sangue, osso e cérebro. Finais em EXEC, em nucleo.js.
+Execução entre amigos: mensagens x e xs em js/rede/amigos.js. O dono do corpo confere o pedido e os dois lados passam a mesma sequência.
+Castelo: percorre() e impacto() quebram paredes, lajes e teto. miraChao() para na parede, e em inimigo na linha da mira.
+Testes no jogo: testes/v18.js 0 e 1; execucao.js; pvp.js modo semente; magia_mira.js magia quadros; castelo_magia.js e castelo_volta.js (REINO=1); som_e.js (grava a saída de som do E e mede o centro da câmera); amigos.js (duelo em dois navegadores).
+
+VERSÃO 19: FERIDAS DE MAGIA, GUARDIÕES DO CÉU, PESO DOS DESTROÇOS E MANA
+Feridas: sofreMagia() escolhe a parte pelo caminho do golpe (passagem). laminaMagica corta, perfura abre buraco, doi cuida de dor e súplica. Desenho em entranhas.js e gore.js; mão na ferida e joelhos em corpo.js.
+Vozes de dor: npc_*_dor_*, receita em ferramentas/audio/banco19.py.
+Impulso: lascas() e pisada() em impulso.js. As pedras saem da reserva fixa de blocos; as alturas do terreno não mudam.
+Ilha: ilhaCeu() em jogo.js (G.ceuIlha). Guardiões em js/marcial/ceu.js: CFG tem velocidades, dano e quantos lutam; GENTE tem vida e mana; USO diz quando cada magia serve.
+Magia do jogador nas mãos de um inimigo: M6.npc em jogo.js. Durante o cálculo, posição, mira, mana, pose e lista de alvos trocam de lugar (dentro) e voltam ao fim. Uma magia nova em FAZ já serve para eles, basta entrar em USO.
+Destroços: Bloco.bateu racha o chão e bate no que está embaixo, no máximo três vezes; G.mar.esmaga fere quem está no caminho.
+Suprema: FAZ.genese; custo fixo de 1500, sem desconto de nível. Corrigida a mira durante a câmera de cinema.
+Testes no jogo: REINO=1 node testes/v19.js 0 a 6.
+
+VERSÃO 20: LUTA NO CÉU, MAGIA TELEGUIADA, SENTIDO DE PERIGO E DEFESA NO RITMO
+Voo: js/marcial/voo.js (M.voo). CFG tem distâncias da trava, avanço da espada, curva dos projéteis e tempos da esquiva.
+Teleguiada: guia (projéteis do jogador e dos Guardiões) e guiaH (inimigos comuns). Perto do alvo o projétil para de corrigir; a esquiva solta a perseguição. Dentro de M6.npc.dentro o objeto do jogador guarda os dados do inimigo: use M.voo.EP para a posição verdadeira.
+Perigo: sente() calcula o que chega e o lado, e pinta #perigo (css/marcial.css). Opção em M.cfg.perigo.
+Sons: voo_* e passa_*, receitas em ferramentas/audio/r20.py e banco20.py.
+Defesa no ritmo: ritmoDefesa() em nucleo.js, números em D.REGRAS.ritmo (folga do nível 1 ao 10, passo mínimo entre cliques, custo, quantas quebram o combo).
+Testes no jogo: REINO=1 node testes/v20.js 0 a 4; node testes/v20.js 5 e 6 (defesa no ritmo); regras em testes/regras.js.
+
+VERSÃO 21: CONTINENTE DE ELDORIA
+Mapa: ferramentas/mundo/gera.py gera dados/mundo.js (mesmo formato e tamanho de grade da versão 20). ferramentas/mundo/mapa.py pinta imagens/mapa.jpg a partir dos campos do gerador.
+js/mundo/feras.js: corpos das criaturas, montados por plano (quadrúpede, bípede, gosma, serpente, alado...) a partir de peças simples; uma malha com ossos por criatura, um material por espécie de efeito.
+js/mundo/bestiario.js: lista das espécies e dos golpes. js/mundo/monstros.js: nascimento, estados, golpes com aviso no chão, travas e barras. No máximo 9 soltas perto do jogador; longe de 130 m somem. Corpos são reaproveitados.
+js/mundo/masmorras.js: dez masmorras contando o Castelo de Noxarath. Só um andar existe na memória; as peças são compartilhadas. O andar é um labirinto em grade de 3,2 m, com caminho garantido da entrada à saída.
+js/mundo/eldoria.js: regiões, nível, guilda, serviços, relíquias, chefes, acontecimentos e segredos. As placas são uma malha só com um atlas. Nada cria luz ou material durante o jogo; os materiais entram em LEVE.aquece por MONSTROS.amostras().
+Guardado em eldaria2.eldoria. Se eldaria2.mapa for diferente de MAPA, posição, mundo, reino e moradores guardados são apagados uma vez.
+Clima: cicloDia lê as máscaras do terreno. O império usa só a posição do jogador (G.imperio). Na neve e nas cinzas a chuva não cai (G.seco); na neve, vira nevasca.
+Testes: REINO=1 node testes/eldoria.js servicos|missoes|eventos|segredos|chefes|salva; testes/masmorras.js '[0..8]'; testes/monstros.js '[parte,partes]'.
+
+VERSÃO 22: MONSTROS LUTADORES, RELEVO E CAPITAL
+js/mundo/povos.js diz, por espécie, aparência e estilo de luta (campo luta). js/mundo/seres.js esculpe o corpo no esqueleto dos espadachins, aos poucos (SERES.trabalha), para não travar. js/mundo/guerreiros.js cria o lutador com M.npc e mantém a interface antiga da criatura (m.est, m.hp, aoMorrer...). Espécie com luta passa por ali; as outras continuam em monstros.js.
+Feras contra lâmina: trava() em monstros.js. Só quando os dois golpes se encontram. Cria um lutador temporário com arma "garra" e usa o debate do núcleo; disputa() acompanha e decide quem fica tonto. O temporário sai de ar.L no fim, na morte e na remoção.
+Relevo: gera.py ganhou colinas e vales (R3, R4, vale), serras do interior, pitões (PIT) e o cais de Valtherion. A rampa das estradas é limitada a 0,22 antes de aplainar o caminho. Área plana (menos de 8% de inclinação) caiu de 33% para 17% da terra.
+js/mundo/cidade.js: CIDADE.modelos (quarteirões, torres, cais, carga), CIDADE.capital (preenche a cidade), CIDADE.vila, CIDADE.fachadas e CIDADE.imperio. Cada quarteirão é uma peça só, com versão simples para longe, por isso a cidade cheia custa poucas chamadas de desenho. Os fachos das masmorras são uma malha única. Nenhuma luz nova fixa.
+Rocha de longe usa mais a textura em escala grande, para não aparecer quadriculado (cam() no material do terreno).
+Testes: os de criaturas, masmorras e Eldoria precisam de REINO=1.
+
+
+ELDÁRIA 23 · RIBEIRA
+js/mundo/solares.js: SOLAR.solar({...}) monta uma casa a partir da planta; "vivo" abre o primeiro andar de cima. Peças com denso:1 trocam para a versão simples mais cedo.
+js/mundo/ribeira.js: RIBEIRA.modelos (peças), RIBEIRA.porto (antes do cais da capital, para reservar o lugar) e RIBEIRA.monta (castelo, pontes, muretas, ruas e casas).
+RIBEIRA.assa(balde, luzes): guarda o clarão das tochas na cor dos vértices; não cria luz de verdade.
+TOM_ARQ em js/jogo.js corrige a cor de cada textura de construção. G.bruma é a névoa do vale.
+O relevo novo está em ferramentas/mundo/gera.py; rode-o e depois mapa.py, e aumente MAPA.
+
+Vídeo e salão de banquetes (versão 23)
+- ferramentas/monta_filme.py junta os quadros de filme.js, cria os quadros intermediários (10 -> 24 por segundo), põe títulos e música
+  do jogo e, se receber um vídeo de referência, monta também a comparação lado a lado.
+- O ofício "convidado" (js/npc/dados.js) é de quem fica sentado nos salões do castelo do rio: não tem turno nem volta para a capital.
+- Peso medido no Alto, triângulos por quadro, 22 -> 23: capital 861 mil -> 959 mil; margem do rio 740 -> 958 mil;
+  Ribeira 979 mil -> 1,25 milhão; pátio do castelo do rio 735 mil -> 1,20 milhão (antes ali era campo vazio).

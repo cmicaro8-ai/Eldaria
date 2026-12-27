@@ -1,0 +1,9 @@
+// uso: REINO=1 node testes/npc_briga.js (abre um Chromium próprio, precisa do pacote playwright)
+// decisões de briga NPC x NPC, rendição, guarda contra jogador, pós-luta
+require('./kit')((a)=>{const V=VIDA,M=V.M,j=jogo,L=V.luta;j.setQ(2);j.G.hour=11;j.G.comecou=true;const v=M.vm.get('aldermark');j.J.teleporte(425,655);const p=(n)=>{for(let i=0;i<n;i++)j.passo(1/60)};p(240);const R={};K.w=400;K.h=300;
+const L0=M.perto.filter(q=>!q.morto&&!q.dentro&&!q.cv&&q.lod<2&&q.hs==='rotina'&&q.luta>.3);const x=L0[0],y=L0.filter(q=>q!==x).sort((a,b)=>Math.hypot(a.x-x.x,a.z-x.z)-Math.hypot(b.x-x.x,b.z-x.z))[0];j.J.teleporte(x.x+5,x.z+5);p(20);V.tela.sel(x);V.tela.AC.briga();
+R.b=[x.nome+' '+x.oficio,V.tela.sel().nome];const T=[];for(let k=0;k<8;k++){p(120);T.push([...L.vivos.values()].map(n=>[n.pessoa.nome,n.pessoa.hs,n.f.est,Math.round(n.f.hp),n.f.stats.golpes].join(' ')).join(' | '));if(k==2&&x.corpoLuta)K.foto({p:x.corpoLuta.f.p,yaw:0},.9,4.5,1.8,.9)}R.T=T;
+R.b1=M.G.filter(q=>q.mem.some(m=>m.k==='crime'&&m.q>=0)).length;
+// rendição: pessoa medrosa atingida pelo jogador
+const z=M.perto.filter(q=>!q.morto&&!q.corpoLuta&&!q.dentro&&!q.lei&&q.hs==='rotina'&&q.luta<.3)[0];if(z){const D=NPC_DADOS;const per=(k,w)=>z.per[D.PER.indexOf(k)]=w;per('coragem',12);per('medo',80);per('sobrevivencia',95);per('orgulho',5);z.vila.temGuarda=0;j.J.teleporte(z.x+1.2,z.z);p(2);const n=L.encarna(z);n.f.hp=30;MAR.ar.tiraVida(n.f,8,MAR.f);MAR.ar.emite('ferida',{f:n.f,de:MAR.f,dano:8,regiao:'torso',seg:0,ponto:{x:z.x,y:z.y+1,z:z.z},corte:'contusao',g:'jab'});p(40);R.z=[z.nome,z.hs,n.f.est,Math.round(n.f.hp),z.eu|0];if(z.corpoLuta)K.foto({p:n.f.p,yaw:n.f.yaw},.5,2.6,1.6,1);const c=NPC_FALAS.conversa(z,V);R.cz=[c.ola,c.op.map(o=>o[0])];R.r=c.op[0][1]();p(200);R.z2=[z.hs,!!z.corpoLuta,!!z.c]}
+R.erro=MAR.S.erro&&MAR.S.erro.stack?.slice(0,400);R.esc=L.erroEsc;R.st=L.st;return Object.assign(R,{f:K.folha(2)})},'l2')

@@ -1,0 +1,84 @@
+ELDÁRIA · MANIFESTO DO QUE FOI ACRESCENTADO NO COMBATE
+
+Movimentos (dados/animacoes.js)
+  Universal Animation Library 1 e 2, edição Standard gratuita. Autor: Quaternius. Licença: CC0 1.0.
+  Página do autor: https://quaternius.com
+  Cópias usadas: repositórios públicos J-Ponzo/gltf-universal-animation-library e
+  NafisRayan/Animate-Rigged-Humanoid-No-Blender, no GitHub.
+  Atribuição: não exigida, incluída por cortesia. Alteração: reamostrados a 30 quadros por segundo.
+  Uma cópia da edição paga (Pro) apareceu na busca e não foi usada.
+
+Herói e inimigos (dados/anime.js)
+  Amostras oficiais do VRoid: HairSample_Male, Sakurada_Fumiriya e Vita. Autor: pixiv, projeto VRoid.
+  Licença: CC0 1.0. Cópia usada: https://github.com/madjin/vrm-samples
+  Alteração: convertidas para o esqueleto do jogo, reduzidas e recoloridas (ferramentas/anime).
+  Atribuição: não exigida, incluída por cortesia.
+
+Sons de combate, magias, ambiente, música e falas em japonês: veja audio/CREDITOS.txt.
+
+Texturas do chão e das construções (dados/texturas.js)
+  As mesmas de antes (Poly Haven e Quaternius, CC0), repintadas por ferramentas/anime/pinta_texturas.py.
+
+Feitos para este jogo, por código: katana e bainha, haoris e estampas, máscara e chapéu, golpes de
+katana, todos os efeitos de fogo, choque e poeira.
+Nada foi retirado de outro jogo. O vídeo enviado serviu só como referência de ritmo e de mecânicas.
+
+Trajetória da lâmina (dados/golpes.js): medida a partir desses movimentos.
+Espadas, bainhas, armaduras, sangue, tripas, órgãos, ossos, pedaços, gelo e cinzas: geometria e materiais feitos por código.
+
+O restante do jogo mantém os créditos do LEIA-ME.txt e de audio/CREDITOS.txt.
+
+Moradores (js/npc): usam os modelos e movimentos já listados. Textos e simulação são do jogo.
+
+VERSÃO 12
+Esteiras, curativos, perna de pau, escadas dos salões e a simulação dos moradores foram feitos para este jogo, por
+código.
+
+VERSÃO 13
+Todo o áudio foi trocado. Fontes, licenças e a lista das gravações usadas em cada mixagem: audio/CREDITOS.txt.
+  Sonniss GameAudioGDC (uso livre em projetos; proibido redistribuir as gravações avulsas)
+  OpenGameArt (CC0 1.0)
+  Modelos de voz do AivisHub (ACML 1.0)
+Círculo mágico, crateras, blocos, rachas, cúpula de choque, onda no capim e quadro de impacto: feitos por código.
+Os vídeos enviados serviram só de referência medida. Nenhum som, imagem ou voz foi retirado deles.
+
+VERSÃO 14
+Nenhum recurso novo. js/leve.js foi feito para este jogo. js/motor3d.js é o three.js r170 (licença MIT) com dois ajustes
+pequenos de desempenho, descritos em NOTAS-TECNICAS.txt.
+
+VERSÃO 15
+Castelo da Noite, Armadura do Sol Partido, Aço da Noite e Presa da Noite: geometria e materiais feitos por código neste projeto. Nenhum arquivo externo novo.
+
+VERSÃO 16
+Formas da espada, debate, fitas do Passo Relâmpago, poses de dash e estouro de tela: feitos por código neste projeto. Nenhum arquivo externo novo.
+O vídeo indicado não pôde ser baixado; só a capa e três quadros de prévia públicos foram olhados como referência. Nada deles está no jogo.
+
+VERSÃO 17
+Impulso carregado, rastro, sons do impulso e as magias Maré Escarlate, Fenda Vulcânica e Estrela Rubra: feitos por código neste projeto, com nome, forma e cores próprios.
+Falas das três magias: sintetizadas com os mesmos quatro modelos de voz já listados neste manifesto, com textos escritos para o jogo.
+Nenhum arquivo externo novo. Nenhuma técnica, personagem, som ou imagem de anime ou de outro jogo foi copiada.
+
+VERSÃO 18
+Cena de execução, poeira e estouro do impulso, quebra do castelo: feitos por código neste projeto. Nenhum arquivo externo novo.
+Versão 18.1: os sons imp_* do impulso são mixagens novas das mesmas gravações da Sonniss e do OpenGameArt já creditadas em audio/CREDITOS.txt. Os vídeos enviados serviram de referência de medida; nenhum trecho deles está no jogo.
+
+VERSÃO 19
+Ilha, Guardiões, feridas, pedras e meteoro: feitos por código neste projeto, com as texturas e modelos já listados. Nenhum modelo ou imagem externa nova.
+Vozes de dor e súplica (60 falas npc_*_dor_*): geradas para este jogo com Style-Bert-VITS2 e os mesmos modelos do AivisHub já creditados em audio/CREDITOS.txt, com a mesma licença (ACML 1.0).
+
+VERSÃO 20
+Poses e efeitos de voo, aviso de perigo e magia teleguiada: feitos por código neste projeto. Nenhum modelo, imagem ou animação externa nova.
+Sons voo_* e passa_*: mixagens novas das gravações já creditadas em audio/CREDITOS.txt.
+
+VERSÃO 21
+Continente de Eldoria, criaturas, masmorras, relíquias, placas, casas nas árvores, árvore ancestral, termas e arena: relevo, formas, cores e movimentos feitos por código neste projeto. Nenhum modelo, imagem, som ou animação externa nova.
+imagens/mapa.jpg: pintado por ferramentas/mundo/mapa.py; moldura, rosa dos ventos e barcos vêm da pintura anterior deste mesmo projeto.
+Os nomes de lugares e personagens vêm do documento de projeto enviado pelo dono do jogo.
+
+VERSÃO 22
+Corpos dos monstros (js/mundo/seres.js), armas deles, quarteirões, alcácer, cais, barcos, fachadas das masmorras e relevo: formas, cores e movimentos feitos por código neste projeto, com as texturas já listadas. Nenhum modelo, imagem, som ou animação externa nova.
+O vídeo enviado e o modelo pago "Reino Medieval Low-poly" (CGTrader), indicados pelo dono do jogo, serviram só de referência visual. Nada deles foi copiado, comprado ou extraído.
+
+VERSÃO 23
+Castelo do rio, vila da Ribeira, porto, pátio dos canhões, salões, taverna e as 16 casas (js/mundo/solares.js e js/mundo/ribeira.js): formas, cores e móveis feitos por código neste projeto, com as texturas já listadas. Nenhum modelo, imagem, som ou animação externa nova.
+O trailer "Medieval Kingdom Megapack" (pacote pago da Unreal), enviado pelo dono do jogo, serviu só de referência visual de composição. Nada dele foi copiado, comprado ou extraído.

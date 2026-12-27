@@ -1,0 +1,84 @@
+ELDÁRIA · COMBATE MARCIAL: ESPADA, PUNHOS E MUTILAÇÃO
+
+ARQUIVOS
+js/marcial/dados.js     armas, armaduras, golpes, regiões do corpo, domínio, perfis: os números ficam aqui
+js/marcial/nucleo.js    regras puras, sem tela: estados, acertos, defesa, confronto, corpo, armadura
+js/marcial/ia.js        comportamento dos espadachins (mesmos comandos e custos do jogador)
+js/marcial/rede.js      servidor com autoridade, previsão, correção e interpolação (biblioteca, ver LIMITAÇÕES)
+js/marcial/corpo.js     mistura de animações, pés, mãos e olhar
+js/marcial/pecas3d.js   modelos das espadas, bainhas e armaduras, rastro da lâmina
+js/marcial/entranhas.js ferida aberta, tripas, órgãos e ossos
+js/marcial/gore.js      corte da malha, corpos soltos, sangue, gelo, cinzas
+js/marcial/combate.js   ligação com o jogo: entrada, magia, sons, armas no chão, morte e volta
+js/marcial/reino.js     inimigos no mapa: lugares, grupos, percepção, turnos de ataque, volta
+js/marcial/tela.js      barras, corpo, confronto, menu de teclas, painel de testes
+js/marcial/gente.js     personagens em estilo anime
+js/marcial/chama.js     efeitos: arcos, fogo, faíscas, poeira
+dados/animacoes.js, dados/golpes.js   movimentos e trajetória medida da lâmina
+
+CORTE REAL
+O golpe da katana percorre um plano de verdade. Cada parte do corpo que esse plano atravessa é
+cortada ali, na ordem em que o fio chega. Atravessar gasta força (CORTE, em dados.js): um braço no
+caminho deixa menos força para a barriga.
+Mira: a câmera olhando para baixo leva o corte às pernas; reta, ao tronco; para cima, ao pescoço e à cabeça.
+Sem proteção: golpe leve abre a carne; no ventre, corte fundo solta as tripas; forte ou repetido, atravessa.
+Com armadura: a lâmina para na peça até ela quebrar. O couro deixa barriga e garganta expostas.
+Chefes e lugares de nível alto exigem mais força para serem atravessados ("fibra").
+Seu personagem: abre ferida sempre, mas só perde membro já enfraquecido, e o tronco só no golpe que mata.
+Conjuntos de armadura por partes: CONJUNTOS, em dados.js.
+
+COMO CRIAR UMA ESPADA
+Acrescente uma entrada em ARMAS (dados.js) com peso, alcance, dano, durabilidade, golpes e
+modelo. Existem três modelos prontos: "katana", "longa" e "montante".
+
+CORPO E MUTILAÇÃO
+Regiões: cabeça, pescoço, torso, braços, mãos, pernas e pés, cada uma com integridade.
+A armadura daquela peça absorve primeiro. Com a peça zerada, ou sem armadura, a lâmina corta no
+ponto exato do contato. Corte fraco deixa o membro pendurado; o golpe seguinte arranca.
+Braço da arma perdido: a espada cai. Com a esquerda, ataque 50% mais lento e menos preciso.
+Uma perna: manca a 50%. Duas: rasteja a 10%. Cabeça ou tronco partido: morte na hora.
+Hemorragia grave: 4,6 de vida por segundo por ferida, teto de 8. Um membro perdido e não
+estancado matou em 21,8 s, tanto o jogador quanto o espadachim.
+Fogo: queima a região, fecha a ferida, e o golpe forte arranca, explode ou reduz a cinzas.
+Gelo: congela a região, que se estilhaça no golpe seguinte.
+Perfis: contra o ambiente e mundo aberto cortam ao primeiro golpe limpo; duelo exige o membro já
+enfraquecido; competitivo não mutila.
+
+KATANA: ONDE MEXER
+js/marcial/dados.js: ARMAS.katana (golpes, técnicas), GOLPES (tempos, ângulos, alcance, recarga) e
+REGRAS (dash, escapa, choque, queda, executa). js/marcial/chama.js: efeitos. js/marcial/gente.js:
+personagens; M.LOOKS tem as seis aparências dos inimigos. js/marcial/corpo.js: poses.
+Tempos: um corte da sequência a cada 0,22 a 0,30 s; dash de 5,8 m em 0,20 s, duas cargas.
+Para voltar ao confronto de lâminas antigo: REGRAS.confronto.modo = 'disputa'.
+
+O QUE FOI TESTADO
+Regras fora do jogo (node testes/regras.js): 139 passaram, 0 falharam.
+Dentro do jogo: guarda, aparo, esquiva, sangramento, estancar, morte e volta, espada quebrada;
+as 21 magias com o cajado e com a katana na mão, sem erro; quatro sessões de 40 s de entradas
+aleatórias, sem erro; invocar, percepção, retirada, vitória, mapa, salvar e reconstruir o mundo.
+
+INIMIGOS NO REINO
+Grupos, nomes, armas e distâncias ficam no começo de js/marcial/reino.js (CFG e TIPOS).
+84 lugares: 27 acampamentos, 12 emboscadas, 11 torres, 10 portais, 9 marcos, 8 campos de
+desertores, 4 pedágios, Forte Partido, Colosso Caído e Caverna dos Cristais. Eles só ganham corpo a
+105 m do jogador. Um inimigo ataca por vez; dois nas regiões mais distantes.
+Conferido no jogo: todos os 84 têm onde nascer; percepção, retirada e volta ao posto, fuga de quem
+ataca voando, vitória gravada, retorno após 40 minutos, morte e volta ao povoado, mapa, opção de
+desligar, entrada e saída da arena. O Obelisco, pela conversa, devolveu perna e peitoral.
+Nos lugares de nível 1 aparecem no máximo três inimigos.
+Um jogador automático simples (sem usar magia) venceu a maioria das lutas nos níveis 1 a 3, e
+perdeu parte das lutas contra acampamentos. São poucas tentativas: só mostram que dá para vencer
+e para perder.
+
+DESEMPENHO (computador sem placa de vídeo, qualidade mínima)
+Lógica por quadro: 0,7 ms sozinho; de 2,7 a 5,5 ms com seis inimigos e efeitos (pico de 9 a 15 ms).
+Triângulos: cerca de 460 mil sozinho e 937 mil com seis inimigos.
+A taxa de quadros numa placa de vídeo de verdade não foi medida.
+
+LIMITAÇÕES
+Herói e inimigos usam os modelos novos; moradores usam os antigos. Os rostos não têm expressão. O Tripo 3D e o Blender não estavam acessíveis.
+Moradores e guardas do reino fogem da luta, mas não lutam nem são feridos.
+As masmorras continuam sem inimigos. Os inimigos não deixam dinheiro nem itens, só a arma que cai.
+Multijogador: a biblioteca existe e foi testada em simulação, mas não há servidor nem partida online.
+Só o fogo tem magias. O gelo existe nas regras e no painel; os outros elementos, só como dados.
+Cura de membros: pelo Obelisco da capital, pela morte, pelo painel ou por função no código. Não há curandeiro nem poção.

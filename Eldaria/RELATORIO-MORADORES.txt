@@ -1,0 +1,111 @@
+ELDÁRIA · RELATÓRIO DE TESTES, DESEMPENHO E LIMITES DOS MORADORES
+
+ONDE FOI MEDIDO (os quadros até "Defeitos" são da versão 11; os da versão 12 vêm depois)
+Contêiner Linux, 4 núcleos Intel Xeon 2,10 GHz, 15 GB, Chromium sem janela, desenho por software.
+NÃO foi testado no computador de referência (i5, 8 GB, GTX 750 Ti). Por isso não há taxa de quadros,
+1% pior nem tempo de placa de vídeo aqui: só o tempo de processador por quadro. Para ver no seu
+computador: Pausa > Mostrar fps, e F8.
+
+ANTES E DEPOIS (mesma cena, qualidade Alta, 900 quadros, tempo de processador em ms)
+                     média   P95   P99   pior   chamadas  triângulos
+Capital  antes        1,15   1,8   2,1    3,1     726       1,06 mi
+Capital  depois       2,54   3,9   4,9    5,4     866       1,43 mi
+Corvo    antes        0,96   1,6   1,8    2,3     656       1,00 mi
+Corvo    depois       1,96   3,0   3,5   12,9     559       0,88 mi
+O custo subiu 1,0 a 1,4 ms por quadro. A 60 fps o quadro inteiro tem 16,7 ms.
+Abertura: os moradores somam de 0,13 a 0,22 s. Gravar: 3 a 4 ms.
+
+POPULAÇÃO NA TELA (capital, ms de processador)
+pessoas a 75 m   corpo completo   em lote   média   P99   pior
+      25               16             4      2,4    4,5    4,9
+      50               17            16      3,2    6,5    9,3
+     100               16            42      3,3    8,0   14,6
+     200               16           109      5,1    8,4   12,1
+     501               17           281      4,9    8,0    9,7
+     787               16           446      5,6    9,0    9,7
+Pediram-se 1000 na última linha; couberam 787 em 75 m e o resto ficou simulado em volta.
+
+SÓ O CÉREBRO, SEM DESENHO (ms por passo)
+pessoas    média    P99    memória
+      25   0,013   0,14    1,4 MB
+     200   0,022   0,37    1,1 MB
+    1000   0,041   0,82    4,4 MB
+
+DESASTRE (explosão no meio de mais de 200 pessoas)
+Pior quadro: 48 a 55 ms na primeira explosão, 14 a 29 ms na segunda. Média nos 480 quadros seguintes:
+6 a 10 ms. Antes da correção o pior quadro chegava a 186 ms.
+
+TESTES (pasta testes do código-fonte)
+Regras de combate                     122 de 122
+Cérebro sem navegador                  24 de 24: sono médio 7,5 h, 21 trocas de tarefa por dia, dinheiro
+                                       constante em 8 dias, só testemunha sabe do crime, boato perde força
+Rotina seguida, sem saltos             Porto: 24 a 35 de 49 trabalhando das 7 h às 13 h, 47 dormindo à 1 h
+                                       Corvo: 41 de 44 dormindo à 1 h
+Camas (23 h, três vilas)               114 de 115 que têm cama estavam nela; ninguém dormindo na rua
+Praça da capital                       48 a 74 pessoas a 45 m do centro entre 11 h e 20 h
+Voltar para casa a pé                  Corvo 35 de 35, Porto 47 de 48, Aldermark 118 de 124
+Pessoa dentro de parede (amostras)     2 em 1.732, 17 em 2.601, 72 em 7.806
+Missões                                falta, remédio, obra, carta, covil, escolta: da oferta ao pagamento.
+                                       Escolta falha se você abandona. Treino visto em teste separado
+Lei                                    guarda aborda em 3 a 4 s; multa, cela, negar e resistir
+Assaltos de 3 bandidos, sem ajuda sua  Toco (5 guardas), Moinho (4), Porto (2) e Corvo (2) expulsaram;
+                                       Folha (1) e Pedra (0) foram saqueadas. Mortes: 0, 1, 0, 2, 2 e 0
+Obra                                   pedreiros vão até lá e trabalham de dia; cerca de um dia e meio
+Gravar, recarregar, conferir           identidade, vida, opinião, memória, ouro, missão, morte: iguais
+Magias, jogador aleatório, reino       sem erros
+
+DEFEITOS ACHADOS E CORRIGIDOS NA VERSÃO 11
+Moradores faziam a ação no meio do caminho, como dormir na rua. A posição do jogador ficava congelada para
+guardas e missões. Viajantes iam comer a 570 m. Todos começavam o jogo com fome e sono. A escolta nunca
+era oferecida. Explosões travavam um quadro longo.
+
+VERSÃO 12: O QUE MUDOU E O QUE FOI MEDIDO (mesmo contêiner, sem placa de vídeo)
+                                       versão 11            versão 12
+Caminhos que falham na capital         cerca de 14%         2,3 a 3,7% dos pedidos
+Pessoas sem lugar para dormir          cerca de 335         62 (39 casais dividem a cama, 544 esteiras novas)
+Na cama às 23 h (três vilas)           114 de 115           166 de 176; os 10 restantes estavam longe, fora do desenho
+Moradores lutando com corpo completo   8                    até 20 (14 ou 8 se o computador pesar)
+Custo com 20 lutando                   -                    7,9 ms no meio, 12,1 ms no P99
+Tranco logo após a explosão            47 a 53 ms           22 a 27 ms
+Quadro da própria explosão             até cerca de 41 ms   35 a 49 ms (igual, não melhorou)
+Dormindo depois de pular para as 3 h   19 de 63             43 de 46
+Pé escorregando ao andar               0,45 m por segundo   0,16 a 0,22 m por segundo
+Pé escorregando parado                 0,055                0,003 a 0,011
+Gente em pé em cima de toras e poços   18 de 575            6 de 565, quase todas já descendo
+Membro perdido                         voltava de longe     fica perdido, inclusive depois de gravar e reabrir
+Luta automática contra bandidos        2 de 3 terminaram    3 de 3 terminaram
+Processador, vila na neve, média       2,2 ms               2,6 ms
+Processador, 200 pessoas, média        6,0 ms               6,2 ms
+Regras de combate 122 de 122; cérebro 24 de 24; missões, lei, obra, gravação, magias e reino sem erros.
+
+SOM
+A edição JP substituiu o áudio depois dos testes originais deste relatório.
+O resultado da verificação desta edição está em AUDIO-JP.md.
+
+JOGAR COM AMIGOS (dois navegadores ligados de verdade, na mesma máquina)
+Ligação                                direta, por código de convite; nenhum servidor de jogo
+Posição do amigo                       igual nos dois lados depois de parar
+Moradores comparados nos dois lados    diferença de 0,01 a 0,2 m, mesma pose
+Convidado derruba inimigo e morador    morre nos dois mundos, com os mesmos cortes
+Duelo desligado, duelo ligado          nenhum dano; dano normal
+Explosão do convidado                  moradores do anfitrião fogem e se ferem
+Mensagens malformadas                  recusadas, sem erro
+Convidado sai                          volta ao próprio mundo, com as 1.023 pessoas vivas
+Não testado: internet entre duas casas, 3 ou 4 pessoas ao mesmo tempo, partida longa.
+
+LIMITES CONHECIDOS
+1. Os movimentos melhoraram, mas não são captura de estúdio como GTA VI ou RDR2.
+2. Desempenho na GTX 750 Ti continua sem medição.
+3. 62 pessoas ainda não têm onde deitar, porque a casa não tem canto livre. Dormem dentro de casa.
+4. O quadro da própria explosão ainda pesa de 35 a 49 ms: dá um tranco curto, de um quadro.
+5. Amigos: até 4 pessoas. Se o anfitrião pausar, os moradores param para todos. Choque de lâminas e
+   execução não acontecem contra quem joga em outro computador. A magia do amigo aparece pelo impacto e
+   pelo dano, não pelo voo completo. Missões, compras e conversas com moradores são do anfitrião.
+   Destruição feita antes de o amigo entrar não aparece para ele.
+6. Pela internet, algumas redes impedem a ligação direta. Não há servidor intermediário para contornar.
+7. Não há crianças, de propósito, por causa da mutilação.
+
+AVALIAÇÃO FRANCA (0 a 10)
+Identidade, memória e gravação 9 · Rotina e ofícios 8 · Decisão e reação 8 · Lei e reputação 8
+Combate entre moradores 8 · Economia e missões 7 · Caminhos 8 · Movimento e rosto 7 · Jogar com amigos 6
+Som sem nota, porque não foi ouvido. Placa de vídeo sem nota, porque não foi medida.
