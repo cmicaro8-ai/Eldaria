@@ -112,6 +112,7 @@ Taverna        dois andares mobiliados, com quarto de hóspedes. A escada sobe d
 Casas          16 casas novas, cada uma com planta, telhado e enfeite próprios, espalhadas pela capital e pelas vilas.
 Luz            tochas e velas clareiam as paredes dos salões; de manhã e no fim da tarde há bruma no vale do rio.
 Império        os guardas do castelo do demônio, desde o portão, são mais fortes que as criaturas da floresta.
+Correção       23.1: a tela não trava mais depois de cortar inimigos com as formas da espada.
 
 NOVIDADES DA VERSÃO 22
 Monstros       goblins, orcs, trolls, esqueletos, mortos-vivos, golens, vampiros e demônios agora lutam como os espadachins:

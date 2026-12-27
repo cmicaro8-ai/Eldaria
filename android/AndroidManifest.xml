@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="reino.eldaria" android:versionCode="15" android:versionName="14.1">
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="reino.eldaria" android:versionCode="24" android:versionName="23.1">
   <uses-sdk android:minSdkVersion="26" android:targetSdkVersion="34"/>
   <!-- internet só para "Jogar com amigos"; o jogo inteiro está dentro do aplicativo -->
   <uses-permission android:name="android.permission.INTERNET"/>
