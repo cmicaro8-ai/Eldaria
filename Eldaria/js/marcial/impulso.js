@@ -51,7 +51,7 @@
     const m = mira(p), vel = I.veloc(p); cala(.03); f.fase = 'corre'; f.t = 0; f.potI = p; I.fase = 'corre'; I.pot = p; I.m = m; I.q = m.q || null; I.falta = m.q ? I.alcance(p) + 6 : m.dist; I.andou = 0; I.v = vel; I.dn = 0; I.som = 0; I.ja = new Set(); I.gy = 0; I.dir = m.dir; I.furou = 0; f.dirI = m.dir; f.rumo = 0; f.dir = { x: m.dir.x, z: m.dir.z }; f.noArI = m.modo === 'ar'; f.rec.avanco = D.REGRAS.avanco.rec; f.vigor = Math.max(0, f.vigor - 10 - 18 * p); f.tVigor = .8; f.defende = false; ultN = ar.t;
     if (Math.hypot(m.dir.x, m.dir.z) > .05) f.yaw = Math.atan2(m.dir.x, m.dir.z); C.afunda = 0; if (m.modo !== 'solo') { P.gr = false; if (P.est === 'chao' && m.modo === 'ar') P.est = 'ar'; }
     const q = V(P.x, P.y, P.z), dur = m.dist / vel; estoura(p); A.acao(p > .45 ? 'grande' : 'forca');
-    X.arranque(q, m.dir, 3 + 5 * p, true); X.vulto(f, C); X.fita(f); X.abre(34 + 34 * p, .3 + dur); X.soco(-6 * p, rn(-.04, .04), .5 + dur); EF.treme(.08 + .34 * p, q); G.impulso = dur + .25;
+    X.arranque(q, m.dir, 3 + 5 * p, true); X.vulto(f, C); X.fita(f); ar.emite('impulso', { f, pot: p, dir: { x: m.dir.x, y: m.dir.y, z: m.dir.z } }); X.abre(34 + 34 * p, .3 + dur); X.soco(-6 * p, rn(-.04, .04), .5 + dur); EF.treme(.08 + .34 * p, q); G.impulso = dur + .25;
     if (I.solo) { poeira(q, p, 1); lascas(q, p, Math.round(3 + 15 * p), { x: -m.dir.x, z: -m.dir.z }); if (p > .12) { pisada(q, p); som('quebra_pedra', .15 + .55 * p, 1.25 - .45 * p); } } if (p > .12) { cone(q, m.dir, p, 0); G.abalo?.cupula(q, 4 + 12 * p, .5, 0xf4f8ff); G.abalo?.empurra?.(q.x, q.z, .3 + .8 * p, 14 + 46 * p); } if (m.modo === 'pisa') chega('pisa');
   };
   // cone de vapor: anel que nasce em volta do corpo e abre para trás quando ele passa do som
@@ -98,7 +98,7 @@
   // ---------- golpe na chegada: para na frente do inimigo, a lâmina atravessa e ele voa
   const golpe = (q) => {
     const a = pos(q), dx = a.x - P.x, dz = a.z - P.z, h = Math.hypot(dx, dz); if (h > .05) { f.yaw = Math.atan2(dx, dz); I.dir = V(dx / h, 0, dz / h); f.dirI = I.dir; f.dir = { x: I.dir.x, z: I.dir.z }; } const hG = PH.chao(P.x, P.z, P.y + .6); if (P.y - hG < 1.3) { P.y = hG; P.gr = true; P.est = 'chao'; P.vy = 0; } else { P.est = I.voava ? 'voo' : 'ar'; P.gr = false; P.vx = P.vy = P.vz = 0; }
-    I.por = 'golpe'; I.q = q; I.bateu = 0; I.fase = 'golpe'; f.fase = 'golpe'; f.t = 0; f.noArI = false; f.g = 'kVitoria'; f.inc = 0; f.uG = .15; f.dash = 0; X.soco(9 + 6 * I.pot, rn(-.06, .06), .25); som('kgume', 1, 1.1 - .2 * I.pot);
+    I.por = 'golpe'; I.q = q; I.bateu = 0; I.fase = 'golpe'; f.fase = 'golpe'; f.t = 0; f.noArI = false; f.g = 'kVitoria'; f.inc = 0; f.uG = .15; f.dash = 0; ar.emite('impulsoFim', { f, pot: I.pot, g: 'kVitoria' }); X.soco(9 + 6 * I.pot, rn(-.06, .06), .25); som('kgume', 1, 1.1 - .2 * I.pot);
     if (f.armas.mao) for (let i = 0; i < 2; i++) X.arco({ x: P.x, y: P.y + 1.15, z: P.z }, f.yaw, -.35 + i * .2, -2.4, 2, 2.1 + .5 * i, { pal: 'negro', at: .02 + i * .03, var: .09, d: .32, larg: .5 + .5 * I.pot, abre: .3 }); if (P.gr) poeira(V(P.x - I.dir.x * .6, P.y, P.z - I.dir.z * .6), I.pot * .5, .5, 1);
   };
   const acerta = () => {

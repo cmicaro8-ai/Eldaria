@@ -257,6 +257,9 @@ Fontes de letra (pasta fontes/), todas SIL Open Font License 1.1
   marcellus: Marcellus, de Brian J. Bonislawsky (Astigmatic).  texto e texto-forte: Alegreya Sans, de The Alegreya Sans Project Authors.
   titulo: UnifrakturCook, de j. 'mach' wust e Peter Wiegel.  kanji: Noto Serif CJK JP, da Adobe.
 
+Versão 34 (PvP)
+Nenhum asset novo.
+
 Versão 33 (5 amigos e convite por link)
 Nenhum asset novo. Serviço externo usado só por quem cria ou abre um link: PeerServer público (0.peerjs.com, projeto
 PeerJS, licença MIT); nenhum código dele foi copiado para o jogo. STUN públicos do Google e da Cloudflare.

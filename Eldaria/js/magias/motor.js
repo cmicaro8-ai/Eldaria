@@ -19,11 +19,14 @@
   E.QD = () => { const q = new J.THREE.Quaternion(); return q.setFromUnitVectors(V(0, 0, 1), V(0, 1, 0)); };
   E.chaoC = (c, p, R, o) => E.anel(c, { tipo: 5, R, p: V(p.x, p.y + .12, p.z), q: E.QD(), chao: G.zone === 'mundo', cacos: 0, ...o });
   // ---------- tiro: anda, acerta alvos (até 'fura'), respeita parede, terreno e barreira inimiga
-  E.tiro = (c, o) => { const t = { c, p: V(), d: V(0, 0, 1), vel: 40, alc: 60, r: .2, fura: 1, foi: 0, t: 0, ja: new Set(), ...o }; t.d.normalize(); E.tiros.push(t); return t; };
+  E.tiro = (c, o) => { const t = { c, p: V(), d: V(0, 0, 1), vel: 40, alc: 60, r: .2, fura: 1, foi: 0, t: 0, ja: new Set(), npc: J.M6.npc.atual(), ...o }; t.d.normalize(); E.tiros.push(t); return t; };
   let seg, pt;
-  function passoTiros(dt) {
-    for (let i = E.tiros.length - 1; i >= 0; i--) {
-      const t = E.tiros[i]; if (t.at > 0) { t.at -= dt; t.antes?.(t, dt); continue; } t.t += dt;
+  // o que nasceu da magia de outro (npc) continua contando como dele até acabar
+  const com = (npc, fn) => npc ? J.M6.npc.dentro(npc, fn) : fn();
+  function passoTiros(dt) { for (let i = E.tiros.length - 1; i >= 0; i--) { const t = E.tiros[i]; if (t) com(t.npc, () => umTiro(t, i, dt)); } }
+  function umTiro(t, i, dt) {
+    for (let v = 0; v < 1; v++) {
+      if (t.at > 0) { t.at -= dt; t.antes?.(t, dt); continue; } t.t += dt;
       if (t.segue) { const a = t.segue; if (!K.vivo(a)) t.segue = null; else { K.meio(a, pt); seg.copy(pt).sub(t.p).normalize(); t.d.lerp(seg, 1 - Math.exp(-(t.giro || 6) * dt)).normalize(); } }
       if (t.g) { t.d.multiplyScalar(t.vel); t.d.y -= t.g * dt; t.vel = t.d.length(); t.d.normalize(); }
       const l = Math.min(t.vel * dt, t.alc - t.foi), a = t.p, b = V().copy(a).addScaledVector(t.d, l); let fim = 0;
@@ -35,8 +38,8 @@
     }
   }
   // efeitos soltos que continuam depois da magia: f(t, dt, u) até durar
-  E.dura = (d, f, fim) => { E.extra.push({ d, t: 0, f, fim }); };
-  E.adia = (d, f) => E.extra.push({ d, t: 0, f: null, fim: f });
+  E.dura = (d, f, fim) => { E.extra.push({ d, t: 0, f, fim, npc: J.M6.npc.atual() }); };
+  E.adia = (d, f) => E.extra.push({ d, t: 0, f: null, fim: f, npc: J.M6.npc.atual() });
   // corta projéteis inimigos num raio; fortes só perdem força
   E.cortaTiros = (p, R, ate = 60, o = {}) => { let n = 0; for (const h of [...J.CO.hostis]) if (h.time !== 'a' && h.p.distanceTo(p) < R) { if ((h.dano || 0) <= ate) { K.FXE[o.el || 'vento'](h.p, .4); h.fim(); n++; } else if (!h.cortado) { h.cortado = 1; h.dano *= .5; } } return n; };
   // quem conjura desliza sem atravessar nada
@@ -105,7 +108,7 @@
   };
   let nq = 0; M.st = { ms: 0 };
   M.quadro = (dt) => { if (!ligou) return; const t0 = performance.now(); const f = J.MAR?.f; if (f && f.filtro !== filtro) f.filtro = filtro;
-    passoTiros(dt); for (let i = E.extra.length - 1; i >= 0; i--) { const e = E.extra[i]; e.t += dt; if (e.t >= e.d) { E.extra.splice(i, 1); e.f?.(e.d, dt, 1); e.fim?.(); } else e.f?.(e.t, dt, e.t / e.d); }
+    passoTiros(dt); for (let i = E.extra.length - 1; i >= 0; i--) { const e = E.extra[i]; e.t += dt; if (e.t >= e.d) E.extra.splice(i, 1); com(e.npc, () => { if (e.t >= e.d) { e.f?.(e.d, dt, 1); e.fim?.(); } else e.f?.(e.t, dt, e.t / e.d); }); }
     K.passo(dt); K.joga(); M.st.ms += (performance.now() - t0 - M.st.ms) * .05; };
   M.zera = () => { E.tiros.length = 0; E.extra.length = 0; M.aoZerar?.(); K.zera(); };
 })();

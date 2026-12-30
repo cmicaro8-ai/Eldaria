@@ -306,3 +306,12 @@ js/rede/amigos.js: MAX = 4 convidados. Golpe, magia, aparo e execução entre co
 js/rede/link.js: SITE é o endereço publicado; VER precisa subir a cada versão que mude a rede. O PeerServer só leva os códigos.
 Não há servidor de retransmissão (TURN): em redes que barram a ligação direta, a entrada falha com aviso.
 Testes: testes/amigos5.js (cinco jogos) e testes/link.js (serviço de encontro de verdade).
+
+VERSÃO 34 · PVP
+EST tem um 28º campo (MAIS) com o que a pose precisa: tempos do golpe, inclinação, arranque, dash, dor. Sem ele a pose virava
+NaN e o corpo sumia. O jogador manda o próprio estado a 30 por segundo e na hora em que a ação muda.
+VE: eventos visuais que atravessam a rede. O pacote 'vis' leva o estado junto, então o efeito nunca chega antes do golpe.
+Magia ('mg'): o fantoche conjura com J.PO.M.npc e k.vista = 1; não fere, não quebra o cenário e usa cópias dos alvos (sombra).
+Controle ('ct'): empurrão, queda, prisão e lentidão são aplicados no computador de quem foi atingido. Prisão: até 2,5 s.
+magias/kit.js: cada conjurador tem os próprios reforços (AT). motor.js: tiros e efeitos lembram de quem são (npc).
+Teste: testes/pvp_rede.js (compara osso a osso o corpo de um lado com o que o outro lado vê).

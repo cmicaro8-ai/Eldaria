@@ -9940,6 +9940,7 @@ ${BRASA}
     if (!E || !a || a.morto) return { ok: 0, motivo: "sem alvo" };
     ligaAtor(a);
     let dur = o2.dur ?? 1, i2 = o2.int ?? 1;
+    if (a.q?.longe && /^(contencao|lentidao|fraqueza|petrificado)$/.test(tipo)) { if (tipo === "contencao") dur = Math.min(dur, 2.5); window.AMIGOS?.controle?.(a.q, "f", { f: tipo, v: dur, i: i2 }); } // o corpo é de outro computador: vale lá também
     if (E.neg) {
       const r = a.resiste?.[E.cat] || 0;
       if (r >= 1) return { ok: 0, motivo: "imune" };
@@ -10514,6 +10515,7 @@ ${BRASA}
     return { x: x * c - d2.x * d2.y / h * s, y: h * s, z: z * c - d2.z * d2.y / h * s };
   }
   function impacto(p2, o2) {
+    if (CTX?.k.vista) return chaoDe(p2.x, p2.z); // magia de um amigo: o estrago chega pela rede, com o lugar certo
     window.AMIGOS?.impacto(p2, o2);
     o2.esc ??= 1;
     const { R, en } = o2, dir = o2.dir, mundo3 = G.zone === "mundo", h = hAt(p2.x, p2.z), w2 = wAt(p2.x, p2.z), rente = p2.y - h < R * 0.9;
@@ -12259,7 +12261,7 @@ ${BRASA}
       return false;
     }
     const ja = ativaDe(i2);
-    if (ja && F.reativa) return F.reativa(ja) !== false;
+    if (ja && F.reativa) { const r0 = F.reativa(ja) !== false; if (r0 && !CTX) window.AMIGOS?.reativa?.(pw.id); return r0; }
     if (P2.est === "magia" || M6.ativas.some(ocupa2)) return false;
     if (M6.recup > 0 && M6.recupDe !== null && !encadeia(PODER[M6.recupDe].id, pw.id)) {
       M6.fila = { i: i2, t: M6.recup + 0.12 };
@@ -12505,6 +12507,7 @@ ${BRASA}
       k.fora = (fn) => { const c = k.volta; c ? c(fn) : fn(); };
       return k;
     },
+    atual: () => CTX && CTX.k,
     // roda fn como se o conjurador fosse o inimigo k
     dentro(k, fn) {
       if (CTX) return fn();
@@ -12527,11 +12530,12 @@ ${BRASA}
     },
     // para onde ele mira: um pouco à frente de quem corre, com erro próprio
     mirar(k, dt) {
+      if (k.vista) { const f0 = k.n.f, m0 = k.mira, s0 = 1 - Math.exp(-16 * dt); k.alvo.lerp(k.olho, s0); m0.o.set(f0.p.x, f0.p.y + 1.5, f0.p.z); m0.p.copy(k.alvo); m0.d.copy(k.alvo).sub(m0.o).normalize(); k.P.cy = Math.atan2(m0.d.x, m0.d.z); k.P.cp = -Math.asin(clamp(m0.d.y, -1, 1)); return; }
       const f = k.n.f, m3 = k.mira, d2 = Math.hypot(P2.x - f.p.x, P2.y - f.p.y, P2.z - f.p.z), t6 = clamp(d2 / 75, 0, 0.8) * 0.8, a = k.alvo, s = 1 - Math.exp(-7 * dt);
       a.x += (P2.x + (P2.vx || 0) * t6 - a.x) * s; a.y += (P2.y + 1.05 + (P2.vy || 0) * t6 - a.y) * s; a.z += (P2.z + (P2.vz || 0) * t6 - a.z) * s;
       m3.o.set(f.p.x, f.p.y + 1.5, f.p.z); m3.d.copy(a).sub(m3.o).normalize(); k.P.cy = Math.atan2(m3.d.x, m3.d.z); k.P.cp = -Math.asin(clamp(m3.d.y, -1, 1));
     },
-    comeca(k, id, nv = 0) { const i2 = MG[id].i; let ok = false; k.M.sel = i2; k.nvQ = Math.min(nv, PODER[i2].niveis.length - 1); k.alvo.set(P2.x, P2.y + 1, P2.z); this.mirar(k, 1); this.dentro(k, () => { ok = conjura(i2); }); k.tC = 0; return ok; },
+    comeca(k, id, nv = 0) { const i2 = MG[id].i; let ok = false; k.M.sel = i2; k.nvQ = Math.min(nv, PODER[i2].niveis.length - 1); k.alvo.copy(k.vista ? k.olho : V(P2.x, P2.y + 1, P2.z)); this.mirar(k, 1); this.dentro(k, () => { ok = conjura(i2); }); k.tC = 0; return ok; },
     passo(k, dt) {
       this.mirar(k, dt);
       this.dentro(k, () => {
@@ -12543,7 +12547,8 @@ ${BRASA}
           c.t += dt; c.te += dt; k.tC += dt; const F = FAZ[c.pw.id], N5 = c.pw.niveis;
           if (c.pw.modo !== "toque") while (c.nv + 1 < N5.length && c.nv < k.nvQ && c.t >= N5[c.nv + 1].t && c.pode(c.nv + 1)) F.sobe(c, c.nv + 1);
           F.conduz(c, dt);
-          if (M6.cur === c && c.pw.modo !== "toque" && (c.nv >= k.nvQ && c.t > N5[Math.max(0, c.nv)].t + 0.15 || k.tC > 6 && c.nv >= 0)) solta3();
+          if (k.vista) { if (M6.cur === c && k.larga && c.pw.modo !== "toque") { while (c.nv < k.nvQ && c.nv + 1 < N5.length) F.sobe(c, c.nv + 1); k.larga = 0; solta3(); } else if (k.tC > 40 && M6.cur === c) c.cancela(); }
+          else if (M6.cur === c && c.pw.modo !== "toque" && (c.nv >= k.nvQ && c.t > N5[Math.max(0, c.nv)].t + 0.15 || k.tC > 6 && c.nv >= 0)) solta3();
           else if (k.tC > 7 && M6.cur === c) { c.cancela(); }
         }
         andaAtivas(dt);

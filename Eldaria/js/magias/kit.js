@@ -256,12 +256,14 @@ uniform vec4 k,g; uniform vec3 b0; uniform float uTime; varying vec3 vN,vW,vO; v
   // o que sobra do mundo: objetos soltos, árvores e mato sentem a força, nunca o fogo
   const mundo = (p, R, c, o = {}) => { const en = o.en ?? c.n.en; for (const b of [...J.corpos]) if (b.p.distanceToSquared(p) < (R * 1.4 + 1) ** 2) J.golpeCorpo(b, p.x, p.y, p.z, R * 1.5, en, c.elem === 'terra' ? 'terra' : 'vento', o.imp ?? 5, o.dir || UPv); if (J.G.zone === 'mundo') { J.assusta(p.x, p.z, 10 + R * 5); if (en >= 60) { J.atinge(p.x, p.y, p.z, R, en, c.elem === 'terra' ? 'terra' : 'vento', { dir: o.dir || UPv, ja: 1 }); J.emVolta(p.x, p.z, R + 3, t => J.golpeArvore(t, p.x, p.y, p.z, R, en, c.elem === 'terra' ? 'terra' : 'vento', o.dir || UPv)); } } };
   const peso = (a) => a.chefe ? .15 : 1;
-  const empurra = (a, d, f, sobe = 0) => { const k = f * peso(a); if (a.q && M.ar()) { a.q.emp = { x: d.x * k, z: d.z * k, t: .3, dur: .3 }; } else a.empurra?.(d.x * k * (a.fera ? 1.4 : .5), d.z * k * (a.fera ? 1.4 : .5)); if (sobe && !a.chefe) lanca(a, sobe); };
+  // corpo de um amigo: o efeito acontece no computador dele
+  const longe = (a) => a.q?.longe && a.q.time !== J.MAR?.f?.time, manda = (a, t, o) => window.AMIGOS?.controle?.(a.q, t, o);
+  const empurra = (a, d, f, sobe = 0) => { const k = f * peso(a); if (longe(a)) manda(a, 'e', { x: d.x * k, z: d.z * k }); else if (a.q && M.ar()) { a.q.emp = { x: d.x * k, z: d.z * k, t: .3, dur: .3 }; } else a.empurra?.(d.x * k * (a.fera ? 1.4 : .5), d.z * k * (a.fera ? 1.4 : .5)); if (sobe && !a.chefe) lanca(a, sobe); };
   // joga para cima: o lutador usa o próprio voo de queda; os outros sobem e descem
   const NOAR = new Map();
-  const lanca = (a, v) => { if (a.chefe) return; if (a.q && M.ar()) { const q = a.q; if (q.est === 'morto') return; if (q.est !== 'voa') M.ar().derruba(q, { p: { x: q.p.x - .1, z: q.p.z } }, .2); q.vAlt = Math.max(q.vAlt || 0, v); q.alt = Math.max(q.alt || 0, .05); } else { const n = NOAR.get(a); if (n) n.v = Math.max(n.v, v); else NOAR.set(a, { v, h: 0 }); } };
-  const derruba = (a, de, d = 1) => { if (a.chefe) return; if (a.q && M.ar()) { if (a.q.est !== 'morto' && a.q.est !== 'voa') M.ar().derruba(a.q, { p: { x: de.x, z: de.z } }, d); } else atordoa(a, 1.2); };
-  const atordoa = (a, dur) => { if (a.chefe) dur *= .35; if (dur < .1) return; if (a.fera) { const m = a.fera; if (m.est !== 'morto') { m.est = 'tonto'; m.t = 0; m.dur = Math.max(dur, .3); m.at = null; } } else if (a.q && M.ar()) { try { M.ar().atordoa(a.q, J.MAR.f, { forte: 1 }, { carga: 0, vel: { x: 0, y: .3, z: 1 }, regiao: 'torso' }); } catch (e) { /* sem estado de tontura agora */ } J.ET.aplica(a, 'contencao', { dur: Math.min(dur, .9), de: J.EU }); } else J.ET.aplica(a, 'contencao', { dur, de: J.EU }); };
+  const lanca = (a, v) => { if (a.chefe) return; if (longe(a)) return manda(a, 'v', { v }); if (a.q && M.ar()) { const q = a.q; if (q.est === 'morto') return; if (q.est !== 'voa') M.ar().derruba(q, { p: { x: q.p.x - .1, z: q.p.z } }, .2); q.vAlt = Math.max(q.vAlt || 0, v); q.alt = Math.max(q.alt || 0, .05); } else { const n = NOAR.get(a); if (n) n.v = Math.max(n.v, v); else NOAR.set(a, { v, h: 0 }); } };
+  const derruba = (a, de, d = 1) => { if (a.chefe) return; if (longe(a)) return manda(a, 'd', { x: de.x, z: de.z, d }); if (a.q && M.ar()) { if (a.q.est !== 'morto' && a.q.est !== 'voa') M.ar().derruba(a.q, { p: { x: de.x, z: de.z } }, d); } else atordoa(a, 1.2); };
+  const atordoa = (a, dur) => { if (a.chefe) dur *= .35; if (dur < .1) return; if (longe(a)) return manda(a, 'a', { v: dur }); if (a.fera) { const m = a.fera; if (m.est !== 'morto') { m.est = 'tonto'; m.t = 0; m.dur = Math.max(dur, .3); m.at = null; } } else if (a.q && M.ar()) { try { M.ar().atordoa(a.q, J.MAR.f, { forte: 1 }, { carga: 0, vel: { x: 0, y: .3, z: 1 }, regiao: 'torso' }); } catch (e) { /* sem estado de tontura agora */ } J.ET.aplica(a, 'contencao', { dur: Math.min(dur, .9), de: J.EU }); } else J.ET.aplica(a, 'contencao', { dur, de: J.EU }); };
   // prende de verdade: para, não ataca e fica suspenso a 'alt' metros. Devolve quanto tempo vale (0 se resistiu)
   const PRESOS = new Map();
   const prende = (a, dur, alt = 0, o = {}) => { const r = J.ET.aplica(a, 'contencao', { dur, de: J.EU }); if (!r.ok) return 0; PRESOS.set(a, { t: r.dur, alt: a.chefe ? 0 : alt, h: PRESOS.get(a)?.h || 0, fx: r.f, x: a.p.x, z: a.p.z, vida: a.hp, quebra: o.quebra || 1e9, livre: o.livre }); return r.dur; };
@@ -269,28 +271,28 @@ uniform vec4 k,g; uniform vec3 b0; uniform float uTime; varying vec3 vN,vW,vO; v
   const preso = (a) => PRESOS.has(a);
   const sobeAlvo = (a, h) => { if (a.q) { a.q.alt = h; } else if (a.fera) { const g = a.fera.h?.g; if (g) g.position.y = a.p.y + h; } else if (a.off) a.off.y = h; };
   function passoControle(dt) {
-    for (const [a, n] of PRESOS) { n.t -= dt; const some = a.morto || n.t <= 0 || !a.fx?.includes(n.fx) || n.vida - a.hp > n.quebra; if (a.fera && !some) { const m = a.fera; if (m.est !== 'morto') { m.est = 'tonto'; m.t = 0; m.dur = .3; m.at = null; m.kx = m.kz = 0; } } if (a.q && !some && M.ar() && a.q.est !== 'morto') { if (a.q.est !== 'aparado') M.ar().muda(a.q, 'aparado'); a.q.durAt = a.q.t + .4; } n.h += ((some ? 0 : n.alt) - n.h) * (1 - Math.exp(-(some ? 9 : 3.5) * dt)); if (!a.morto) sobeAlvo(a, n.h); if (some) { const i = a.fx?.indexOf(n.fx); if (i >= 0) a.fx.splice(i, 1); if (n.h < .05 || a.morto) { if (!a.morto) { sobeAlvo(a, 0); if (a.q?.est === 'aparado') M.ar().muda(a.q, 'livre'); } PRESOS.delete(a); } } }
+    for (const [a, n] of PRESOS) { n.t -= dt; const some = a.morto || n.t <= 0 || !a.fx?.includes(n.fx) || n.vida - a.hp > n.quebra; if (a.fera && !some) { const m = a.fera; if (m.est !== 'morto') { m.est = 'tonto'; m.t = 0; m.dur = .3; m.at = null; m.kx = m.kz = 0; } } if (a.q && !a.q.longe && !some && M.ar() && a.q.est !== 'morto') { if (a.q.est !== 'aparado') M.ar().muda(a.q, 'aparado'); a.q.durAt = a.q.t + .4; } n.h += ((some ? 0 : n.alt) - n.h) * (1 - Math.exp(-(some ? 9 : 3.5) * dt)); if (!a.morto && !a.q?.longe) sobeAlvo(a, n.h); if (some) { const i = a.fx?.indexOf(n.fx); if (i >= 0) a.fx.splice(i, 1); if (n.h < .05 || a.morto) { if (!a.morto && !a.q?.longe) { sobeAlvo(a, 0); if (a.q?.est === 'aparado') M.ar().muda(a.q, 'livre'); } PRESOS.delete(a); } } }
     for (const [a, n] of NOAR) { n.v -= 15 * dt; n.h += n.v * dt; if (n.h <= 0 || a.morto) { if (!a.morto) sobeAlvo(a, 0); NOAR.delete(a); if (n.v < -5 && !a.morto) quebra(a.p, .5); } else { sobeAlvo(a, n.h); if (a.fera && a.fera.est !== 'morto') { a.fera.est = 'tonto'; a.fera.t = 0; a.fera.dur = .4; } } }
   }
   // puxa para um ponto, sem atravessar parede
   const puxa = (a, p, v, dt) => { const dx = p.x - a.p.x, dz = p.z - a.p.z, l = Math.hypot(dx, dz); if (l < .5) return l; const k = Math.min(l, v * dt * (a.chefe ? .2 : 1)) / l; if (a.fera) { a.fera.kx += dx / l * v * dt * 4 * peso(a); a.fera.kz += dz / l * v * dt * 4 * peso(a); } else a.empurra?.(dx * k / (a.q ? 1 : 1), dz * k); return l; };
 
   // ---------- benefícios do elemento: amplificam dano e reduzem o que você sofre
-  const ATIVOS = new Map(); // nome -> {t, dano:{agua:..}, def, mov, chao, corte, incan}
-  const bom = (nome, o) => { ATIVOS.set(nome, { ...o, d0: o.t }); }, tiraBom = (n) => ATIVOS.delete(n), tem = (n) => ATIVOS.get(n);
-  const amp = (el) => { let k = 1; for (const b of ATIVOS.values()) k *= 1 + (b.dano?.[el] || 0); return k; };
-  const defesa = (tipo) => { let k = 1; for (const b of ATIVOS.values()) if (b.def) k *= 1 - (typeof b.def === 'number' ? b.def : b.def[tipo] ?? 0); return Math.max(.2, k); };
-  const golpeMais = () => { let k = 1; for (const b of ATIVOS.values()) k *= 1 + (b.corpo || 0); return k; };
-  const firme = () => { for (const b of ATIVOS.values()) if (b.firme) return true; return false; };
+  const MEUS = new Map(), DELES = new Set(), AT = () => { const k = J.M6?.npc?.atual?.(); if (!k) return MEUS; if (!k.bons) { k.bons = new Map(); DELES.add(k.bons); } return k.bons; }; // cada um com os seus reforços. nome -> {t, dano:{agua:..}, def, mov, chao, corte, incan}
+  const bom = (nome, o) => { AT().set(nome, { ...o, d0: o.t }); }, tiraBom = (n) => AT().delete(n), tem = (n) => AT().get(n);
+  const amp = (el) => { let k = 1; for (const b of AT().values()) k *= 1 + (b.dano?.[el] || 0); return k; };
+  const defesa = (tipo) => { let k = 1; for (const b of AT().values()) if (b.def) k *= 1 - (typeof b.def === 'number' ? b.def : b.def[tipo] ?? 0); return Math.max(.2, k); };
+  const golpeMais = () => { let k = 1; for (const b of AT().values()) k *= 1 + (b.corpo || 0); return k; };
+  const firme = () => { for (const b of AT().values()) if (b.firme) return true; return false; };
   // passa todo dano que chega ao jogador: escudos de absorção primeiro, depois as reduções
-  const chega = (v, tipo) => { for (const b of ATIVOS.values()) if (b.evita > v) return 0; for (const [n, b] of ATIVOS) if (b.escudo > 0) { const k = Math.min(b.escudo, v); b.escudo -= k; v -= k; b.aoBater?.(k); if (b.escudo <= 0) { b.escudo = 0; b.aoRomper?.(); } if (v <= 0) return 0; } return v * defesa(tipo); };
-  function passoBons(dt) { let mv = 0; for (const [n, b] of ATIVOS) { b.t -= dt; if (b.t <= 0) { ATIVOS.delete(n); b.fim?.(); } else mv += b.mov || 0; } const f = J.EU.fx.find(q => q.tipo === 'ritmo'); if (Math.abs(mv) > .01) { if (f) { f.int = mv; f.resta = .3; } else J.ET.aplica(J.EU, 'ritmo', { int: mv, dur: .3 }); } }
+  const chega = (v, tipo) => { for (const b of AT().values()) if (b.evita > v) return 0; for (const [n, b] of AT()) if (b.escudo > 0) { const k = Math.min(b.escudo, v); b.escudo -= k; v -= k; b.aoBater?.(k); if (b.escudo <= 0) { b.escudo = 0; b.aoRomper?.(); } if (v <= 0) return 0; } return v * defesa(tipo); };
+  function passoBons(dt) { for (const A of DELES) { for (const [n, b] of A) if ((b.t -= dt) <= 0) A.delete(n); } let mv = 0; for (const [n, b] of MEUS) { b.t -= dt; if (b.t <= 0) { MEUS.delete(n); b.fim?.(); } else mv += b.mov || 0; } const f = J.EU.fx.find(q => q.tipo === 'ritmo'); if (Math.abs(mv) > .01) { if (f) { f.int = mv; f.resta = .3; } else J.ET.aplica(J.EU, 'ritmo', { int: mv, dur: .3 }); } }
 
   // ---------- quadro
   let feito = 0;
   const passo = (dt) => { for (let i = choques.length - 1; i >= 0; i--) { const c = choques[i]; c.t += dt; const u = c.t / c.d; if (u >= 1) { choques.splice(i, 1); continue; } const e = 1 - (1 - u) ** 2.4; esfera(c.p, c.R * (.1 + .9 * e), 'choque', { al: (1 - u) * (1 - u) * .8 * c.al, esp: c.el, esc: 3 }); } passoControle(dt); passoBons(dt); };
   const joga = () => { for (const k in DG) DG[k].joga(); passoMantos(); };
-  const zera = () => { choques.length = 0; for (const a of [...PRESOS.keys(), ...NOAR.keys()]) if (!a.morto) sobeAlvo(a, 0); PRESOS.clear(); NOAR.clear(); ATIVOS.clear(); };
+  const zera = () => { choques.length = 0; for (const a of [...PRESOS.keys(), ...NOAR.keys()]) if (!a.morto) sobeAlvo(a, 0); PRESOS.clear(); NOAR.clear(); MEUS.clear(); DELES.clear(); };
   const inicia = (j) => {
     J = j; T = j.THREE; S = j.cena; q0 = new T.Quaternion(); q1 = new T.Quaternion(); q2 = new T.Quaternion(); m1 = new T.Matrix4(); e1 = V(); v0 = V(); v1 = V(); v2 = V(); v3 = V(); v4 = V(); v5 = V(); UPv = V(0, 1, 0); eu = new T.Euler();
     iniTubo(); iniCascas(); iniOnda(); iniLaminas(); iniPedras(); iniSerpente(); iniCabeca(); mantos.push(novoManto(), novoManto());

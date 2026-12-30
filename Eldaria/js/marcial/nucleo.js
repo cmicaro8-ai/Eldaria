@@ -387,7 +387,7 @@
       const { f, q, G } = h, R = this.regras, reg = D.REGIOES[h.regiao], S = reg.segs[h.seg], r = q.regioes[h.regiao], peca = q.armadura[S.slot], pr = N.coberto(q, h.regiao, h.seg), contuso = G.corte === 'contusao';
       let fis = d.fis, el = d.el, absorve = 0;
       if (pr) {
-        const a = D.ARMADURAS[peca.cat], cons = N.conserva(peca); absorve = a.fis * cons[3] * (contuso ? .85 : 1); const antes = peca.int; peca.int = Math.max(0, peca.int - (fis * (contuso ? .5 : .95) * (G.forte ? 1.35 : 1) * (G.arco ? 1.6 : 1) + el * R.infusao.fogo.armadura * 2)); if (f.armas.mao) this.desgasta(f, 'armadura');
+        const a = D.ARMADURAS[peca.cat], cons = N.conserva(peca); absorve = a.fis * cons[3] * (contuso ? .85 : 1); if (f.longe && q.externo) absorve = Math.min(absorve, .45); /* entre jogadores: armadura cheia não pode tornar o duelo interminável */ const antes = peca.int; peca.int = Math.max(0, peca.int - (fis * (contuso ? .5 : .95) * (G.forte ? 1.35 : 1) * (G.arco ? 1.6 : 1) + el * R.infusao.fogo.armadura * 2)); if (f.armas.mao) this.desgasta(f, 'armadura');
         fis *= 1 - absorve; el *= 1 - (a.elem[d.elem] || 0) * cons[3]; const c2 = N.conserva(peca); if (c2 !== cons) this.emite('armadura', { f: q, slot: S.slot, estado: c2[0], quebrou: peca.int <= 0 && antes > 0, regiao: h.regiao }); q.versArm++;
       } else if (f.armas.mao) this.desgasta(f, 'carne');
       const total = (fis + el) * reg.mult; r.integ = Math.max(0, r.integ - (fis + el) * (pr ? .7 : 1.15)); reEstado(q, h.regiao); q.tFeridaReg = this.t;
@@ -551,6 +551,7 @@
 
     // ---------- impulso carregado: quem está no caminho é atropelado. pot vai de 0 a 1. Velocidade e diferença de nível decidem se a defesa segura
     atropela(f, q, pot, dir) {
+      if (q.longe) { this.emite('atropelaLonge', { f, q, pot, dir }); return 'cortou'; }
       if (q.est === 'morto' || /executa|levanta/.test(q.est)) return 'passou'; const dn = this.nivel(f) - this.nivel(q), k = pot + dn * .06, esc = q.escudo?.ativa ? q.escudo : null, guarda = q.est === 'defesa' && this.angulo(q, f.p) < 1.9; if (q.est === 'dash' && q.t <= this.regras.dash.inv[1] && pot < .35) { this.esquivou(q, f); return 'passou'; }
       const pt = v3(q.p.x - dir.x * .3, q.p.y + 1.2, q.p.z - dir.z * .3); q.tAgiu = this.t; f.stats.golpes++;
       if (esc || guarda) { if (k < .25) { if (esc) esc.recebe(20 + 80 * pot, { p: pt, d: dir, elem: 'fisico', grau: 0 }); else { this.perdePostura(q, 25 + 60 * pot, f); this.empurra(q, f, 1.2); this.emite('bloqueio', { f: q, de: f, ponto: pt, forte: true, metal: !!q.armas.mao && !!f.armas.mao }); } return 'parou'; } if (esc) esc.recebe(1e6, { p: pt, d: dir, elem: 'fisico', grau: 0, lamina: 1 }); q.defende = false; q.imuneQuebra = 0; this.quebra(q, f); this.emite('rompeDefesa', { f, q, ponto: pt, pot }); }

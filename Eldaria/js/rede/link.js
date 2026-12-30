@@ -2,7 +2,7 @@
 // Um serviço público de encontro (PeerServer, 0.peerjs.com) só entrega os códigos de js/rede/amigos.js de um lado ao outro.
 // Depois de ligados, os jogos conversam direto e o serviço sai de cena. Quem não abre sala nem usa link não fala com ninguém.
 (function () {
-  const VER = 33, SITE = 'https://cmicaro8-ai.github.io/Eldaria/', CASA = 'wss://0.peerjs.com/peerjs', PRE = 'eldaria-', X = window.AMIGOS; if (!X) return;
+  const VER = 34, SITE = 'https://cmicaro8-ai.github.io/Eldaria/', CASA = 'wss://0.peerjs.com/peerjs', PRE = 'eldaria-', X = window.AMIGOS; if (!X) return;
   const L = window.LINK = { sala: '', ver: VER }, E = (t, c, h) => { const e = document.createElement(t); if (c) e.className = c; if (h) e.innerHTML = h; return e; };
   const sorte = (n) => { const A = 'abcdefghjkmnpqrstuvwxyz23456789', b = crypto.getRandomValues(new Uint8Array(n)); return [...b].map(x => A[x % A.length]).join(''); };
 

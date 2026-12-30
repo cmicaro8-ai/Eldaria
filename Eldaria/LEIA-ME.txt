@@ -1,4 +1,4 @@
-ELDÁRIA 33
+ELDÁRIA 34
 
 COMO ABRIR
 1. Clique com o botão direito no ZIP e escolha "Extrair tudo".
@@ -104,6 +104,15 @@ ela fecha cortes, segura parte da magia e solta você quando um grupo prende o s
 O castelo é uma estrutura de verdade: paredes, lajes e teto param as magias e quebram conforme a força do ataque.
 O estrago fica até você reconstruir o mundo.
 Difícil demais? Em Pausa, escolha "Sim, mais fracos" nos inimigos do reino.
+
+NOVIDADES DA VERSÃO 34 · PVP
+Amigos         o corpo do amigo sumia quando ele atacava, e quase nenhum golpe tinha efeito na outra tela. Agora ele
+               aparece como qualquer inimigo: cortes, combos, técnicas, defesa, aparo, dash, Passo Relâmpago, arranque
+               carregado, sacar e guardar, com rastro, som, sangue e reação de quem apanha.
+Magias         a magia do amigo aparece na sua tela, e a sua empurra, derruba, prende e deixa lento de verdade.
+PvP            já vem ligado. Para jogar só como aliados, um dos dois desmarca "PvP" em Pausa > Jogar com amigos.
+               Entre jogadores a armadura segura no máximo 45% do corte, para o duelo não ficar interminável.
+               Os dois precisam estar na versão 34.
 
 NOVIDADES DA VERSÃO 33
 Amigos         agora até 5 pessoas, e dá para chamar com um link só: quem abre entra direto no seu mundo.
@@ -380,6 +389,6 @@ COM CÓDIGO (sem o serviço de encontro)
    "Amigo em outra casa".
 2. O amigo escolhe Entrar com convite, cola o código, gera a resposta e manda de volta.
 3. Quem convidou cola a resposta e aperta Conectar. Um convite novo para cada amigo.
-Y abre a conversa. Duelo entre amigos só vale se os dois marcarem a opção.
+Y abre a conversa. O PvP já vem ligado; se um dos dois desmarcar a opção, vocês não se ferem.
 O mundo é o do anfitrião. O seu fica guardado e volta quando você sai.
 Criaturas, masmorras e missões da guilda são de cada um: o seu amigo não vê as mesmas que você.
