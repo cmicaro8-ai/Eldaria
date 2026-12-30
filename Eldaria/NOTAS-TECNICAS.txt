@@ -185,3 +185,124 @@ Vídeo e salão de banquetes (versão 23)
 - O ofício "convidado" (js/npc/dados.js) é de quem fica sentado nos salões do castelo do rio: não tem turno nem volta para a capital.
 - Peso medido no Alto, triângulos por quadro, 22 -> 23: capital 861 mil -> 959 mil; margem do rio 740 -> 958 mil;
   Ribeira 979 mil -> 1,25 milhão; pátio do castelo do rio 735 mil -> 1,20 milhão (antes ali era campo vazio).
+
+VERSÃO 24 · REFORMA
+- Pessoas: js/marcial/real.js (rostos, trajes, pele, trama do tecido). Multidão: js/npc/multidao.js. Monstros de duas pernas: js/mundo/corpos.js diz o
+  corpo de cada espécie; povos.js diz como ela luta. Feras com modelo: js/mundo/bichos.js.
+- Os dados gente_*.js, andar.js, plantas.js e objetos.js são gerados por ferramentas/modelos (veste.py, povo_mh.py, golem.py, pacote*.py). Não edite à mão.
+- Sentimento: js/alma.js (luto, túmulos, visitas, lembranças ao amanhecer, palavras depois dos chefes). Guardado em eldaria2.alma. Teste: testes/alma.js.
+- Desempenho: malha do meio (CEL.meio em leve.js) usada depois de 36% da distância; multidão corta mais cedo; interior só é desenhado a 20 m da casa;
+  direção e cor das construções em 4 e 8 bytes por ponto (enxuta, em jogo.js). A parte pesada dos dados chega comprimido (gzip) e abre na memória.
+- Medido no processador de testes, antes -> depois da reforma: capital 402 -> 304 ordens de desenho por quadro e 5,67 -> 5,34 ms de cálculo;
+  vila do Moinho 401 -> 313 ordens e 2,85 -> 2,62 ms. A memória do jogo subiu de 435 para cerca de 600 MB por causa dos modelos novos.
+  Quadros por segundo em placa de vídeo real não foram medidos.
+- Conferência final (qualidade média, 11 h): capital 406 -> 306 ordens de desenho e 3,48 -> 2,80 ms por quadro no processador de testes. Memória do
+  JavaScript 355 -> 527 MB. Vídeo no modo celular, na capital: 240 + 39 -> 306 + 70 MB (texturas + malhas). Carga 22 -> 27 s sem placa de vídeo.
+  A pasta foi de 67 para 130 MB: o jogo ficou mais pesado no disco e na memória, e mais leve para desenhar.
+- Chapéu e coroa usam a altura das cabeças novas (peca, em jogo.js). Na multidão, o couro cabeludo vira cabelo e a boca por dentro não entra na
+  malha simplificada. MEDIA, em multidao.js, dá a cor média das texturas de palha, madeira e objetos.
+
+- Reflexo na água: usa as casas simples (lista ESP2 em modelo(), trocada em refletir()). No quadro de teste, 679 mil -> 490 mil triângulos por reflexo.
+- Fumaça e poeira (partícula em jogo.js, tipos fumaca, po e vapor): volume por ruído e luz; a poeira some antes de tocar o chão. Continua com duas
+  leituras de textura por ponto.
+- LEVE.aquece desenha na carga um exemplo de gosma, diabrete, fantasma, elemental de gelo, goblin, gárgula e da cruz dos túmulos. Monstro com
+  material próprio precisa entrar em MONSTROS.amostras.
+- Trailer: ferramentas/trailer (filma.sh, meio.sh, corte.py, monta.py, som.py). A gênese precisa ser a última tomada do processo: ela continua no
+  céu depois que a tomada acaba.
+- Cabelo, barba e sobrancelha: ferramentas/modelos/fios.py e monta.py. A mecha sai da pele num primeiro passo curto, segue a curva da cabeça e é
+  alisada; o couro cabeludo desce 4 mm debaixo dela para a malha simplificada não furar o cabelo. Para conferir de perto sem abrir o jogo:
+  node ferramentas/modelos/cab.js saida.png m1 f1 ... (lê as cabeças que monta.py acabou de gerar).
+
+VERSÃO 25 · O RONIN
+- Protagonista: gerado por ferramentas/modelos/ronin (pele.py rosto, cabelo.py fios, laço e ossos da física, roupa.py peças, pinta.py textura,
+  peito.py colo e antebraços, tudo.sh refaz tudo). pacote.py grava os dados. Não edite gente_*.js à mão.
+- Peso da roupa: no máximo quatro ossos por ponto. Com cinco, o que sobra é cortado e a borda dá um salto; por isso roupa.py passa o peso da cabeça
+  para o pescoço e o peito, e o do braço para a clavícula, perto da gola.
+- Física de cabelo e pano: js/marcial/solto.js. Cadeias de pontos com comprimento fixo; pernas() e fora() empurram a saia só para fora da perna.
+- Sacar e guardar: tempoSaca (nucleo.js) dá os tempos, saca() e sacode() (marcial/corpo.js) fazem o corpo. Sangue na lâmina: it.sg. Passou de .06, sacode
+  antes de guardar (0,78 s a mais) e as marcas ficam no chão.
+- Chamas negras: marcial/chama.js, cor 0. O arco do golpe tem um segundo arco, a cortina (op.sobe = altura), com o contorno em línguas.
+- Andar: npc/corpo.js alonga() mistura o passo gravado com o rápido até a passada bater com a velocidade; marcial/corpo.js anda() cuida do jogador.
+- Árvore dentro de casa: testes/arvores_casas.js (mapa) e testes/copas.js (copa contra telhado e chaminé, malha inteira).
+- Medido no processador de testes, 24 -> 25: capital 306 -> 309 ordens de desenho, 2,93 -> 2,58 ms por quadro; memória do JavaScript 527 -> 540 MB;
+  vídeo no modo celular 372 -> 376 MB; pasta 130 -> 131 MB. Cabelo e roupa com física custam cerca de 0,04 ms por atualização.
+  Quadros por segundo em placa de vídeo real não foram medidos.
+- Teste do cabelo e da roupa: testes/cabelo_pano.js (velocidade da ponta, distância da cabeça, estiramento, em 16 situações).
+
+VERSÃO 25.1: CORPO E CORRIDA DO PROTAGONISTA
+O esqueleto do jogo deixa o peito 8 cm à frente do rosto. ferramentas/modelos/ronin/homem.py devolve tronco, ombro
+e base do pescoço ao prumo, em roupa e pele juntas. Corrida: CMU 09_01. Shift: Sprint_Loop da Quaternius. Parado e
+andando: 100STYLE Neutral (antes era Proud, de peito estufado). Clipes gerados por ferramentas/modelos/novo_corre.py.
+testes/shaders.js reprova qualquer shader que não compile.
+
+VERSÃO 26: ROUPA E MOVIMENTO DO PROTAGONISTA
+Mistura de animações (jogo.js, P4.toca e P4.mistura): cada clipe guarda o próprio peso e o novo entra com entrada e saída suaves.
+Trocar no meio de outra troca não faz o corpo saltar. Dois passos em mistura andam no mesmo ritmo.
+Rolamento (P2.rolar): impulso próprio; o ajuste dos pés no terreno desliga enquanto o corpo gira.
+Pouso: MAR.C.aterra dobra o joelho conforme a velocidade da queda. Esquiva: o corpo sai dela já com velocidade.
+testes/fluido.js mede o maior giro de cada osso entre dois quadros em 11 trocas de movimento (rolar caiu de 148 para 27 graus).
+
+VERSÃO 27: AKARI, VOZ, SOL NEGRO E MOVIMENTO DA 24
+Akari: js/npc/akari.js. Para a história: AKARI.lugar, vai, segue, fica, olha, conjura, mostra, diz e fala. Ainda não causa dano.
+Modelo: ferramentas/modelos/akari (reduz.py, mapa_uv.py, rig.py, anda_ak.py, empacota.py). Matrizes próprias por osso (real.js, proprio).
+Medido no processador de testes, cena com e sem ela, alternadas (testes/akari.js): 1,05 contra 0,95 ms por quadro e 19 ordens de desenho a mais.
+Voz: ferramentas/audio/voz_medonha.py e voz27.py. Altura média da voz do protagonista: 276 -> 143 Hz.
+Sol Negro: testes/sol_negro.js, 12 conjurações seguidas em situações diferentes (toque, segurando, juntando mana, no pulo, mana incompleta).
+Movimento: clipes *_24 em dados/andar.js e a faixa "heroi" em npc/corpo.js, só para o protagonista.
+
+VERSÃO 28: O PRÓLOGO
+js/historia/: vila.js (região em X=4200, raio 92), falas.js (gerado por ferramentas/audio/prologo/roteiro.py), atores.js (corpo, olhar, mãos,
+expressão), cena.js (câmera, legenda, controle do jovem, missão, registro), prologo.js (as cenas e a vila viva), menu.js.
+Etapas em localStorage "eldaria2.historia": abertura (c = cena), casa, ida, volta, livre. Uma cena interrompida recomeça do início dela.
+Fora da história nada disso roda: gente_vila.js, vozes e músicas do prólogo só carregam ao entrar.
+Câmera: antes de cada plano mede qual lado está livre de parede (vago) e encurta se algo entrar na frente (livre).
+Teste: testes/prologo.js, partes a, b, c, d, e (menu, dez cenas, porta trancada, caminho a pé, oficina, entrega, moradores, limites, pular, sair).
+Medido no processador de testes: mundo aberto em 1,21 ms por quadro contra 1,35 da versão 27 (diferença dentro do ruído).
+Na vila: de 0,7 a 3,7 ms, de 136 a 255 ordens de desenho, conforme o ponto e a atualização das sombras.
+
+
+VERSÃO 29 · IMAGEM A 60 QUADROS E CORPOS QUE NÃO SE ATRAVESSAM
+regula() em js/jogo.js: com o relógio da placa (EXT_disjoint_timer_query_webgl2, em js/leve.js) mira 15,2 ms por quadro. Ordem do alívio:
+  resolução interna até 65%, suavização de 4 para 2 amostras, sombra de contato, resolução até 50% e, por fim, simplifica o que está longe.
+  Sem o relógio, usa o tempo entre quadros e espera mais antes de voltar a subir. Teste: testes/regulador.js (placas simuladas).
+LENTE.esc é a escala da cena; LENTE.eco, os degraus de alívio. A ampliação final é Catmull-Rom em cinco leituras com nitidez limitada.
+Chão com renderOrder .5 e céu com 2: são desenhados por último e só pintam o que ficou à vista.
+TUFO(): a troca de detalhe das plantas some por manchas do ruído, com as duas versões sobrepostas; nunca mais em pontos de tela.
+js/historia/toque.js: mede o corpo real de cada um e empurra mão, antebraço e cotovelo para fora; X.separa() faz o mesmo com quem anda.
+
+VERSÃO 30 · CORPO, CÂMERA E NITIDEZ
+- js/marcial/corpo.js limpa(E): última passada que tira braço e mão de dentro do tronco.
+- js/npc/alvo.js: 10 toras e 10 pedras reaproveitadas, postas na frente de quem racha ou minera até 70 m; se já há algo sólido no lugar, nada aparece. Som e lascas saem quando a mão desce.
+- js/jogo.js: longe(0 a 4) encurta mato, árvore cheia, interiores, sombra e reflexo; regula() gasta primeiro a distância, depois o acabamento e só no fim a resolução; no computador a cena nunca fica abaixo de 0,9 ponto por ponto da página (escMin).
+- Sem o relógio da placa, cada tentativa de subir a qualidade que falha demora mais para se repetir.
+- testes/regulador.js: 25 placas simuladas; as de 48 ms por quadro no Ultra ficam em 30 quadros. É simulação, não medida em placa real.
+- Akari: ferramentas/modelos/akari (reduz, rosto, rig, cara, empacota); rosto numa malha à parte, com piscar, boca e sobrancelha.
+
+
+VERSÃO 31 · ELEMENTOS E MASMORRAS
+js/magias: catalogo.js (fichas das 63 magias), kit.js (peças comuns), motor.js, agua.js, terra.js, vento.js, icones.js e prova.js (campo de provas).
+js/mundo/andares.js: 13 cenários de andar. ORD diz a ordem de cada masmorra; X.andar monta. Cada um devolve salas, portas, tarefa (obj),
+altura do teto (H), chegada (ini, com altura) e saída (sai). Só um andar existe na memória, em uma malha só.
+X.assa: a luz das tochas é somada na cor da malha na montagem; em jogo não custa nada. O número de luzes não muda.
+MASMORRAS.alto: altura do teto. jogo.js usa em teto() e solido(): o teto vale em todo ponto, com ou sem peça.
+MASMORRAS.rumo(p, saida): próximo passo até o jogador. Um mapa de passos (malha de 1,6 m) é refeito duas vezes por segundo para todos.
+endurece: vida, força e tática (m.tat 1 a 3) por andar. movTat (monstros.js) é a tática das feras; guia (guerreiros.js), a dos guerreiros.
+ELDORIA.S().mlimpa[id]: masmorra vencida, nada nasce. mprog: andar em que o jogador parou.
+Partícula de tipo desconhecido agora vira pó em vez de número inválido (era a causa do sangue invisível de gosmas e aranhas).
+Testes: REINO=1 node testes/masmorras.js '[0..8]' joga todos os andares.
+
+VERSÃO 32 · CAPÍTULO 2 E VIDA NA FLORESTA
+js/historia/cap2.js (atos 1 a 3 e as etapas), cap2b (4 a 6), cap2c (7 a 9), cap2d (10 a 13), luta.js (dublês e golpes), fauna.js, floresta.js.
+HIST.cap2.fila: ordem das cenas da queda; HIST.S.c2 guarda a cena atual e a história retoma dela.
+Uma cena com erro termina e a história segue: Cena.passo e H.efeitos não deixam o erro parar o jogo.
+js/historia/sobrevive_dados.js: todos os números (experiência, preços, atributos, técnicas, árvores, inimigos, lugares, limites).
+sobrevive.js usa os sistemas de luta, magia e monstros que já existiam; sobrevive_tela.js é o painel e o HUD; tutorial.js, o treino.
+O progresso fica dentro do salvamento da história (S.sv) e não toca no do mundo aberto.
+Folhagem: U.uAlvo (posição do personagem vista pela câmera e raio). O shader das plantas some com o que fica no cone entre os dois.
+C2.refaz(): a vila quebrada volta inteira ao entrar na cabana ou recomeçar.
+
+VERSÃO 33 · CINCO PESSOAS E CONVITE POR LINK
+js/rede/amigos.js: MAX = 4 convidados. Golpe, magia, aparo e execução entre convidados passam pelo anfitrião (repassa).
+js/rede/link.js: SITE é o endereço publicado; VER precisa subir a cada versão que mude a rede. O PeerServer só leva os códigos.
+Não há servidor de retransmissão (TURN): em redes que barram a ligação direta, a entrada falha com aviso.
+Testes: testes/amigos5.js (cinco jogos) e testes/link.js (serviço de encontro de verdade).

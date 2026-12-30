@@ -19,11 +19,11 @@
 .touch .tb,.touch #mtoq,.touch.on #mtoq,.touch .mpos b{display:none!important}
 .touch #mar{bottom:auto;top:calc(var(--st) + 2px);left:calc(var(--sl) + 50px);align-items:flex-start}
 .touch #mar .sil{display:none}.touch .mb{width:min(170px,22vw);height:9px;margin-top:4px}.touch .mb.vid{height:13px}.touch .mb.vid span{line-height:16px;font-size:11px}.touch .mb:not(.vid) span{display:none}
-.touch #topo{display:none}
+.touch #topo,.touch #hora2{display:none}
 .touch .nhud{top:calc(var(--st) + 104px);font-size:14px;max-width:190px}.touch .nhud p{display:none}
 .touch #mag{left:44%;bottom:6px}.touch .sl{width:44px;height:44px}.touch #pnome b{font-size:16px}.touch #pnome i{display:none}.touch #mana{width:220px}
 .touch.mkat #mag{bottom:6px}
-.touch #acao{left:44%;bottom:calc(var(--sb) + 122px)!important;min-height:46px}
+.touch #acao{left:44%;top:auto;bottom:calc(var(--sb) + 132px)!important;min-height:46px}
 .touch #voo{display:none}.touch.tqv #slots .sl:nth-child(-n+4){display:block!important}
 .touch #leg{bottom:calc(var(--sb) + 96px)}.touch #leg b{font-size:18px}.touch #leg span{font-size:15px}.touch.cine #leg{bottom:9vh}
 .touch #avisos{bottom:auto!important;top:calc(var(--st) + 96px)}

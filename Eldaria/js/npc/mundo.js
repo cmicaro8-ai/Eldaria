@@ -49,7 +49,7 @@
         Me.poeN(a, 'sono', dorme ? 30 + R() * 30 : Math.min(75, v * 5 + R() * 8)); Me.poeN(a, 'energia', dorme ? 25 : Math.min(40, v * 2)); Me.poeN(a, 'fome', 4 + R() * 30); Me.poeN(a, 'sede', 4 + R() * 34); this.larga(a); a.tarefa = null; a.acao = null; a.mov = a.mov?.via ? a.mov : null; a.dorme = 0; a.bt.clear(); if (!a.mov) this.primeiraPosicao(a);
       }
     }
-    primeiraPosicao(a) { if (a.estrada) return; const h = this.h, L = X.emTurno(a, h) && a.trab ? a.trab : a.casa ? { ...a.casa.porta, dentro: a.casa } : a; if (L.x !== undefined && !(L.tipo === 'ronda')) { a.x = L.x; a.z = L.z; a.y = L.y ?? this.W.chao(L.x, L.z); a.dentro = L.dentro || null; } }
+    primeiraPosicao(a) { if (a.estrada) return; const h = this.h, L = X.emTurno(a, h) && a.trab ? a.trab : a.casa ? { ...a.casa.porta, dentro: a.casa } : a; if (L.x !== undefined && !(L.tipo === 'ronda')) { a.x = L.x; a.z = L.z; a.y = L.y ?? this.W.chao(L.x, L.z); a.dentro = L.dentro || null; if (L === a.trab && L.pose && !a.acao) this.faz(a, 'trabalha', .1 + a.ps() * .4, L.pose, null, { lugar: L }); } }
 
     // ---------- agendador: roda de tempo para os distantes, orçamento em ms por quadro para todos
     marca(a, T) { const c = Math.max(this.rc + 1, Math.floor(T / PASSO)); a.tk++; a.prox = T; let L = this.roda.get(c); if (!L) this.roda.set(c, L = []); L.push(a.id, a.tk); }
@@ -172,7 +172,7 @@
     // ---------- dano e morte sem corpo de combate (magia em área, longe da tela)
     fere(a, d, q, tipo) { if (a.morto) return; a.vida -= d; a.sangra = tipo === 'corte' ? Math.min(1.5, (a.sangra || 0) + d / 60) : a.sangra; Me.sente(a, 'medo', 40, 'ferido', this.T); Me.lembra(a, 'ataque', q ?? -2, this.T, lim(50 + d), { x: a.x, z: a.z }); if (q === -1) this.soc?.opina(a, -30 - d * .4); if (a.vida <= 0) this.morre(a, tipo, q); else if (a.hs === 'rotina') this.decide(a, a.vida < a.vidaMax * .25 ? 'render' : 'fugir', { q, x: a.x, z: a.z, am: { poder: 2, alvo: 1, dist: 3 }, ev: 'ataque' }); }
     morre(a, causa, q) {
-      if (a.morto) return; this.larga(a); a.morto = this.T; a.causa = causa; a.vida = 0; a.hs = 'morto'; a.mov = a.acao = a.tarefa = null; a.m = 1; this.mudou = 1; if (a.cama) a.cama.dono = null; if (a.trab?.gente) a.trab.gente--; this.soc?.perdeu(a, q);
+      if (a.morto) return; this.larga(a); a.morto = this.T; a.causa = causa; a.algoz = q; a.vida = 0; a.hs = 'morto'; a.mov = a.acao = a.tarefa = null; a.m = 1; this.mudou = 1; if (a.cama) a.cama.dono = null; if (a.trab?.gente) a.trab.gente--; this.soc?.perdeu(a, q);
       for (const b of a.vila.gente) if (!b.morto && b.rel.has(a.id)) { const v = Me.afeto(b, a.id); if (v > 15 && b.casa === a.casa) { Me.sente(b, 'tristeza', 40 + v * .6, 'perdeu ' + a.nome, this.T); Me.lembra(b, 'morte', a.id, this.T, lim(60 + v * .4), { o: 'família', d: q }); } }
       this.W.morreu?.(a, causa, q); this.evento({ tipo: 'morte', x: a.x, z: a.z, y: a.y, R: 9, Rv: 28, q: q ?? -2, alvo: a.id, poder: 1.6 });
     }

@@ -166,7 +166,7 @@
   D.CANCELA = {
     livre: T, 'ataque:prep': ['finta', 'dash'], 'ataque:ativo': [], 'ataque:recup': ['dash', 'avanco', 'magia', 'defesa', 'ataque', 'tecnica'], carga: ['finta', 'dash', 'defesa'], defesa: ['ataque', 'dash', 'avanco', 'magia', 'saca', 'tecnica'], dash: [], 'dash:recup': ['ataque', 'defesa', 'magia', 'avanco', 'dash', 'tecnica'], impulso: [], 'impulso:carga': ['dash'], 'impulso:fim': ['magia', 'defesa', 'dash', 'ataque', 'tecnica'], avanco: [], 'avanco:fim': ['magia', 'defesa', 'dash', 'ataque', 'tecnica'],
     confronto: ['ataque', 'defesa', 'dash', 'finta', 'magia'], atordoado: [], quebra: [], // quem está apanhando só volta a agir quando a sequência acaba
-     aparado: [], caido: ['dash'], voa: [], levanta: ['dash'], executa: [], executado: [], estanca: ['dash', 'defesa'], saca: ['dash', 'defesa'], magia: ['dash', 'defesa'], morto: []
+     aparado: [], caido: ['dash'], voa: [], levanta: ['dash'], executa: [], executado: [], estanca: ['dash', 'defesa'], saca: ['dash', 'defesa'], 'saca:fim': T, magia: ['dash', 'defesa'], morto: []
   };
   if (typeof module !== 'undefined') module.exports = D;
 })(typeof window !== 'undefined' ? window : globalThis);

@@ -15,11 +15,11 @@ body.on #mar{opacity:1}body.livre #mar,body.fala #mar,body.sem #mar,body.cine #m
 #mtk .tk{display:grid;grid-template-columns:1fr auto;gap:5px 14px;align-items:center;margin:8px 0}#mtk .tk .bt{min-width:128px;min-height:32px;padding:3px 10px;font-size:15px}#mtk .er{color:#ff9c8a;margin:0;min-height:20px}#arp .rg{display:flex;gap:10px;align-items:center}#arp .rg input{flex:1;min-width:0}
 #mtoq{display:none}.touch.on #mtoq{position:fixed;right:calc(var(--sr) + 4px);top:36%;display:grid;grid-template-columns:repeat(2,66px);gap:8px;z-index:3}#mtoq button{height:46px;border-radius:8px;background:#14161aa8;color:#efe6d2;font-size:13px;box-shadow:0 0 0 1px #efe6d240}
 body.on.arena #arh{max-width:min(420px,46vw)}
-@media(max-width:760px){#mar .sil{display:none}.mb{width:34vw}#mtec{display:none}}
+@media(max-width:1000px){body:not(.touch) #mar{bottom:calc(var(--sb,0px) + 104px)}}@media(max-width:760px){#mar .sil{display:none}.mb{width:34vw}#mtec{display:none}}
 
 .inim{position:absolute;width:11px;height:11px;margin:-6px;scale:var(--k);rotate:45deg;background:#8e1a12;box-shadow:0 0 0 2px #f0e2c0;pointer-events:none}.inim.ok{background:#8d8468;opacity:.65}
 
-#mlin{position:fixed;inset:-30%;pointer-events:none;opacity:0;z-index:1;background:repeating-conic-gradient(#fff0 0 3.1deg,#fffc 3.3deg 3.5deg,#fff0 3.8deg 7.3deg,#fff9 7.5deg 7.6deg,#fff0 7.9deg 11deg);mask:radial-gradient(#0000 34%,#000 62%);-webkit-mask:radial-gradient(#0000 34%,#000 62%)}
+#mlin{position:fixed;inset:-30%;pointer-events:none;opacity:0;z-index:1;background:radial-gradient(#0000 34%,#05030299 74%)}
 #mcom{position:fixed;left:50%;top:calc(var(--st,10px) + 40px);transform:translateX(-50%);opacity:0;transition:opacity .3s;pointer-events:none;z-index:2;padding:3px 46px;background:linear-gradient(90deg,#0000,#7a0d12d0 25% 75%,#0000)}#mcom.on{opacity:1}#mcom b{font:400 17px/24px Marcellus,serif;color:#ffe3d0;text-shadow:0 1px 3px #000}
 .mpos{position:fixed;left:0;top:0;width:9px;height:104px;margin:-52px -4px;display:flex;flex-direction:column;gap:2px;pointer-events:none;opacity:0;z-index:1;transform-origin:center}.mpos s{flex:1;background:#0a0d16b0;box-shadow:0 0 0 1px #0008;transform:skewY(-14deg)}.mpos s.on{background:#3f9dff}.mpos[data-q=m] s.on{background:#e9eef5}.mpos[data-q=b] s.on{background:#ff8a24}.mpos[data-q=q] s{background:#ff3a24;animation:msg .2s infinite alternate}.mpos b{position:absolute;left:50%;bottom:calc(100% + 26px);transform:translateX(-50%);white-space:nowrap;font:700 15px "Alegreya Sans",sans-serif;color:#fff;text-shadow:0 1px 3px #000,0 0 6px #000}
 #mtecs{position:fixed;left:50%;bottom:calc(var(--sb,0px) + 16px);transform:translateX(-50%);display:flex;gap:9px;pointer-events:none;opacity:0;z-index:2}body.on #mtecs.on{opacity:1}#mtecs>div{position:relative;width:104px;height:44px;padding:4px 6px;box-sizing:border-box;background:#160c0fd0;box-shadow:inset 0 0 0 1px #6a4038;overflow:hidden;color:#a08f84;font:700 13px/14px "Alegreya Sans",sans-serif;display:grid;align-content:center;text-align:center}#mtecs>div.ok{color:#ffe9d0;box-shadow:inset 0 0 0 1px #ff8a3c}#mtecs i{position:absolute;inset:0;background:#000a;transform-origin:top;transform:scaleY(0)}#mtecs kbd{position:absolute;left:3px;top:3px;min-width:0;padding:0 4px;font-size:12px;line-height:15px}#mtecs span{padding-left:14px}
@@ -45,7 +45,7 @@ body:has(#mrei2.on) #malv{display:none}
 
 #mconf .deb{display:none}#mconf.db>:not(.deb){display:none}#mconf.db .deb{display:block;top:13%}body.touch #mconf.db .deb{top:24%}#mconf .deb b{display:none;font:400 24px/30px Marcellus,serif;color:#ffe3c0}#mconf .deb i{display:block;position:relative;width:min(440px,64vw);height:16px;margin:6px auto 9px;background:#23407a;box-shadow:0 0 0 1px #0a0604,0 0 0 3px #c08a4a}#mconf .deb s{position:absolute;left:0;top:0;bottom:0;background:linear-gradient(90deg,#8c1a0c,#ff7a1e)}#mconf .deb u{position:absolute;top:-6px;bottom:-6px;width:5px;margin-left:-2px;background:#fff6dc;box-shadow:0 0 12px 3px #ffb050}#mconf .deb span{font-size:17px}#mconf.mal .deb b{color:#ff9c8a}
 #slots .sl.racha u{background:#ff5a3a!important;animation:msg .3s infinite alternate}
-#mest{position:fixed;inset:0;pointer-events:none;opacity:0;z-index:1;overflow:hidden}#mest svg{width:100%;height:100%}
+#mest{position:fixed;inset:0;pointer-events:none;opacity:0;z-index:1;background:radial-gradient(#0000 48%,#000d 118%)}
 #mtecs>div.av{width:84px}
 
 /* impulso carregado: medidor sob a mira e ponto de chegada */

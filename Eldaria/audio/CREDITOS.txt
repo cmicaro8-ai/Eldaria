@@ -1,6 +1,6 @@
-ELDÁRIA 13 · CRÉDITOS E LICENÇAS DO ÁUDIO
+ELDÁRIA · CRÉDITOS E LICENÇAS DO ÁUDIO
 
-Todo o banco de áudio da versão 12 foi trocado. Nada foi retirado de anime, de jogo comercial ou dos vídeos
+Nada foi retirado de anime, de jogo comercial ou dos vídeos
 enviados: os vídeos serviram para medir volume, grave, brilho e ritmo, e os sons foram montados do zero
 com gravações licenciadas.
 
@@ -12,19 +12,34 @@ com gravações licenciadas.
    Neste jogo elas aparecem cortadas, somadas e mixadas em outros sons. Não extraia os bancos para
    distribuir como biblioteca de sons.
 
-2. EFEITOS E MÚSICAS: OpenGameArt (todos CC0 1.0, atribuição por cortesia)
+2. EFEITOS: OpenGameArt (todos CC0 1.0, atribuição por cortesia)
    Weapons and Apparel SFX Library, Jan Schupke (vehiclemusic.eu): choques e lâminas
    10 impact/shield blocks, StarNinjas: defesa. opengameart.org/content/10-impactshield-blocks
    Wood crack, hit, destruction, independent.nu ljudbank: madeira
    Different steps on wood, stone, leaves, gravel and mud, qubodup: passos
    42 snow and gravel footsteps, gravação de Corsica_S, edição de Iwan Gabovitch: passos na neve
    Water splash and sand footsteps (autor não informado na página): água e areia
-   Epic Boss Battle, Juhani Junkala (publicada por KaadmY): tema de batalha
-   Determined Pursuit, Tozan: tema de duelo
-   Medieval: Exploration, -Ryu-: tema de exploração
-   Hot Springs Town, caesura: tema da noite
 
-3. VOZES EM JAPONÊS
+3. MÚSICAS (32 temas, js/maestro.js escolhe qual toca; cortes, passagens e volume feitos para o jogo)
+   Scott Buckley, www.scottbuckley.com.au, licença CC BY 4.0 (creativecommons.org/licenses/by/4.0)
+      'A Dragon's Lullaby', 'Path Through The Mountains', 'Balefire', 'Passage of Time', 'Penumbra', 'Sanctum',
+      'Incantation', 'Maleficus', 'March of Midnight', 'The Summoning', 'Anabasis I', 'Descent', 'Memories of Stone',
+      'The Long Dark', 'The Great Sea', 'Ride The Wind', 'Song Of The Forge', 'Soul Searcher', 'Juggernaut',
+      'Fate and Fortune', 'Goliath' e 'Eyes In The Void' by Scott Buckley – released under CC-BY 4.0. www.scottbuckley.com.au
+      As faixas não podem ser vendidas soltas nem registradas em sistemas de identificação de conteúdo.
+   Kevin MacLeod, incompetech.com, licença CC BY 4.0
+      "Heavy Heart" e "Midnight Tale" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0
+   Beethoven (obras em domínio público)
+      Sonata ao Luar, 1º movimento: execução feita para este jogo a partir da partitura em domínio público do Mutopia
+         Project (2016/01/21-2101, transcrição de Jeffrey Olson), com amostras do Salamander Grand Piano,
+         de Alexander Holm, CC BY 3.0. Receita: ferramentas/audio/luar.py
+      Sonata ao Luar, 3º movimento: Paul Pitman, Musopen, domínio público (archive.org/details/MoonlightSonata_845)
+      Sonata Patética, 1º e 2º movimentos: Daniel Veesey, domínio público
+         (archive.org/details/Beethovens_Sonata_No_in_C_Minor_Pathetique-2810)
+      Abertura Egmont e Marcha Fúnebre da Sinfonia Eroica: Musopen, domínio público (archive.org/details/MusopenCollectionAsFlac)
+   Edvard Grieg, Peer Gynt ("Amanhecer" e "Morte de Aase"): Musopen, domínio público (mesma coleção)
+
+4. VOZES EM JAPONÊS
    Geradas para este jogo com Style-Bert-VITS2 e modelos de voz publicados no AivisHub (hub.aivis-project.com).
    Os textos das invocações e das falas foram escritos para o Eldária.
    Modelos: 澤原 玄二郎 e 阿井田 茂 (khirio), Lux (Lami), みちのくあいり (kozukata_gakuen),
@@ -33,17 +48,31 @@ com gravações licenciadas.
    jogos. O crédito é opcional. É proibido usar as vozes para se passar por pessoas.
    Nenhuma voz imita dublador ou personagem existente.
 
-4. FERRAMENTAS
-   Receita de cada som: ferramentas/audio, no código-fonte. Codificação: Ogg Vorbis (ffmpeg).
+5. FERRAMENTAS
+   Receita de cada som: ferramentas/audio, no código-fonte. Codificação: Ogg Opus nos efeitos e músicas, Ogg Vorbis nas falas (ffmpeg).
 
 LISTA DAS GRAVAÇÕES DA SONNISS QUE ENTRARAM NA MIXAGEM
 
 [GDC 2015] Coll Anderson - Battle Crowd
+   EFX EXT GROUP Agony Scream 02 A  ->  longe_grito, longe_grito4, mo_queimado_mo
+   EFX EXT GROUP Battle End Agony Moans 02 A  ->  l_castelo, l_maldita
    EFX EXT GROUP Battle Steady Fighting 03 A  ->  multidao
 [GDC 2015] Coll Anderson - Dog
+   EFX INT Dog Growl 33 A.M  ->  mo_cao, mo_lobo2, mo_lobo3
    EFX INT Dog Snarling 24 C  ->  cao
+   EFX INT Mutt Growl 42 B  ->  mo_lobo, mo_lobo_at2
+[GDC 2015] Coll Anderson - Monster Zombie Vocal
+   EFX SD Aggressive Zombie 02 C  ->  mo_zumbi, mo_zumbi5, mo_zumbi_do3
+   EFX SD Aggressive Zombie 32 C  ->  mo_queimado_at2, mo_zumbi_at, mo_zumbi_mo
+   EFX SD Female Ragging Creature 03 A  ->  mo_espectro_mo, mo_queimado_do2, mo_zumbi_at3, mo_zumbi_do2
+   EFX SD Monster Voices 11 A  ->  mo_lich2, mo_lich_at, mo_zumbi4, mo_zumbi_mo3
+   EFX SD Rage Monster 13 B  ->  mo_zumbi_at2
 [GDC 2015] Coll Anderson - Pig
+   EFX SD Pig 01 Snort 01  ->  mo_javali2, mo_porco3, porco_fuca, porco_fuca4
+   EFX SD Pig 02 Snort 12  ->  mo_javali, mo_porco, porco_fuca2
    EFX SD Pig 02 Snort 18  ->  porco
+   EFX SD Pig 07 Squeal 08  ->  mo_javali_do, mo_porco_at, mo_porco_do2, mo_porco_mo, porco_grita
+   EFX SD Pig 07 Squeal 20  ->  mo_javali_do2, mo_javali_mo, mo_porco_at2, mo_porco_do, porco_grita2
 [GDC 2015] Eiravaein Works - Ilmarinen
    Ilmarinen,blacksmith,forge,hammer,anvil,strike,loose,ringing,splash,iron,thin.M  ->  martelo
    Ilmarinen,blacksmith,forge,lighthammer,anvil,hotiron,rattle,taphammer,belts,gears,ambiance  ->  martelo2
@@ -53,30 +82,45 @@ LISTA DAS GRAVAÇÕES DA SONNISS QUE ENTRARAM NA MIXAGEM
 [GDC 2015] Mechanical Wave - Foley Session 01
    Chain Metal Drop On Floor_VS 02  ->  corrente_corre
 [GDC 2015] Mechanical Wave - Hits Whoosh
-   Action Swirl Whoosh_HW 04  ->  arranque, arranque4, c_vento, kvento0, kvento4, orbe_solta
-   Action Swish_HW 02  ->  kvento0, kvento1, kvento2, kvento3, kvento4, kvento5 e mais 4
-   Fast Action Swish_HW 05  ->  corrente_corre, imp_some, kgume0, kgume1, kgume2, kgume3 e mais 14
+   Action Swirl Whoosh_HW 04  ->  arranque, arranque4, c_vento, kvento0, kvento4, orbe_solta e mais 2
+   Action Swish_HW 02  ->  kvento0, kvento1, kvento2, kvento3, kvento4, kvento5 e mais 6
+   Fast Action Swish_HW 05  ->  corrente_corre, imp_some, kgume0, kgume1, kgume2, kgume3 e mais 22
 [GDC 2015] Mechanical Wave - Rock Brick and Dirt
    Debris Brick_RBD 02  ->  explode_p2, quebra_gelo, quebra_pedra
    Drop Rock On Rock Debris_RBD 03  ->  quebra_pedra
    Hit Rock Debris_RBD 02  ->  explode_p, quebra_pedra, rachadura
    Scree Rock_RBD 06  ->  cinza_sai, entulho, explode_g2, explode_m3
    Smash Rock On Debris_RBD 04  ->  atravessa, quebraG, rachadura
+[GDC 2015] Membrans - Bone Crackings Sound Pack 01
+   Bone Cracking 18  ->  mo_osso_do, mo_osso_do2, mo_osso_mo, mo_osso_mo2, pedra_cai2
+   Bone Cracking 34  ->  mo_osso_do, mo_osso_mo
+[GDC 2015] Membrans - Monster Pack 01
+   Monster 20  ->  mo_demonio_at, mo_golem2
+   Monster 31  ->  mo_demonio, mo_demonio_mo, mo_quimera3
 [GDC 2015] NoizBoy - Hong Kong Action Kit - Hit Kit #1
    Seq 2.1 Hit #1 96 HK1  ->  martelo2, soco
    Seq 2.1 Hit #2 96 HK1  ->  soco4
    Seq 2.27 Hit #1 96 HK1  ->  soco3
    Seq1.15 Hit #1 96 HK1  ->  impacto, martelo, negar, soco2
+[GDC 2015] RDGSFX001 - Drones
+   Drone Rising Bells  ->  tensao3
 [GDC 2015] RDGSFX002 - Creatures
+   Creature Combo 13.M  ->  mo_aranha_mo, mo_diabrete3, mo_olho
+   Creature Hiss 4.M  ->  mo_aranha, mo_cobra3, mo_cobra_do2, mo_vampiro3, mo_vampiro_do
    Creature Roar 13.M  ->  dragao
+   Creature Roar 13.M  ->  mo_demonio2, mo_quimera, mo_quimera_mo, mo_urso_at2
+   Creature Screeches 12.M  ->  mo_gargula, mo_olho2
    Growl Dry 14.M  ->  rosnado
+   Hisses Dry 11.M  ->  mo_aranha3, mo_osso_at2, mo_vampiro, mo_vampiro_at
+   Hisses Dry 16.M  ->  mo_cobra2, mo_cobra_mo, mo_gargula3, mo_vampiro2, mo_vampiro_mo
    Roar Dry 5.M  ->  fenix_canto
+   Roar Dry 5.M  ->  mo_quimera, mo_quimera_do
 [GDC 2015] SoundMorph - Bloody Nightmare
    Bloody Nightmare - Horror Impacts - LFO Thunder  ->  coluna_ini, explode_x
 [GDC 2015] Soundopolis - Blades
    Knife_Sword_Drop_Wood_Fienup_001  ->  quebra_metal
    Knife_Sword_Hit_Multiple_Fienup_003  ->  kchoq3, kchoq9
-   Knife_Sword_Shing_Fienup_001  ->  duelo_ini, espada_forma, imp_some, kguarda, ksaca, lamina_forma e mais 1
+   Knife_Sword_Shing_Fienup_001  ->  duelo_ini, espada_forma, imp_some, kguarda, ksaca, lamina_forma e mais 4
    Machete_Hit_Ring_Fienup_001  ->  kchoq4, kchoq6, kchoq8
 [GDC 2015] Soundopolis - Foley Plus_Full
    Champagne_Cork_Pop_Fienup_001  ->  garrafa
@@ -101,7 +145,14 @@ LISTA DAS GRAVAÇÕES DA SONNISS QUE ENTRARAM NA MIXAGEM
 [GDC 2015] TheLibrarybyEmptySea - Gateway Part1
    wood_door_viewing_slide_speakeasy_open_close_01  ->  porta
 [GDC 2015] TheLibrarybyEmptySea - SeaMonsters 2
+   TheLibrarybyMTC_GroanyMonster_Pain_118_96k  ->  mo_cobra2, mo_mata, mo_mata2, mo_mata_at, mo_mata_mo
+   TheLibrarybyMTC_GrowlMonster_Effort_92_96k  ->  mo_demonio_do3, mo_quimera_do2
    TheLibrarybyMTC_GrowlMonster_Roar_26_96k  ->  dragao
+   TheLibrarybyMTC_GrowlMonster_Roar_26_96k  ->  mo_cobra3, mo_demonio3, mo_demonio_mo2, mo_dragao_at2, mo_quimera2
+   TheLibrarybyMTC_ScreechMonster_Roar_34_96k  ->  mo_espectro_at2, mo_espectro_mo2, mo_lich_mo, mo_olho_mo, mo_vampiro_mo, mo_wyvern2 e mais 1
+   TheLibrarybyMTC_TinyMonster_Pain_199_96k  ->  mo_diabrete_do2, mo_diabrete_mo, mo_goblin, mo_goblin_do2, mo_goblin_mo2
+[GDC 2015] Timothy McHugh - Cafe Ambiances
+   AMBIENT - Beer Garden Large Crowd Talk On Benches Exterior - 02  ->  l_taverna
 [GDC 2015] Timothy McHugh - Gorification [HD]
    gore - crunchy flesh impact and blood squirt - hard -  8  ->  corta
    gore - flesh and bone crunch - hard - 5  ->  cortaGrave
@@ -112,6 +163,9 @@ LISTA DAS GRAVAÇÕES DA SONNISS QUE ENTRARAM NA MIXAGEM
    gore - large metal knife muted ring - 34  ->  corta
    gore - metal knife swing - 17  ->  fenix_asa, kgume0, kgume1, kgume2, kgume3, kgume4 e mais 36
    gore - metal knife swing - 4  ->  asa, kvento0, kvento1, kvento2, kvento3, kvento4 e mais 3
+[GDC 2015] Varazuvi - Hollywood Dragons
+   Dragon Long Huff 2  ->  mo_dragao3
+   Dragon Roaring 4  ->  mo_dragao, mo_dragao_mo
 [GDC 2016] 3maze -  Doors, Locks and Drawers
    door_close_003  ->  fecha
    door_open_004  ->  bau, porta
@@ -123,8 +177,21 @@ LISTA DAS GRAVAÇÕES DA SONNISS QUE ENTRARAM NA MIXAGEM
    soil and dirt debris heavy 13  ->  explode_m2, muro_firma, pouso, pouso_forte, quebra_terra, queda e mais 2
 [GDC 2016] Bluezone - Cinematic Tension Sound Effects
    Bluezone-BC0212-impact-007  ->  carga_max, explode_g, explode_g2, explode_x, imp_boom1, imp_boom2 e mais 7
+[GDC 2016] Bottle Rocket Fx - Scream
+   Scream_Frightened_Male_BB_07_SCREAM LIBRARY_BRFX-004  ->  longe_grito3, mo_queimado_do
+[GDC 2016] Bottle Rocket Fx - The Drone Collection
+   Drone_DungeonRumble_01  ->  l_castelo, l_masmorra
+   Drone_Horror_Swirling Wind_01  ->  l_maldita
+[GDC 2016] Detunized - Urban Crows
+   Detunized_Urban-Crows_01  ->  corvo_perto3, corvo_perto4
+[GDC 2016] Game Audio Factory - GAFSFX01 - Dark Materials
+   GAF SFX01 - HORROR - DESIGNED - CorpseInsect_01  ->  mo_aranha, mo_aranha3
+[GDC 2016] Hzandbits - Howling Winds - Interior
+   Wind,Int,Howl,Tonal,Mumble  ->  l_castelo, l_catedral, l_caverna, l_cemiterio, l_cinzas, l_neve
 [GDC 2016] Mattia Cellotto - Rocks Momentum
    Eradicated Tree - Stones Large Impacts Debris - 1 Meter. Debris,Stones,Soil,Impact,Rock,Impact,Fall,Various_04  ->  c_terra
+[GDC 2016] Sound Ex Machina -  Animal Farm
+   Cow moo, variety of versions, barn ambience 01  ->  mugido, mugido2, mugido3
 [GDC 2016] SoundBits -  Cinematic Hits & Transitions 2
    CHT2_Cinematic_Hit_096  ->  circulo_grande, coracao_abre, duelo_ini, max_solar
    CHT2_Cinematic_Hit_214  ->  max_aeternum, wave
@@ -133,24 +200,37 @@ LISTA DAS GRAVAÇÕES DA SONNISS QUE ENTRARAM NA MIXAGEM
    Splatter_Splat_153  ->  corta, corta2, cortaGrave
    Stab_Punch_Hit_136  ->  barril, corta2, soco, soco3
 [GDC 2016] SoundBits -  Just Whoosh 3 _ Whoosh Essentials
-   Whoosh_Cloth_Leather_Fight_174  ->  arranque, arranque2, arranque3, arranque4, asa, fenix_asa e mais 1
+   Whoosh_Cloth_Leather_Fight_174  ->  arranque, arranque2, arranque3, arranque4, asa, fenix_asa e mais 6
    Whoosh_Rod_Pole_022  ->  kvento1, kvento6
    Whoosh_ShaverPassBy_005  ->  rajada, voo
+[GDC 2016] SoundBits -  Screams & Shouts 2 - Humans
+   Female_Scream_005  ->  longe_grito2
+   Male_Shout-of-Pain_132  ->  longe_grito5, mo_vampiro_do2
 [GDC 2016] SoundBits -  Screams & Shouts 2 - Monsters
+   Monster_Pain_Death_121  ->  mo_demonio_do2, mo_demonio_mo
    Monster_Roar_Growl_009  ->  dragao
+   Monster_Roar_Growl_009  ->  longe_fera3, mo_demonio2, mo_dragao3, mo_urso, mo_urso2
+   Monster_Roar_Growl_164  ->  mo_orc, mo_porco_at2, mo_urso3, mo_urso_at
+   Monster_Struggle_Grunt_240  ->  mo_cao_at, mo_cao_do, mo_demonio_do, mo_vampiro2
 [GDC 2017] Alexander Ahura -  Groats Part1
    Magic Effect-000  ->  domo_abre, espada_forma, purifica, santuario_abre
+[GDC 2017] Articulated Sounds - Ghosts
+   GHOSTS Atmosphere Pishacha Turmoil.LR  ->  l_maldita, l_masmorra
 [GDC 2017] Articulated Sounds - Ice Skating
    ICE Skater cloth move 10  ->  roupa
+[GDC 2017] Articulated Sounds - Tropical Ambiences
+   TROPICAL Wetland swamp evening foaming frog dusk chorus  ->  l_brejo
 [GDC 2017] Bluezone Corporation - Cinematic Trailer Sound Effects
    Bluezone-BC0226-hit-impact-004  ->  barreira_bate, circulo1, espada_forma, espelho_abre, kchoq5, selo_acorda e mais 1
    Bluezone-BC0226-whoosh-impact-005  ->  imp_voo
-   Bluezone-BC0226-whoosh-impact-012  ->  airburst
+   Bluezone-BC0226-whoosh-impact-012  ->  airburst, voo_vira
 [GDC 2017] Bluezone Corporation - Titanium - Cinematic Trailer Samples
    Bluezone-BC0224-impact-016  ->  bate, circulo0, corrente_prende, domo_abre, explode_p3, kchoq1 e mais 7
 [GDC 2017] Bluezone Corporation - War Zone (Designed Explosions)
    Bluezone-BC0214-explosion-whooshe-003  ->  explode_x, negro_fim
    Bluezone-BC0214-explosion-whooshe-020  ->  negro_solta
+[GDC 2017] Charlie Atanasyan - Philippines sound library by Faunethic
+   Village quiet chicken hen symphony early the morning_140306_01  ->  galinha, galinha2, galinha3, galinha4
 [GDC 2017] Digital Rain Lab - Driving Forces
    Gas Burner Stereo 4  ->  fogo, sol
 [GDC 2017] Digital Rain Lab - Woodwork
@@ -163,6 +243,7 @@ LISTA DAS GRAVAÇÕES DA SONNISS QUE ENTRARAM NA MIXAGEM
 [GDC 2017] Double Trouble Audio - Tools and Wood
    Small Wood Pile, Smash  ->  barril, caixa, quebra_madeira, tronco_chao
 [GDC 2017] G4F SFX - Horses
+   G4F SFX06 - HORSES - Snort 03  ->  bufo, bufo2
    G4F SFX06 - HORSES - Snort 03  ->  cavalo2
    G4F SFX06 - HORSES - Whinny distant 01  ->  cavalo
 [GDC 2017] Gamemaster Audio -  Explosion Sound Pack
@@ -171,19 +252,30 @@ LISTA DAS GRAVAÇÕES DA SONNISS QUE ENTRARAM NA MIXAGEM
    explosion_large_no_tail_03  ->  cinza_chega, explode_p2, imp_boom1, imp_boom2, imp_golpe, orbe_solta2 e mais 2
    explosion_med_long_tail_01  ->  explode_g
 [GDC 2017] Gamemaster Audio - Troll Monster Vocalizations
+   troll_monster_death_01  ->  mo_porco_mo, mo_troll_mo, mo_urso_mo
+   troll_monster_growl_long_05  ->  mo_troll
    troll_monster_growl_long_05  ->  rosnado
+   troll_monster_hurt_pain_01  ->  mo_troll_do, mo_troll_do3
+   troll_monster_taunt_03  ->  mo_troll2, mo_troll_at
 [GDC 2017] Glitchedtones - Whooshes & Transitions
    Whoosh Transition 049  ->  arranque3, kvento2
-   Whoosh Transition Doppler FX 002  ->  arranque2, espada_voa, fenix_mergulho, imp_voo, lanca_forte, lanca_solta e mais 1
+   Whoosh Transition Doppler FX 002  ->  arranque2, espada_voa, fenix_mergulho, imp_voo, lanca_forte, lanca_solta e mais 4
 [GDC 2017] Hzandbits - Wind In Trees
    Wind,Ext,Breeze,Grass,Tall,Rustle,Buffeting  ->  vento
    Wind,Ext,Breeze,Treeline,Whoosh,Noise,Constant  ->  arvores
+[GDC 2017] JC Audio - Breathing In Hell
+   hell ambiance 01  ->  l_cinzas, l_maldita
+   scared breath 12  ->  ofego_medo
+[GDC 2017] MatiasMacSD - CREATURES ZONE
+   Creature_Dragon_Roar_01  ->  mo_dragao2, mo_dragao_at, mo_dragao_do, mo_dragao_mo, mo_wyvern, mo_wyvern_mo
 [GDC 2017] MatiasMacSD - THE WEAPONS - SCI-FI WEAPONS
    Weapon Bomb Explosion Sci-Fi Plasma-04  ->  explode_m2, raio_sol, vortice_solta
 [GDC 2017] Mechanical Wave - Rock,Brick and Dirt - Part 02
    Crumbling Rock Slide_RBDII 07  ->  entulho2
 [GDC 2017] Mononeshot - MEDIEVAL, Smithy
+   MEDIEVAL, Smithy - 08 - Anvil hits - Tree hits  ->  bigorna, bigorna2, bigorna3
    MEDIEVAL, Smithy - 08 - Anvil hits - Tree hits  ->  martelo, martelo2
+   MEDIEVAL, Smithy - 24 - Bellows - Fire, oven accent  ->  l_forja
 [GDC 2017] RedSonic - Crickets and Frogs
    amb_crickets_multiple_south_france_01  ->  grilos
 [GDC 2017] Resonance Sound Design - ASSORTED FOLEY ELEMENTS
@@ -206,36 +298,60 @@ LISTA DAS GRAVAÇÕES DA SONNISS QUE ENTRARAM NA MIXAGEM
 [GDC 2017] Soundopolis - Heavy Metal!
    Chain Movement_On Metal_Variety_Fienup_001  ->  corrente_corre
 [GDC 2017] Studio238 - Ambiences 1
-   EXT_AMBIENCE_Hurricane Winds Through Trees_2  ->  imp_carga, tempestade
+   EXT_AMBIENCE_Hurricane Winds Through Trees_2  ->  imp_carga, tempestade, voo_freia, voo_rasga, voo_sobe
 [GDC 2017] The Soundcatcher - Paperlife
    Paper_Pergament_Pages_Turn_Flip_20  ->  livro, ui
 [GDC 2017] West Wolf - Nature Sounds
    NS01_007_Forest birds  ->  passaros
+[GDC 2017] Zero-G - Dark Skies - Cinematic Ambiences
+   Firedrone - Firedrone 3  ->  l_cinzas
 [GDC 2018] Airborne Sound - Bathroom
    Water,Splashes,Bath Tub,Roomy,Dunk,Slow,Hard,x3  ->  agua_sai, garrafa, nado, passo_agua, passo_agua2, passo_agua3 e mais 2
 [GDC 2018] Airborne Sound - Eclectic Whooshes
-   Whoosh,Sound Design,Whip By,Airy to Whine,High  ->  imp_some, kgume0, kgume1, kgume2, kgume3, kgume4 e mais 4
+   Whoosh,Sound Design,Whip By,Airy to Whine,High  ->  imp_some, kgume0, kgume1, kgume2, kgume3, kgume4 e mais 5
 [GDC 2018] Airborne Sound - Human
+   Heartbeat,Sound Design,Pulse,Throb,Steady,Accelerate,Panic,Fear  ->  coracao, coracao2
    Heartbeat,Sound Design,Pulse,Throb,Steady,Accelerate,Panic,Fear  ->  coracao_abre, coracao_pulsa
+   Laugh,Female,Late Twenties,Mwa ha ha,Evil,Strong,Forced  ->  longe_riso
 [GDC 2018] Airborne Sound - Variety 1 Sound Effects
    Steam Blast,Tube or Pipe,Distant  ->  cinza_sai, escudo_baixa, sem_mana, vapor
+[GDC 2018] Articulated Sounds - Bones & Blood - Gore Elements
+   GORE Crack bones crush and break with tension  ->  mo_lich_do2, mo_osso, mo_osso2, mo_osso3, mo_osso_at, mo_osso_at2 e mais 4
+[GDC 2018] Articulated Sounds - Fun Monsters
+   FUN MONSTER Piggy bestial sad groan 02  ->  mo_diabrete, mo_goblin2
 [GDC 2018] Articulated Sounds - Winter Forest Ambience
    WINTER Forest day raven calls reverberating and other birds chirps with some wind, North Laurentian Woods, Canada_LOOP.LR  ->  corvo
    WINTER Forest morning crow calls echoing and various birds chirps, North Laurentian Woods, Canada_LOOP.LR  ->  corvo2
    WINTER Forest night dark moon with distant wolves howls, North Laurentian Woods, Canada_LOOP.LR  ->  uivo
+[GDC 2018] Articulated Sounds - Yeti Monster
+   MONSTER Yeti groan 21  ->  mo_troll4, mo_troll_do2
+   MONSTER Yeti grumble 02  ->  mo_mata_at2
 [GDC 2018] Bluezone Corporation -  Subspace Distortion - Sci Fi Cinematic Samples
    Bluezone_BC0233_ambience_energy_drone_020  ->  imp_carga, negro_coroa
 [GDC 2018] CB_Sounddesign – ACTIVATION UI & HUD Sound Effects Library
    Bell_10_b  ->  sino
 [GDC 2018] Discover Oregon - American Desert Birds
    Owls 2016 Owl Chirp + Flyby  ->  coruja
+   Owls 2017.03.20 - Owl Screeches  ->  coruja_grita, coruja_grita2
+[GDC 2018] Discover Oregon - Ravens and Robins
+   Ravens 2015 Medlock Raven Close Audio Extracted  ->  corvo_longe, corvo_longe3
+   Ravens 2015 Medlock Ravens 3  ->  corvo_longe2
 [GDC 2018] Fox Audio Post-Production - Countryside – Nature & Field
    Amb_Countryside_Day_Rooster_Birds  ->  galo
+[GDC 2018] Fox Audio Post-Production - Dino - Roars & Growls
+   DRY_Pterodactyl_roar_01  ->  mo_gargula_at, mo_morcego2, mo_wyvern_do
+   DRY_Pterodactyl_roar_07  ->  mo_gargula2, mo_wyvern
+   DRY_Raptor_roar_08  ->  mo_dragao2, mo_dragao_do2, mo_wyvern2, mo_wyvern_do2
+   DRY_T-Rex_roar_03  ->  mo_dragao, mo_dragao_at, mo_dragao_at2
 [GDC 2018] Fox Audio Post-Production - Sub Sonic Bass – Mini Library
    SFX_Sub_Sonic_Bass_18  ->  circulo2, mana_ini
    SFX_Sub_Sonic_Bass_28  ->  portal
 [GDC 2018] Gamemaster Audio - Animal Sounds
+   bear_pain_hurt_groan_01  ->  mo_urso, mo_urso_at, mo_urso_do, mo_urso_do2, mo_urso_mo
+   bird_crow_call_caw_squawk_close_01  ->  corvo_perto, corvo_perto2
+   goat_call_03  ->  balido, balido2, cabra, cabra2, cabra3
    goat_call_03  ->  ovelha
+   snake_hiss_03  ->  mo_cobra
 [GDC 2018] Gamemaster Audio - Guns, Bullets and Explosions
    explosion_large_07  ->  barreira_rompe, explode_g2, explode_m, lanca_forte, muro_ergue
 [GDC 2018] Gamemaster Audio - Magic and Spell Sounds
@@ -255,26 +371,40 @@ LISTA DAS GRAVAÇÕES DA SONNISS QUE ENTRARAM NA MIXAGEM
 [GDC 2018] L.A. Sounds – Transitions 001
    Long Rising Whoosh  ->  suga
    Sword Slide Swish  ->  kgume0, kgume1, kgume2, kgume3, kgume4, kgume5 e mais 2
+[GDC 2018] Lukas Tvrdon - 6Monsters
+   6Monsters_Behemoth_Talk_04  ->  mo_golem, mo_troll3
+   6Monsters_BlackBoss_Scream_04  ->  mo_demonio_at, mo_golem_at, mo_troll_at3
+   6Monsters_DeadBaby_Talk_01  ->  mo_diabrete2, mo_goblin3
+   6Monsters_TwinHead_Death_03  ->  mo_golem_mo, mo_lich_mo, mo_troll_mo2
 [GDC 2018] Lukas Tvrdon - Distant Blast
    Distant Blast 38  ->  imp_boom1, imp_boom2
 [GDC 2018] Olivier Girardot - Guns & Explosions
    Earthquake 3 - Big  ->  chao_treme, circulo_grande, coluna, imp_carga, max_obscurus, muro_ergue e mais 3
    Explosion 8  ->  explode_g, explode_x, negro_fim
    Volcano Eruption 1  ->  chao_treme, dragao, explode_x, negro_onda
+[GDC 2018] Sir Bedlam Productions – Bedlam Stingers - Cinematic Horror Sound FX
+   Stinger-High10  ->  tensao2
+   Stinger-Low13  ->  tensao, tensao2
+   Stinger-String5  ->  tensao3
 [GDC 2018] SoundMorph - FUTURE WEAPONS 3
    Future Weapons 3 - Crossbow -Arrow Hit 2  ->  flecha, ui
+[GDC 2018] SoundMorph - Monster Within
+   Monster Within - Hunter - Fley_Attack02  ->  mo_goblin, mo_goblin_at2
+   Monster Within - Large Beast - Taunt2Stun03  ->  longe_fera2, mo_demonio, mo_demonio_at3, mo_golem_at2, mo_porco2
 [GDC 2018] SoundMorph - STEAMPUNK WEAPONS
    Steampunk Weapons - Firestorm Flamer - set_1  ->  chama, fenix_mergulho, orbe_solta2, sopro_fogo
 [GDC 2018] Soundrangers - Foley Elements Rocks, Dirt And Stone
    dirt_collapse_05  ->  c_terra, coluna_fim, entulho, explode_g, explode_m, muro_ergue e mais 3
    rockslide_02  ->  entulho2, explode_g, explode_m
+[GDC 2018] Soundrangers - Hydrology Bubbles and Splashes
+   cave_drips_05_30_loop  ->  l_caverna, l_masmorra
 [GDC 2018] Soundrangers - Hydrology Streams, Rivers And Lakes
    river_alpine_03_60  ->  rio
    stream_08_60_loop  ->  rio
 [GDC 2018] Soundrangers - Nature Ambience
    forest_alpine_crickets_01_60_loop  ->  grilos
 [GDC 2018] Soundrangers - Wind
-   wind_desert_01_60_loop  ->  vento, voo
+   wind_desert_01_60_loop  ->  vento, voo, voo_rasga
 [GDC 2018] Soundrangers – Thunder
    thunder_clap_04  ->  trovao
    thunder_mountainous_big_crack_02  ->  explode_g, imp_boom2, wave
@@ -282,10 +412,10 @@ LISTA DAS GRAVAÇÕES DA SONNISS QUE ENTRARAM NA MIXAGEM
 [GDC 2018] Wakerone - Trailer Pack
    6 Big Metal Hit   ->  desaba, rachadura
 [GDC 2019] 2496SoundEffects - Super Heroes Sound Design
-   Hawk's Arrow Flies Bow and Arrow shoot 2  ->  arco
+   Hawk's Arrow Flies Bow and Arrow shoot 2  ->  arco, passa_lamina, passa_lamina2, passa_lamina3
    The Captain's Shield Metal Hit 5  ->  lamina_forma
 [GDC 2019] 344 Audio - Low Frequency Elements
-   Explosive Hit 10 Filtered, Low End  ->  airburst, arranque, arranque2, arranque3, arranque4, barreira_bate e mais 49
+   Explosive Hit 10 Filtered, Low End  ->  airburst, arranque, arranque2, arranque3, arranque4, barreira_bate e mais 50
 [GDC 2019] 3maze - FINAL IMPACT
    metal_hit_004  ->  kchoq0, kchoq5, perfeita
 [GDC 2019] Airborne Sound - Battlefield Howitzers
@@ -296,19 +426,32 @@ LISTA DAS GRAVAÇÕES DA SONNISS QUE ENTRARAM NA MIXAGEM
    Glass,Crush,Debris,Compress,Constant,Heavy,Violent,Uneasy,Neumann  ->  quebra_vidro
 [GDC 2019] Airborne Sound - Power Accents
    Whoosh,Sound Design,Blast,Energy,Crispy,Very Slow,Crackling Approach  ->  coluna_ini, imp_boom1, imp_boom2
+[GDC 2019] Articulated Sounds - Ghosts Return
+   ATMO EERIE Cave, Water Drips, Emptyness, Howling Interior Wind, Oppressive, LOOP  ->  l_caverna
+   CREATURE GHOST Male, Whisper, Breathe, Language, Short, DRY 01  ->  mo_espectro, mo_lich, mo_osso3, mo_osso_mo2, sussurro3
+   METAL CHAIN Old Barn, Manipulation, Clinking 04  ->  corrente, corrente2
 [GDC 2019] Articulated Sounds - Magic Elements vol.1
    GROUND IMPACT Large, Falling Rocks, Various 04  ->  c_terra
-   MAGIC AIR Large Whoosh, Swirl, Wind Gust, Foliage 01  ->  asa, c_vento, fenix_asa, imp_voo, levita, moinho e mais 1
+   GROUND IMPACT Large, Falling Rocks, Various 04  ->  mo_gargula_mo, mo_golem, mo_golem2, mo_golem_at2, mo_golem_do, mo_golem_mo e mais 2
+   MAGIC AIR Large Whoosh, Swirl, Wind Gust, Foliage 01  ->  asa, c_vento, fenix_asa, imp_voo, levita, moinho e mais 3
    MAGIC GENERIC Haunted Old Grimoire, Open, Flip Through, Close 01  ->  circulo_grande, max_obscurus
    MAGIC ICE Whoosh, Ice Bloc, Debris 01  ->  c_gelo, quebra_gelo
+[GDC 2019] Bart Kamski - Dogs - game ready
+   Dog_big_close_barking_growling  ->  mo_cao2, mo_cao_at, mo_lobo_at3
 [GDC 2019] BlueZone - District 10 Mothership Sound Effects
    Bluezone_BC0244_explosion_009_01  ->  c_raio, explode_m, explode_p3, explode_x, quadro
 [GDC 2019] BlueZone - Organic Lifeform Textures
    Bluezone_BC0249_045_organic_texture_giant_animal  ->  golem
 [GDC 2019] Chris Logsdon - Sci-Fi SFX Pack
    EnergyGun_Charge1  ->  carga, imp_carga
+[GDC 2019] Chris Logsdon - Text & Dialogue SFX Pack
+   whisper_4c  ->  sussurro, sussurro2
 [GDC 2019] Eiravaein Works - Nocked
    Nocked,archery,firing,loose,crossbow1,carbonbolt,atbow,snap,buzz,airy,bright,alt  ->  arco
+[GDC 2019] Glitchedtones - Zombie
+   Zombie Groan Pitched Down (6)  ->  mo_zumbi2
+   Zombie Subject B Groan (8)  ->  mo_lich_do2, mo_zumbi_do
+   Zombie Subject B Hiss (1)  ->  mo_lich_do, mo_osso, mo_zumbi_mo2
 [GDC 2019] Impact Soundworks - Super FX 8 and 16-bit Video Game SFX
    Magic_Teleport  ->  cinza_chega
 [GDC 2019] L.A. Sounds - Transition Movement Pack 002
@@ -337,6 +480,7 @@ LISTA DAS GRAVAÇÕES DA SONNISS QUE ENTRARAM NA MIXAGEM
 [GDC 2019] Rock The Speakerbox - Melee
    MELEE - DESIGNED - HEADBUTT Crack  ->  caixa, fecha, pouso, quebra_madeira, quebra_metal, quebra_pedra e mais 3
 [GDC 2019] Rock The Speakerbox - Sorcery
+   SORCERY - DESIGNED - MAGIC BLACK Summon Necromancer  ->  mo_lich
    SORCERY - DESIGNED - MAGIC BLACK Summon Necromancer  ->  negro_coroa, negro_solta
    SORCERY - DESIGNED - MAGIC ELECTRIC Cast Large  ->  c_raio
 [GDC 2019] Sound Ex Machina - Rolling Objects
@@ -347,18 +491,38 @@ LISTA DAS GRAVAÇÕES DA SONNISS QUE ENTRARAM NA MIXAGEM
    Arcane_Spell_Doppler_Shift_03  ->  atravessa
    Dark_Spell_Life_Tap_03  ->  purifica, restaura
    Fire_Spell_Dragon_Trap_03  ->  chama, sopro_fogo
+[GDC 2019] Soundholder - Harbours Of Norway
+   ambient Norway pier boats floating and pulling lines seagulls and engine in the background stereo ORTF 8040  ->  l_porto
+[GDC 2019] The Sound Pack Tree - Sonic Seaside
+   205300 - Crazy Harbor Seagulls - Loop  ->  gaivota, gaivota2, gaivota3, l_porto
 [GDC 2019] dmt3p - Forest Orchestra
    Windy storm with trees rustling and bird croaking  ->  tempestade, vortice
 [GDC 2020] 344 Audio - Medieval Battle
    Sword Scrapes Multiple, Battle, Metal, Slash, Draw  ->  raspa, trava
+[GDC 2020] 344 Audio - Practical Doors
+   Dungeon Door Open, Close, Locked  ->  masmorra_abre
+[GDC 2020] 344 Audio - Supernatural Ghosts
+   Female Ghostly Breath, Reverse, Exhale, Air, Spirit, Ethereal, Wet 4  ->  sussurro4
+   Ghostly Presence, Angelic, Vocal, Layer, Creepy, Horror 4  ->  l_catedral, l_cemiterio, mo_espectro2
 [GDC 2020] Articulated Sounds - Magic Elements vol.2
    MAGIC GENERIC Texture, Shimmer, Processed Glass, Reversed Layer, Disturbing, High  ->  circulo1, cristal_ceu, mana_cheia, santuario
 [GDC 2020] Articulated Sounds - Rare Winds
    WEATHER WIND Mountain Slope, Strong, Inside Jacket Hood, Sustained Blustery, Gusty, Binaural, Patagonia, LOOP  ->  tempestade, voo
+[GDC 2020] Audiomeals - Dark Creature Sounds
+   Corroded Thorat_Mono  ->  mo_lich, mo_lich_at2, mo_osso2, mo_osso_at, mo_zumbi_mo2
+   Creature Snarl 2_Mono  ->  mo_gargula, mo_lobo3, mo_quimera3, mo_vampiro, mo_vampiro_at2
+[GDC 2020] Bluezone - Crab - Creature
+   Bluezone_BC0263_creature_crab_organic_texture_carapace_crack_squishy_003  ->  mo_aranha2, mo_aranha_do, mo_aranha_mo, mo_olho2, mo_olho_mo
+[GDC 2020] Bluezone - Forest Creature Sound Effects
+   Bluezone_BC0269_creature_wood_attack_impact_dust_006  ->  mo_gargula2, mo_golem_at, mo_golem_do, mo_golem_do2, mo_mata2, mo_mata_at e mais 2
+   Bluezone_BC0269_creature_wood_texture_crack_heavy_rumble_006  ->  mo_golem, mo_golem_mo, mo_mata, mo_mata_do2, mo_mata_mo
 [GDC 2020] Bluezone - Mountain Dweller - Orc Sound Effects
+   Bluezone_BC0261_mountain_dweller_creature_orc_grunt_003  ->  mo_orc, mo_orc4, mo_porco
    Bluezone_BC0261_mountain_dweller_texture_fire_whoosh_003  ->  chama, chama_forma, cinza_chega, corrente_corre, explode_p3, fenix_asa e mais 8
 [GDC 2020] Bluezone - Wilderness - Flowing Water
    Bluezone_BC0259_wilderness_flowing_water_waterfall_small_002  ->  cachoeira
+[GDC 2020] Conor Bradley - Metal Chains
+   Heavy_Chain-Foley_On_Wood  ->  corrente, corrente2, corrente3, l_masmorra
 [GDC 2020] David Dumais Audio - Air Magic 1
    Magic_Ambience_Air19  ->  imp_carga, portal
    Magic_Spells_CastLong_Air_Charm02  ->  fenix_canto, max_aeternum
@@ -382,24 +546,59 @@ LISTA DAS GRAVAÇÕES DA SONNISS QUE ENTRARAM NA MIXAGEM
 [GDC 2020] David Dumais Audio - Spells Magic 1
    Magic_Ambience_Spells_Menacing05  ->  negro_ceu, silencio
    Magic_Spells_CastLong_Combo_Dark02  ->  max_obscurus, negro_fim
-   Magic_Spells_CastShort_Push14  ->  arranque4, cinza_sai, escudo_baixa, imp_pulso, sem_mana
+   Magic_Spells_CastShort_Push14  ->  arranque4, cinza_sai, escudo_baixa, imp_pulso, sem_mana, voo_sobe
 [GDC 2020] David Dumais Audio - Water Magic 1
    Magic_Spells_CastLong_Combo_WaterCombo02  ->  lanca_forte
    Magic_Spells_CastLong_Water_General05  ->  domo_abre
    Magic_Spells_CastShort_Water_General07  ->  arranque, imp_some, orbe_solta2
    Magic_Spells_Impact_Water_Low23  ->  wave
+[GDC 2020] Fox Audio Post-Production - Ghost Whoosh – Male&Female
+   SFX_Ghost_Whoosh_Female_05  ->  mo_espectro, mo_espectro_mo, mo_lich_mo
+   SFX_Ghost_Whoosh_Female_13  ->  mo_espectro3, mo_espectro_at, mo_espectro_do2, mo_espectro_mo2
+   SFX_Ghost_Whoosh_Male_03  ->  mo_espectro2, mo_espectro_at2, mo_lich2, mo_lich_at, mo_olho, sussurro3
+[GDC 2020] Ivo Vicic - European mountain forest animals and soundscapes
+   104 Red deer_autumn_Roaring 1  ->  mo_urso3, veado, veado2
+   119 Red fox_winter_scream_naural echo  ->  mo_rato3, raposa, raposa2
+   155 Wolves_fight_autumn  ->  mo_cao_do, mo_cao_do2, mo_cao_mo, mo_lobo_at, mo_lobo_at2, mo_lobo_do e mais 2
+[GDC 2020] Olivier Girardot - Monster Sounds & Atmospheres
+   Fire Monster Vocals_6  ->  mo_queimado, mo_queimado2, mo_queimado_at, mo_queimado_at2, mo_queimado_mo
+   Orc Speech_Giving Orders 3  ->  mo_orc2, mo_orc3
+   Screeching Monster 2-1  ->  mo_diabrete, mo_diabrete_do, mo_gargula_at2, mo_gargula_do2, mo_morcego, mo_rato e mais 1
+[GDC 2020] Phase 4 Libraries - Monster Roars
+   Banshee Damage VO 07  ->  mo_espectro3, mo_espectro_at, mo_espectro_do
+   Insect Creature Attack VO 02  ->  mo_aranha2, mo_aranha_do2, mo_rato2
+   Orc Attack VO 04  ->  mo_goblin_at3, mo_orc_at2, mo_vampiro_at
+[GDC 2020] SmartSoundFX - Dark Textures
+   DRONE Hell Swarm  ->  l_castelo
+[GDC 2020] SmartSoundFX - Monsters
+   HELLHOUND Idle Weak 03  ->  mo_cao, mo_cao2, mo_quimera2
 [GDC 2020] SmartSoundFX – Medieval
    SWORD Hit Metal 02  ->  kchoq1, kchoq7
 [GDC 2020] Sound Spark LLC - Electric Arcs and Energy
    Electric_Arc_Deep_Bass_Seamless_Loop_02  ->  mana_carga
    Electric_Arc_Reverberant_Shock_Long_05  ->  negro_pulso
+[GDC 2020] SoundBits - Collected Animals
+   Pig_Grunt_09  ->  mo_javali3, mo_porco2, porco_fuca3
 [GDC 2020] Soundholder - Cat - Meow Library
    animals cat Fiona 31 meow mono 192kHz  ->  gato2
    animals cat blue meow 14 mono 96kHz  ->  gato
+[GDC 2020] Sounds Great - Orc Creature Library
+   attack_7  ->  mo_goblin_at, mo_orc_at, mo_porco_at
+   hit_injured_5  ->  mo_goblin_do, mo_orc_do
+   pain_scream_5  ->  mo_goblin_mo, mo_orc_do2, mo_orc_mo
+   surprise_2  ->  mo_goblin4, mo_goblin_do3, mo_orc_do3
 [GDC 2020] The Sound Pack Tree - Money
    Drop Couple of Gold Coins on Coins 03  ->  moeda
+[GDC 2020] Wav Junction Sound Effects - Ambience
+   0018_Ambience_loud_flies_light_birds_crickets_wind  ->  l_abutres, l_brejo
 [GDC 2023] 344 Audio - Cymbals From Hell Vol. 3
    BELLMisc_Chimes, Atmos, Dark Magic, Unsetting, Magical 01_344 Audio_Cymbals From Hell Vol 3  ->  circulo_grande, santuario_abre
+[GDC 2023] 344 Audio - Haunting Ambiences Vol. 2
+   Strong Wind Gusts, Arctic, Polar, Icy, Endless  ->  l_neve
+[GDC 2023] 344 Audio - Screaming
+   VOXScrm_Weeping Widow, Crying, Heartbreak, Perspective_344 Audio_Screaming_02  ->  longe_choro, longe_choro2
+[GDC 2023] 344 Audio - Zombie Specimens Vol. 2
+   CREAHmn_Test Subject 3 10_344 Audio_Zombie Specimens Vol 2  ->  mo_zumbi3
 [GDC 2023] CB Sound Design - Dreamcatcher - The Sound of Dreams & Magic
    Harp_Glissando_10b  ->  bau, fenix_canto, lugar, mana_cheia, missao, purifica e mais 1
    Synth_Pad_12  ->  cristal_ceu, lugar, santuario, santuario_abre
@@ -412,6 +611,11 @@ LISTA DAS GRAVAÇÕES DA SONNISS QUE ENTRARAM NA MIXAGEM
    MagicPack2_WaterExplosions_Explosion2-004  ->  explode_m2, fenix_onda
 [GDC 2023] David Dumais Audio - Melee Weapons Sound Effects Pack 1
    METLFric_Designed Metal Sword Sheath 04_DDUMAIS_NONE  ->  kguarda
+[GDC 2023] David Dumais Audio - Monster Sound FX Pack 2
+   MonsterPack2_LargeMonster11_Roar03  ->  mo_gargula3, mo_gargula_do
+   MonsterPack2_Monster06_Attack13  ->  mo_demonio_at2, mo_gargula_at
+   MonsterPack2_Monster09_Death02  ->  mo_demonio_mo2, mo_quimera_mo
+   MonsterPack2_Monster10_Call09  ->  mo_demonio3
 [GDC 2023] Dramatic Cat - Horse Carriage - Draft Horse
    VEHWagn_Wood Cart Roll On Stone Pavement In Courtyard 03_DRCA_HOCA_Kmr81i  ->  carro
 [GDC 2023] Rogue Waves - Druid Magic
@@ -429,6 +633,8 @@ LISTA DAS GRAVAÇÕES DA SONNISS QUE ENTRARAM NA MIXAGEM
    DSGNBoom_Cinematic Metallic Hit, Boom, Trailer, Sub_JF_Haunted Metal Vol 1_18  ->  imp_boom1, imp_boom2, max_obscurus, negro_pulso
    DSGNBoom_Cinematic Metallic Hit, Boom, Trailer, Sub_JF_Haunted Metal Vol 1_60  ->  lugar
    DSGNBoom_Cinematic Metallic Hit, Boom, Trailer, Sub_JF_Haunted Metal Vol 1_78  ->  santuario_abre
+[GDC 2024] Jake Fielding - Squeaky Gates
+   DOORGate_Wooden Metal Hinge Creaks_Jake Fielding_Squeaky Gates  ->  range, range2, range3
 [GDC 2024] Justsoundeffects - Melee Weapons
    WEAPArmr_Metal Shield Block Hits_JSE_MW  ->  bate, corrente_prende
 [GDC 2024] Mechanical Wave - Lumberjack
@@ -445,6 +651,8 @@ LISTA DAS GRAVAÇÕES DA SONNISS QUE ENTRARAM NA MIXAGEM
    VOXFem_Anime, Adult Warrior Breaths 40_344 Audio_Anime Fight Voices Vol 2  ->  ofego
 [GDC 2026] 344 Audio - Christmas Vol. 1
    MAGMisc_Magic Christmas Bells 2_344 Audio_Christmas  ->  cristal_ceu
+[GDC 2026] 344 Audio - Cinema Experience Vol. 1
+   FOODMisc_Broom Sweeping Up Snacks On Hard Floor 2_344 Audio_CInema Experience  ->  varre, varre2
 [GDC 2026] 344 Audio - Historical Weapons Vol. 2
    WEAPSwrd_Sword Slide Cuts, Metallic, Impact CM4 2_344 Audio_Medieval Weapons Vol 2  ->  corta2, espada_voa, imp_some, kgume0, kgume1, kgume2 e mais 8
 [GDC 2026] David Dumais Audio - Melee Weapons Sound Effects Pack 2
@@ -454,7 +662,26 @@ LISTA DAS GRAVAÇÕES DA SONNISS QUE ENTRARAM NA MIXAGEM
    DSGNStngr_Power Up Bright Positive Successful Light Saturation Crash Shimmer 05_ESM_AG  ->  espelho_reflete, selo_acorda
    EXPLDsgn_Explosion Small Blast Enemy Death Crunchy Boom Cartoon Noisy Crash Impact Delay 03_ESM_AG  ->  explode_p, imp_boom1, imp_boom2, orbe_conj, quadro
    FGHTImpt_Combat Punch Impact Light Hit Delay Crunchy Vintage Quick Smack 05_ESM_AG  ->  explode_p2, imp_golpe, impacto, soco4
+[GDC 2026] Epic Stock Media - Elemental Mutation Whooshes and Impacts
+   FIREWhsh_Whoosh Fire Deep Growl Monster Saturated Crisp 03_ESM_EMWI  ->  passa_magia, passa_magia2, passa_magia3
+[GDC 2026] Epic Stock Media - Halloween Game - Haunted House and Horror Audio Scare Kit
+   CREABeast_Creature Werewolf Growl Menacing Monstrous 06_ESM_HALG  ->  longe_fera, mo_cao3, mo_cao_at2, mo_cao_mo
+[GDC 2026] Epic Stock Media - Humanoid Creatures Vol 4 - Monstrous and Undead Creature Vocalization Sound Sets
+   CREAHmn_Designed Orc Male Attack Long Heavy Hit Charged Up 03_ESM_HC4  ->  mo_orc_at3, mo_orc_mo2, mo_troll_at2
+   CREAMnstr_Designed Sea Beast Creature Pain Intense Yell Long 04_ESM_HC4  ->  longe_fera4, mo_cobra, mo_cobra_do, mo_cobra_mo, mo_demonio4, mo_gargula_mo
 [GDC 2026] Epic Stock Media - Synthesized Nature Loops and Sounds
    FIREBurn_Loop Elements Fire Crackling Crunchy Flame Burn 03_ESM_SNLS  ->  escudo, fogo
 [GDC 2026] Epic Stock Media - Tower Defense Game
    DSGNStngr_Action Deploy Units Sword Slice Special Move Layered Swish 04_ESM_TDG  ->  imp_golpe
+[GDC 2026] Ivo Vicic - Campfire - Bonfire FX
+   24 Campfire, Dropping Fresh Pine Branches in Fire, Crackling, Sizzling Strong, Close 02  ->  l_forja, l_taverna
+[GDC 2026] Ivo Vicic - Church Bells
+   25 Church Bells, Far Distance, Rural Soundscape Distant, Hills Ridge, Spring 02  ->  sino_longe
+[GDC 2026] SoundBits - Vox Hominis - Human Effort Voices
+   VOXCry_Crying Female 04 05_SNDBTS_VH  ->  longe_choro3
+
+Risadas do prólogo
+  Risadas (ferramentas/audio/prologo/risos.py): gravações do Freesound, todas CC0 1.0, ajustadas no tom e no volume:
+  203719 "Laughing male.aif", de bwav (Haruto); 119459 "Male Laughter.wav", de Eneasz (Daichi); 238638 "Female Genuine Laughter", de
+  MadamVicious (Hana); 144823 "laughter_13yo_femail_short.wav", de Zabuhailo (Akari); 365632 "Boy or Young Child Laughing", de OBXJohn
+  (Kurogami criança); 371302 "C2_baby-laughing-04.mp3", de Iamgiorgio (bebê). https://freesound.org

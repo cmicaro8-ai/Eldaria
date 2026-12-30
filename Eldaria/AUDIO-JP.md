@@ -1,4 +1,4 @@
-# Eldária 13 • Áudio
+# Eldária • Áudio
 
 Abra index.html e clique para entrar. É no clique que o navegador libera o som. Tudo toca dos arquivos da própria pasta, sem internet e sem servidor.
 
@@ -11,24 +11,64 @@ Abra index.html e clique para entrar. É no clique que o navegador libera o som.
 
 ## O que há no banco
 
-927 clipes em 15 pacotes: 670 falas em japonês e 257 efeitos, camadas de ambiente e músicas.
+1364 clipes em 51 pacotes: 762 falas em japonês e 602 efeitos, camadas de ambiente e músicas.
 
 - **Espada:** 10 choques, 8 cortes, 8 passagens de lâmina, trava de lâminas, aparo, saque, guarda, rajada de avanço e golpe de técnica.
 - **Explosão em camadas:** estalo, corpo, grave abaixo de 60 Hz, pedras caindo e eco distante. São cinco tamanhos, escolhidos pela força do poder. A distância atrasa e escurece o som.
 - **Poder grande:** o ar é sugado, o som some por um terço de segundo e só então vem o golpe.
+- **Música:** 32 temas, um para cada lugar e situação (lista abaixo). Depois de um tema calmo vem um tempo de silêncio, só com o som do lugar. Luta corta na hora, e o tema do lugar volta de onde parou.
+- **Lugares:** 13 leitos contínuos (mata do rei demônio, castelo, masmorra, caverna, neve, porto, pântano, cinzas, cemitério, catedral, taverna, ferraria e moscas) e sons soltos que chegam de longe ou pelas costas: gritos, choro, riso, sussurros, correntes, corvos, corujas e feras.
+- **Criaturas:** 25 espécies com voz própria para chamar, atacar, sentir dor e morrer. Vaca, cabra, ovelha, porco, galinha, cavalo, veado, raposa e lobo também fazem som.
+- **Corpo:** com pouca vida o coração bate e o mundo fica abafado. Debaixo d'água também abafa.
 - **Vozes:** cada voz recita versos próprios em cada magia e tem gritos de ataque, esquiva, aparo, dano, começo e fim de luta. Moradoras e idosos têm vozes próprias.
 
 ## Como funciona
 
-- dados/som_indice.js traz a tabela dos clipes. Os outros dados/som_*.js trazem os sons em Ogg Vorbis e só são lidos quando fazem falta. O jogo guarda até 170 MB de som já aberto e solta o que não usa.
+- dados/som_indice.js traz a tabela dos clipes. Os outros dados/som_*.js trazem os sons (Ogg Opus nos efeitos e na música, Ogg Vorbis nas falas) e só são lidos quando fazem falta. O jogo guarda até 170 MB de som já aberto e solta o que não usa.
 - Nenhum som é interrompido para dar lugar a outro. Quando há sons demais, os novos e menos importantes é que não entram.
+- js/maestro.js escolhe o tema, o leito do lugar, os sons soltos e as vozes das criaturas. Cada música é um arquivo aberto só enquanto toca.
 - O mixer fica no começo da parte de áudio de js/jogo.js. js/marcial/combate.js e js/npc/som.js só pedem os sons.
 - Receitas de mixagem, textos das falas e geração dos pacotes: ferramentas/audio, no código-fonte.
 - Fontes e licenças: audio/CREDITOS.txt.
 
 ## O que foi conferido
 
-Volume, grave, brilho e silêncio no fim de cada clipe foram medidos por programa e comparados com os vídeos de referência. A pronúncia de parte das falas passou por transcrição automática. Nenhuma pessoa ouviu o resultado antes da entrega: o equilíbrio de volumes ainda depende do seu ouvido.
+Volume, grave, brilho e silêncio no fim de cada clipe foram medidos por programa e comparados com os vídeos de referência. testes/maestro.js visita 18 lugares e simula luta, chefe, pouca vida, morte e amanhecer, e confere o tema de cada um. A pronúncia de parte das falas passou por transcrição automática. Nenhuma pessoa ouviu o resultado antes da entrega: o equilíbrio de volumes ainda depende do seu ouvido.
+
+## Que música toca onde
+
+| Lugar ou momento | Tema |
+|---|---|
+| Tela de título e chegada | A Dragon's Lullaby |
+| Campos e estradas | Path Through The Mountains, Balefire |
+| Noite | Sonata ao Luar, 1º movimento (Beethoven) |
+| Capital | Passage of Time |
+| Vilas | Heavy Heart |
+| Vilas à noite e casas | Sonata Patética, 2º movimento (Beethoven) |
+| Taverna | Midnight Tale |
+| Catedral e capelas | Soul Searcher |
+| Ferrobrasa e ferrarias | Song Of The Forge |
+| Sylvandria e Astralis | Sanctum |
+| Litoral | The Great Sea |
+| Neve | The Long Dark |
+| Floresta | Penumbra |
+| Mata do rei demônio | Incantation |
+| Terras amaldiçoadas | Maleficus |
+| Terras do rei demônio | March of Midnight |
+| Dentro do castelo dele | The Summoning |
+| Masmorras e cavernas | Anabasis I, Descent |
+| Ruínas e vulcão | Memories of Stone |
+| No céu | Ride The Wind |
+| Tempestade | Sonata Patética, 1º movimento (Beethoven) |
+| Amanhecer | Peer Gynt, Amanhecer (Grieg) |
+| Cemitério | Peer Gynt, Morte de Aase (Grieg) |
+| Duelo de espada | Sonata ao Luar, 3º movimento (Beethoven) |
+| Luta contra vários | Juggernaut |
+| Luta contra feras | Fate and Fortune |
+| Chefe | Goliath |
+| Rei demônio | Eyes In The Void |
+| Vitória grande | Abertura Egmont, final (Beethoven) |
+| Derrota | Marcha fúnebre da Eroica (Beethoven) |
 
 ## Nomes dos poderes
 
@@ -55,6 +95,9 @@ Volume, grave, brilho e silêncio no fim de cada clipe foram medidos por program
 | Chama da Purificação | 浄化の炎 | Jōka no Honō |
 | Santuário do Sol Eterno | 永遠なる太陽の聖域、展開 | Eien naru Taiyō no Seiiki, Tenkai |
 | Ascensão da Fênix Primordial | 原初の鳳凰、舞い上がれ | Gensho no Hōō, Maiagare |
+| Maré Escarlate | 緋色の大潮 | Hiiro no Ōshio |
+| Fenda Vulcânica | 火脈断裂 | Kamyaku Danretsu |
+| Estrela Rubra | 紅星落とし | Kōsei Otoshi |
 
 ## Versos da conjuração
 

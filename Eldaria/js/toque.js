@@ -30,11 +30,12 @@
   const arco = (id, ang, r, tam) => { const a = ang * Math.PI / 180; L[id].b.style.cssText = `--x:${(-Math.cos(a) * r).toFixed(1)};--y:${(Math.sin(a) * r).toFixed(1)};--t:${tam}`; };
   novo('ataque', 'g', 'Atacar', I.ataque, () => 'Mouse0', 1); arco('ataque', 0, 0, 82);
   novo('dash', '', 'Esquiva', I.dash, () => voa() ? (window.MAR.voo.esquiva(1), null) : magico() ? 'Backspace' : cod('dash')); arco('dash', 0, 88, 56);
-  novo('defesa', '', 'Defender', I.defesa, () => cajado() ? voa() ? 'KeyQ' : 'KeyR' : 'Mouse2', 1); arco('defesa', 46, 90, 58);
+  novo('defesa', '', 'Defender', I.defesa, () => cajado() ? voa() ? 'KeyQ' : (setTimeout(() => { J().P.tR = -9; }), 'KeyR') : 'Mouse2', 1); arco('defesa', 46, 90, 58);
   novo('pulo', '', 'Pular', I.pulo, () => 'Space'); arco('pulo', 92, 88, 56);
   novo('avanco', 'k', 'Impulso: toque ou segure e mire', I.avanco, () => cod('avanco')); arco('avanco', -5, 150, 46);
   for (let i = 1; i < 5; i++) { novo('t' + i, 'k', ['', 'Meia-lua', 'Coluna Ascendente', 'Chuva de Cortes', 'Sol Partido'][i], I['t' + i], () => cod('tec' + i), i === 4); arco('t' + i, -5 + i * 22, 150, 46); }
-  const cima = [['modo', 'Espada; segure para o cajado', I.ataque, () => cod('saca')], ['alvo', 'Travar no alvo', I.alvo, () => cod('trava')], ['fogo', 'Fogo na lâmina', I.fogo, () => cod('infusao')], ['mao', 'Pegar ou soltar', I.mao, () => 'KeyG'], ['voo', 'Voar e pousar', I.voo, () => 'KeyF']];
+  const cima = [['modo', 'Espada; segure para o cajado', I.ataque, () => cod('saca')], ['alvo', 'Travar no alvo', I.alvo, () => cod('trava')], ['fogo', 'Fogo na lâmina', I.fogo, () => cod('infusao')], ['mao', 'Pegar ou soltar', I.mao, () => 'KeyG'], ['agacha', 'Agachar; correndo, rolar', svg('M12 3v7M8 7l4 4 4-4M5 15h14M7 20h10'), () => (J().P.agacha(), null)], ['voo', 'Voar e pousar', I.voo, () => 'KeyF'],
+    ['come', 'Comer carne', svg('M14 4a6 6 0 0 0-6 8l-4 4a2 2 0 1 0 2 2 2 2 0 1 0 2 2l4-4a6 6 0 1 0 2-12z'), () => 'KeyU']];
   const fila = document.createElement('div'); fila.id = 'tqf'; raiz.append(fila); for (const [id, r, ic, a] of cima) { novo(id, 'c', r, ic, a); fila.append(L[id].b); }
   novo('escala', 'u', 'Escalar', svg('M6 21V3M18 21V3M6 7h12M6 12h12M6 17h12'), () => 'AltLeft', 1); L.escala.b.insertAdjacentHTML('beforeend', '<span>Segure para escalar</span>'); L.escala.b.style.bottom = '54%';
   novo('desce', '', 'Descer', I.desce, () => 'KeyQ', 1); arco('desce', 105, 150, 46);
@@ -47,7 +48,7 @@
     const M = window.MAR, j = J(), f = M?.f; if (!f || !j.G.comecou || document.hidden) return;
     const c = cajado(), v = voa(), m = c, kat = !m && !!f.armas.mao;
     poe('ataque', m ? I.magia : kat ? I.ataque : I.mao, m ? 'Conjurar' : 'Atacar'); poe('dash', m && !v ? I.cancela : I.dash, m && !v ? 'Cancelar magia' : 'Esquiva'); poe('defesa', c && v ? I.desce : c ? I.mana : I.defesa, c && v ? 'Descer' : c ? 'Recuperar mana' : 'Defender'); ve('desce', v && !c); poe('modo', c ? I.cajado : I.ataque, c ? 'Voltar para a espada' : 'Espada; segure para o cajado');
-    document.body.classList.toggle('tqv', v); ve('avanco', !m || v); ve('fogo', kat); ve('mao', !!j.P.seg || !kat); for (let i = 1; i < 5; i++) ve('t' + i, kat); ve('escala', !v && !!(j.P.parede || L.escala.a)); ve('sangue', f.est !== 'morto' && f.sangra.some(s => s.grave)); lig('modo', 'on', c || f.armas.mao); lig('alvo', 'on', M.S.alvo); lig('voo', 'on', v);
+    document.body.classList.toggle('tqv', v); ve('avanco', !m || v); ve('fogo', kat); ve('mao', !!j.P.seg || !kat); for (let i = 1; i < 5; i++) ve('t' + i, kat); ve('escala', !v && !!(j.P.parede || L.escala.a)); ve('sangue', f.est !== 'morto' && f.sangra.some(s => s.grave)); lig('modo', 'on', c || f.armas.mao); const sv = window.SOBREVIVE?.on; ve('come', !!sv); if (sv) { const n = +document.body.dataset.svt || 0; for (let i = 1; i < 5; i++) ve('t' + i, kat && i <= n); ve('fogo', false); ve('mao', false); ve('voo', false); } else ve('voo', true); lig('alvo', 'on', M.S.alvo); lig('voo', 'on', v);
     // recarga das técnicas copiada do painel de combate
     const T = document.querySelectorAll('#mtecs>div'); for (let i = 1; i < 5; i++) { const e = T[i - 1]; if (!e) break; L['t' + i].b.querySelector('em').style.transform = e.querySelector('i').style.transform || 'scaleY(0)'; lig('t' + i, 'n', !e.classList.contains('ok')); }
   };

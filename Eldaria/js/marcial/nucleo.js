@@ -161,7 +161,7 @@
       if (a === 'magia') { if (!E.conjura) return false; this.muda(f, 'magia'); f.durMagia = c.dur || .5; f.magia = c; this.emite('magia', { f, c }); return true; }
       return false;
     }
-    muda(f, est) { f.est = est; f.fase = ''; f.t = 0; if (est !== 'ataque' && est !== 'carga') f.g = null; }
+    muda(f, est) { f.est = est; f.fase = ''; f.t = 0; if (est === 'aparado') f.durAt = .3; if (est !== 'ataque' && est !== 'carga') f.g = null; }
     gasta(f, v) { v *= N.efeitos(f).vigor * D.escalaDominio(f.dominio).vigor * (f.ressonancia ? this.regras.ressonancia.vigor : 1); if (f.vigor < v * .6) { this.emite('semVigor', { f }); return false; } f.vigor = Math.max(0, f.vigor - v); f.tVigor = this.regras.vigor.espera; return true; }
     fluxo(f, v, alvo) {
       if (alvo) { // alvo que não reage rende cada vez menos: impede encher Fluxo em boneco parado
@@ -252,7 +252,19 @@
         const h = { f, q, G, g: f.g, id: f.idG * 10 + ji, linha, ...linha[linha.length - 1], ponta: .72, carga: 0, limpo: f.limpo, riposte: f.emRiposte, em: this.t, visivel: true, fim: ji === G.janelas.length - 1 }; const comp = q.latencia ? Math.min(q.latencia / 1000, this.regras.compMax) : 0; if (comp > 0 && q.est !== 'dash') this.pend.push({ h, ate: this.t + comp }); else this.acerta(h); if (f.est !== 'ataque') return;
       }
       for (const a of this.mundo.alvosSimples(f)) { if (f.ja[a.chave]) continue; const d = distH(f.p, a.p); if (d > G.area.r + a.r || d > .8 + a.r && !cone(a, G.area.cone) || a.p.y > f.p.y + 2.7 || a.p.y + a.h < f.p.y - .5) continue; f.ja[a.chave] = 1; f.golpeou = 1; const x = this.danoDe(f, G); this.fluxo(f, 3, { id: a.chave }); this.emite('acertaSimples', { f, a, dano: x.total, ponto: v3(a.p.x, a.p.y + Math.min(a.h * .6, 1.2), a.p.z), g: f.g, forte: !!G.forte }); }
-      if (!f.bateuCena && this.mundo.cenario) { const c = this.mundo.cenario(f, L1); if (c) { f.bateuCena = true; this.desgasta(f, c.mat || 'pedra', .1); this.emite('cenario', { f, ...c, forte: !!G.forte, g: f.g }); } }
+      if (!f.bateuCena && this.mundo.cenario) { const c = this.mundo.fino?.(f) && f.armas.mao && !G.tec ? this.leque(f, G, ji) : this.mundo.cenario(f, L1); if (c) this.naCena(f, G, c, .1); }
+    }
+    // o corte é rápido demais para olhar só onde a lâmina está em cada quadro: confere o pedaço do arco percorrido desde o quadro anterior
+    leque(f, G, ji) {
+      const [rot, a0, a1] = G.arco.serie ? G.arco.serie[ji] : [G.arco.rot, G.arco.a0, G.arco.a1], J = G.janelas[ji], m = f.canhota ? -1 : 1, sy = Math.sin(f.yaw), cy = Math.cos(f.yaw), k = lim((f.uG - J[0]) / Math.max(.01, (J[1] - J[0]) * .85)), ate = mix(a0, a1, k), sg = Math.sign(a1 - a0) || 1; if (f.arcG !== f.idG * 10 + ji) { f.arcG = f.idG * 10 + ji; f.arcA = a0; }
+      const O = mundoDe(f, 0, 1.24, 0, v3()), wx = Math.cos(rot) * m, wy = Math.sin(rot); let r = null; for (; (ate - f.arcA) * sg >= 0 && !r; f.arcA += .17 * sg) { const th = f.arcA; if (Math.abs(th) > 1.25) continue; const s = Math.sin(th), c = Math.cos(th), x = wx * cy * s + sy * c, y = wy * s, z = -wx * sy * s + cy * c; const h = this.mundo.cenario(f, { a: { x: O.x + x * .2, y: O.y + y * .2, z: O.z + z * .2 }, b: { x: O.x + x * 1.55, y: O.y + y * 1.55, z: O.z + z * 1.55 } }); if (h && !h.solo) r = h; }
+      return r;
+    }
+    // a lâmina encontrou o cenário: pedra e metal devolvem o golpe, madeira grossa segura a lâmina, madeira fina é cortada e o golpe segue
+    naCena(f, G, c, gasto) {
+      f.bateuCena = true; if (f.armas.mao || gasto) this.desgasta(f, c.mat || 'pedra', gasto); const reage = c.reage && f.armas.mao && !G.tec && !G.aereo && !(f.alt > .1) && !Object.keys(f.ja).length, ef = !f.armas.mao ? '' : c.mat0 === 'vidro' ? 'corta' : c.mat !== 'madeira' ? reage ? 'recua' : '' : c.esp > .17 ? reage ? 'presa' : '' : 'corta';
+      this.emite('cenario', { f, ...c, forte: !!G.forte, g: f.g, ef }); if (ef !== 'recua' && ef !== 'presa') return; const forte = !!G.forte; this.muda(f, 'aparado'); f.g = null; f.combo = 0; f.segura = false; f.tAgiu = this.t;
+      if (ef === 'recua') { f.choque = 1; f.durAt = forte ? .46 : .34; this.empurra(f, { p: c.ponto }, forte ? .8 : .45); } else { f.durAt = forte ? 1.15 : .85; f.presaA = { ponto: { ...c.ponto }, em: this.t }; }
     }
     // por onde a lâmina passa: o arco varre um plano; cada parte do corpo que esse plano atravessa entra na lista,
     // na ordem em que o fio chega nela, com o ponto exato, a direção do fio e a do movimento
@@ -292,7 +304,7 @@
           if (!h.visivel) continue; const comp = q.latencia ? Math.min(q.latencia / 2000 * 2, this.regras.compMax) : 0; if (comp > 0 && q.est !== 'dash') this.pend.push({ h, ate: this.t + comp }); else this.acerta(h); if (f.est !== 'ataque') return; }
       }
       for (const a of this.mundo.alvosSimples(f)) { if (f.ja[a.chave]) continue; let ok = null; for (let i = 0; i < 6 && !ok; i++) { const w = .2 + .8 * i / 5; for (const k of ['x', 'y', 'z']) P[k] = mix(L1.a[k], L1.b[k], w); if (Math.hypot(P.x - a.p.x, P.z - a.p.z) < a.r + .08 && P.y > a.p.y && P.y < a.p.y + a.h) ok = { ...P }; } if (ok) { f.ja[a.chave] = 1; const d = this.danoDe(f, G); this.desgasta(f, 'madeira'); this.fluxo(f, this.regras.fluxo.golpe * .5, { id: a.chave }); this.emite('acertaSimples', { f, a, dano: d.total, ponto: ok, g: f.g, forte: !!G.forte }); } }
-      if (!f.bateuCena && this.mundo.cenario) { const c = this.mundo.cenario(f, L1); if (c) { f.bateuCena = true; if (f.armas.mao) this.desgasta(f, c.mat || 'pedra'); this.emite('cenario', { f, ...c, forte: !!G.forte, g: f.g }); } }
+      if (!f.bateuCena && this.mundo.cenario) { const c = this.mundo.cenario(f, L1); if (c) this.naCena(f, G, c); }
     }
     toca(q, P, r) {
       let m = null; for (const k in D.REGIOES) { const R = q.regioes[k]; if (R.perdido) continue; const S = D.REGIOES[k].segs; for (let i = 0; i < S.length; i++) { const s = S[i]; if (R.corte && R.corte.seg <= i && !R.pendurado) continue; N.osso(q, s.a, A_); N.osso(q, s.b, B_); const [d, u] = distSeg(P, A_, B_), pen = s.r + r - d; if (pen > 0 && (!m || pen > m.pen)) m = { regiao: k, seg: i, u, pen }; } }
@@ -643,9 +655,9 @@
         case 'executa': this.passoExecuta(f); break; case 'executado': if (f.t > 2.4 || !this.L.some(x => x.est === 'executa' && x.exe?.q === f.id)) this.muda(f, 'livre'); break;
         case 'voa': { const Q = R.queda; let chegou; if (f.externo) chegou = f.t > .22 && f.chao || f.t > 4; else { f.alt += f.vAlt * dt; f.vAlt -= Q.g * (Math.abs(f.vAlt) < 2.2 ? .55 : 1) * dt; chegou = f.alt <= 0 && f.vAlt < 0; } if (chegou) { f.alt = 0; f.vAlt = 0; f.presas = 0; this.muda(f, 'caido'); this.emite('tomba', { f }); } break; }
         case 'caido': if (f.t >= R.queda.chao) this.muda(f, 'levanta'); break; case 'levanta': if (f.t >= R.queda.levanta) { this.muda(f, 'livre'); f.imuneAtor = .2; f.folga = this.t + .7; } break;
-        case 'atordoado': case 'quebra': case 'aparado': if (f.alt > 0) f.alt = Math.max(0, f.alt - 9 * dt); if (f.t >= f.durAt) { if (f.est === 'quebra') f.postura = R.quebra.volta; f.choque = 0; this.muda(f, 'livre'); } break;
+        case 'atordoado': case 'quebra': case 'aparado': if (f.presaA && f.est === 'aparado' && !f.presaA.saiu && f.t > f.durAt * .74) { f.presaA.saiu = 1; this.empurra(f, { p: f.presaA.ponto }, .5); this.emite('arranca', { f, ponto: f.presaA.ponto }); } if (f.alt > 0) f.alt = Math.max(0, f.alt - 9 * dt); if (f.t >= f.durAt) { if (f.est === 'quebra') f.postura = R.quebra.volta; f.choque = 0; this.muda(f, 'livre'); } break;
         case 'estanca': f.vigor = Math.max(0, f.vigor - R.sangra.vigor / f.durEst * dt); if (f.t >= f.durEst) { const quente = f.infusao === 'fogo'; f.sangra = f.sangra.filter(s => !s.grave); if (quente) f.hp = Math.max(1, f.hp - 5); this.emite('estancou', { f, quente }); this.muda(f, 'livre'); } break;
-        case 'saca': if (!f.trocou && f.t >= .22) { f.trocou = true; const g = f.armas; if (f.pedido === 'guarda') { g.guardada = g.mao; g.mao = null; f.estilo = 'punhos'; } else { g.mao = g.guardada; g.guardada = null; f.estilo = 'espada'; f.canhota = E.foraD; } f.combo = 0; this.emite('trocaArma', { f }); } if (f.t >= .42) this.muda(f, 'livre'); break;
+        case 'saca': if (f.sac.suja && !f.sac.foi && f.t >= f.sac.sacode) { f.sac.foi = true; if (f.armas.mao) { this.emite('sacode', { f, item: f.armas.mao, k: f.armas.mao.sg }); f.armas.mao.sg = 0; } } if (!f.trocou && f.t >= f.sac.troca) { f.trocou = true; const g = f.armas; if (f.pedido === 'guarda') { g.guardada = g.mao; g.mao = null; f.estilo = 'punhos'; } else { g.mao = g.guardada; g.guardada = null; f.estilo = 'espada'; f.canhota = E.foraD; } f.combo = 0; this.emite('trocaArma', { f }); } if (f.trocou && !f.fase && f.t >= f.sac.solta) f.fase = 'fim'; if (f.t >= f.sac.fim) this.muda(f, 'livre'); break;
         case 'magia': if (!f.magiaExterna && f.t >= f.durMagia) this.muda(f, 'livre'); break;
       }
       if (f.est === 'livre' && this.t - (f.tPreso || 0) > .8) f.presas = 0;
@@ -656,7 +668,9 @@
       if (f.yawAlvo !== null && !f.externo) { const g = f.est === 'livre' || f.est === 'defesa' ? 9 : f.est === 'carga' ? 5 : f.est === 'ataque' && f.fase === 'prep' ? 4 : 0; if (g) f.yaw += lim(difA(f.yaw, f.yawAlvo), -g * dt, g * dt); }
       if (!f.externo) { const k = { livre: 1, defesa: .42, carga: .32, magia: .3, estanca: 0 }[f.est] ?? 0, v = (f.desejo.corre && E.corre && f.est === 'livre' ? 5.6 : 2.5) * E.vel * k * (f.lento ?? 1), l = Math.hypot(f.desejo.x, f.desejo.z), s = l > 1 ? 1 / l : 1, q = 1 - Math.exp(-10 * dt); f.vx += (f.desejo.x * s * v - f.vx) * q; f.vz += (f.desejo.z * s * v - f.vz) * q; if (Math.hypot(f.vx, f.vz) > .02) this.mundo.mover(f, f.vx * dt, f.vz * dt); }
     }
-    saca(f, arma) { const g = f.armas, E = N.efeitos(f); if (g.mao) { f.pedido = 'guarda'; if (g.guardada) return false; } else { if (!g.guardada || (E.foraD && E.foraE)) return false; f.pedido = 'saca'; } this.muda(f, 'saca'); f.trocou = false; this.emite('saca', { f, guarda: f.pedido === 'guarda' }); return true; }
+    saca(f, arma) { const g = f.armas, E = N.efeitos(f); if (g.mao) { f.pedido = 'guarda'; if (g.guardada) return false; } else { if (!g.guardada || (E.foraD && E.foraE)) return false; f.pedido = 'saca'; } f.sac = this.tempoSaca(f, g.mao || g.guardada); this.muda(f, 'saca'); f.trocou = false; this.emite('saca', { f, guarda: f.pedido === 'guarda', suja: f.sac.suja, troca: f.sac.troca }); return true; }
+    // sacar: mão no cabo, lâmina corre para fora, volta à guarda. Guardar: com sangue na lâmina, sacode antes; depois a ponta acha a boca da bainha e entra
+    tempoSaca(f, it) { const lado = D.ARMAS[it.id].modelo !== 'montante' && !f.canhota; if (!lado) return { suja: false, troca: .22, solta: .34, fim: .42, curto: true }; if (f.pedido === 'saca') return { suja: false, troca: .20, solta: .46, fim: .74 }; const suja = (it.sg || 0) > .06, s = suja ? .78 : 0; return { suja, s, sacode: .34, troca: s + .86, solta: s + .96, fim: s + 1.14 }; }
     separa() { const L = this.L; for (let i = 0; i < L.length; i++) for (let j = i + 1; j < L.length; j++) { const a = L[i], b = L[j]; if (a.est === 'morto' || b.est === 'morto' || Math.abs(a.p.y - b.p.y) > 1.8 || D.GOLPES[a.g]?.passa || D.GOLPES[b.g]?.passa) continue; const dx = b.p.x - a.p.x, dz = b.p.z - a.p.z, d = Math.hypot(dx, dz), m = .7; if (d < m && d > 1e-4) { const e = (m - d) / 2; if (!a.longe) this.mundo.mover(a, -dx / d * e, -dz / d * e); if (!b.longe) this.mundo.mover(b, dx / d * e, dz / d * e); } } }
 
     // ---------- rede: retrato autoritativo serializável

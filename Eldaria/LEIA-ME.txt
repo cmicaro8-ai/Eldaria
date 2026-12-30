@@ -1,4 +1,4 @@
-ELDÁRIA 23
+ELDÁRIA 33
 
 COMO ABRIR
 1. Clique com o botão direito no ZIP e escolha "Extrair tudo".
@@ -10,6 +10,8 @@ CONTROLES
 W A S D       andar
 Mouse         olhar (o mouse trava ao entrar; Esc solta)
 Shift         correr, nadar rápido, voar rápido
+R             correndo: rolar; parado: agachar e levantar; segure: recolher mana
+Caps Lock     andar devagar (liga e desliga)
 Espaço        pular; de novo no ar, segundo pulo; segure para planar
 Q             dash, no chão ou no ar
 F             voar e pousar (só no F)
@@ -103,6 +105,127 @@ O castelo é uma estrutura de verdade: paredes, lajes e teto param as magias e q
 O estrago fica até você reconstruir o mundo.
 Difícil demais? Em Pausa, escolha "Sim, mais fracos" nos inimigos do reino.
 
+NOVIDADES DA VERSÃO 33
+Amigos         agora até 5 pessoas, e dá para chamar com um link só: quem abre entra direto no seu mundo.
+               Quem entrava por último podia ficar invisível para os outros convidados, e duelo entre dois convidados não
+               tirava vida. As duas coisas foram consertadas.
+
+NOVIDADES DA VERSÃO 32
+Capítulo 2     A Queda da Vila. Começa sozinho, na vila, depois de alguns minutos de passeio livre no fim do prólogo: um bicho leva
+               Kurogami para a floresta. Siga os monstros sem ser visto, espie o acampamento e corra para avisar a vila. Depois vêm
+               a invasão, a batalha dos heróis contra o Rei Demônio, a despedida e os anos sozinho na mata. Vozes em japonês com
+               legenda. Segure Espaço para pular uma cena. O jogo salva a cada etapa.
+Para esconder  andar faz pouco barulho, correr faz muito. Pare quando olharem para você e use o mato alto. O olho na tela
+               mostra o quanto desconfiam. Se for visto, volta do começo do trecho.
+Vida na mata   depois da cabana você joga: nível 1, espada simples, impulso (E) e dash (Q). Aparece o botão Fazer tutorial, que leva a
+               outro lugar, com tudo no nível máximo, e ensina uma coisa por vez. Segure Backspace para pular.
+Painel (I)     Atributos, Técnicas, Magia e Equipamento. Cada botão mostra o preço e o que muda antes de gastar os pontos.
+Elemento       no nível 5 a marca reage: abra o livro na prateleira da cabana e escolha Fogo, Água, Terra ou Vento. A escolha
+               não tem volta. As magias evoluem com o uso, o nível e os pontos.
+Outras teclas  U come carne e recupera vida. E na cama dorme e salva; no baú, melhora o equipamento.
+Nível 10       é o limite deste capítulo. A floresta não deixa sair e a história para ali, à espera da próxima parte.
+Violência      a invasão tem sangue e mutilação. Pausa > violência reduzida diminui.
+
+NOVIDADES DA VERSÃO 31
+Magias         63 magias novas: 21 de Aqua, 21 de Terra e 21 de Ventus. Cada uma com preparação, movimento, impacto e fim próprios,
+               sons, vozes em japonês com legenda e ficha técnica no grimório (dano, área, mana, recarga). O fogo não mudou.
+Campo de provas  Pausa > Campo de provas: escolha Água, Fogo, Terra ou Vento. Você vai para outro lugar com todas as magias
+               daquele elemento prontas, mana cheia e alvos. Dá para refazer o lugar e escolher se os alvos atacam.
+Masmorras      de 10 a 12 andares em cada uma. Cada andar é um lugar diferente: fortaleza, vila enterrada, pontes sobre o abismo,
+               prisão, biblioteca, mina, templo, necrópole, coliseu, jardim de cogumelos, forja, corredores e a sala do trono.
+               Cada andar tem a sua tarefa, escrita na chegada; ela acende a passagem para o de baixo.
+               O teto agora é sólido em toda parte. Morto o chefe, nada mais nasce em nenhum andar. Na entrada dá para acordar o
+               selo de novo, e uma missão da guilda para aquela masmorra também acorda.
+Monstros       nas masmorras têm mais vida e mais força a cada andar, acham você pelas salas, cercam pelas costas, saem da frente
+               do golpe, aproveitam quando você está ocupado e, feridos, recuam para chamar os outros.
+Começo         as mãos trocadas do pai (braços cruzados) foram consertadas.
+
+NOVIDADES DA VERSÃO 30
+- Braços no lugar em todo mundo: ninguém mais anda com o braço para trás nem com a mão dentro do corpo.
+- Andar, correr, passo de lado e andar para trás com animações gravadas de gente de verdade, na mesma linha de um para o outro.
+- Com a espada na mão a postura, a caminhada e a corrida são outras, e a mão fecha no cabo.
+- A espada bate no cenário: prende na árvore, solta faísca e volta na parede, corta madeira fina.
+- Imagem: o que está perto fica sempre em qualidade cheia; só o que está longe perde detalhe para ganhar quadros.
+- Câmera: gira a volta inteira para os dois lados, também com o cursor solto.
+- Ninguém bate no ar: quem racha lenha tem tora, quem minera tem pedra, com som e lascas no momento da batida.
+- Akari refeita, com rosto do modelo dela, expressões e, no começo da história, vestido medieval.
+- Começo da história revisto cena por cena: câmera não atravessa mais braço, viga nem poste.
+
+NOVIDADES DA VERSÃO 29
+Desempenho
+- A imagem agora se ajusta sozinha para segurar 60 quadros por segundo em qualquer qualidade, inclusive no Ultra escolhido à mão.
+  Só muda a resolução interna da cena, e uma ampliação com nitidez devolve a imagem; a tela e as letras ficam sempre na resolução cheia.
+- Chão, céu e árvores ficaram mais leves sem mudar a aparência, e o que travava no começo das cenas é preparado antes, com a tela preta.
+- Se o navegador estiver com a placa de vídeo desligada, o jogo avisa e ensina a ligar. Pausa > Mostrar fps mostra o nome da sua placa.
+Consertos no começo da história
+- Mãos, braços, cotovelos e corpos não atravessam mais ninguém, nem o próprio corpo. O carinho pousa em cima da cabeça.
+- Roupa do pai, pescoço do Kurogami jovem, machado, caixinha na corrida e braços que torciam para trás.
+- Risadas gravadas de verdade no lugar das que saíam travadas.
+- Moradores longe não ficam mais com manchas pretas, e as árvores não ficam mais pontilhadas.
+- Correndo na direção de alguém, você freia antes de encostar.
+
+NOVIDADES DA VERSÃO 28 · O COMEÇO
+Menu           Novo jogo começa a história. Continuar volta de onde você parou (fica salvo neste navegador). Mundo aberto abre
+               o jogo de sempre, com o seu progresso de antes. A história tem registro próprio e não mexe no do mundo aberto.
+Prólogo        a vida de Kurogami antes dos demônios: nascimento, infância, a manhã na casa, o pedido do pai, a oficina de Daichi,
+               Akari e a volta para casa. Cenas filmadas dentro do jogo, com dublagem em japonês e legenda em português.
+Vila           lugar novo, separado do mapa de sempre: a vila que existia onde depois será a Floresta do Rei Demônio.
+Jogar          W A S D anda, Shift corre, mouse olha, E fala e usa. Sem poderes e sem combate nesta parte.
+               Segure Espaço para pular uma cena (no celular, segure o botão no canto). Pausa tem "Salvar e voltar ao menu".
+Depois         com a caixinha entregue, a vila fica livre: conversar, ajudar a Dona Ume com a água, visitar a oficina, achar a Akari.
+Protagonista   modelo novo, de cabelo branco, roupa preta com vermelho e sem a espada que vinha no modelo.
+               O bebê, a criança e o jovem seguem o mesmo rosto e as mesmas cores.
+Músicas        quatro temas compostos para o prólogo: nascimento, infância, Akari e a vila.
+
+NOVIDADES DA VERSÃO 27
+- Akari: maga de cajado e aura branca, a partir do modelo 3D enviado. Fica perto do começo; aperte E para falar.
+  Ela conversa, acompanha você, espera onde pedir e mostra a magia dela. Voz de menina, em japonês, com legenda.
+- Voz do protagonista muito mais grossa e medonha, nas magias e nos golpes.
+- Sol Negro (buraco negro): sai com um toque ou segurando, com um terço da mana (antes exigia a barra toda, cheia até o fim).
+  Continua gastando toda a mana que houver. Recarga de 90 segundos (antes eram 10 minutos). Os círculos abrem no primeiro instante.
+  Se ainda não der para usar, o jogo diz por quê.
+- Andar, correr e parar do protagonista são de novo os da versão 24. Sacar, rolar e agachar continuam.
+
+NOVIDADES DA VERSÃO 26
+- Roupa nova do protagonista: sobretudo escuro com forro vinho, que abre e balança com o corpo, e katana de ferro escuro.
+- Correr, pular, segundo pulo, rolar, cair e esquivar passam de um para o outro sem tranco.
+- Rolar é um comando novo: correndo, aperte R. A queda alta usa o mesmo rolamento.
+- Agachar é um comando novo: parado, aperte R; dá para andar agachado. No celular, os dois ficam no botão da seta para baixo.
+- O joelho dobra ao cair, o corpo inclina na curva e a esquiva emenda na corrida.
+- A aura e o fogo pretos agora são só do protagonista. Os outros usam fogo comum.
+
+NOVIDADES DA VERSÃO 25.1
+- Protagonista com corpo de homem: peito, pescoço e cabeça no prumo, ombro sem volume, cintura reta e manga em cone.
+- Correr refeito com movimento de pessoa de verdade; com Shift, corrida forte. Os dois braços trabalham.
+- Andar e ficar parado com postura natural, sem peito estufado.
+- De perfil, o cabelo deixa o rosto aparecer. O pano e as mechas voltaram a ter peso.
+- O rastro preto do golpe com investida, que não aparecia, agora aparece.
+
+NOVIDADES DA VERSÃO 25 · O RONIN
+Protagonista   rosto, cabelo preso com laço de pano, quimono preto gasto, gola clara, corda, tiras, hakama rasgada e sandálias
+               de palha, tudo refeito a partir da imagem e do vídeo de referência. O rosto foi medido ponto a ponto.
+Física         rabo de cavalo, franja, mechas da nuca, saia e tiras balançam com o passo, o salto, o giro, o golpe e o vento.
+Sacar          tecla \ : a mão vai ao cabo, a lâmina corre para fora da bainha e ele entra em guarda.
+Guardar        tecla \ de novo. Com a lâmina limpa, guarda normal. Com sangue, ele sacode a espada primeiro: o sangue voa,
+               cai no chão e fica lá.
+Chamas negras  os golpes de espada soltam um vulto de chamas todo preto no lugar do fogo. Os demônios continuam com a cor deles,
+               para você saber de quem é o golpe.
+Andar          passada do tamanho certo para a velocidade, pés que acompanham o chão, corpo que inclina na curva, mão esquerda na bainha.
+Construções    nenhuma árvore, moita ou pedra dentro de casa, na capital e no resto do mapa.
+
+NOVIDADES DA VERSÃO 24 · A REFORMA
+Pessoas        rostos, corpos, cabelos e roupas novos, realistas. O rosto mostra raiva, medo, dor e tristeza, pisca e acompanha a conversa.
+Monstros       corpos novos para goblins, orcs, trolls, mortos-vivos, golens, demônios, dragão, lobos, ursos e os demais.
+Movimento      andar, corrida, salto, cambalhota e guarda da espada capturados de pessoas. Idosos, mulheres, guardas e feridos andam cada um do seu jeito.
+Mundo          texturas, grama, árvores, pedras, céu, névoa e luz novos, no clima de fantasia sombria.
+Construções    vilas, castelos, tavernas, igrejas e masmorras refeitos por fora e por dentro, com móveis, estandartes e vitrais.
+Magias         fogo de brasa, espadas de aço com runas, fênix de carvão. Cena de cinema só nas supremas. A magia sai sem travar o passo.
+Músicas        32 temas, um para cada lugar e situação: vila, cidade, castelo, floresta, caverna, neve, mar, céu, noite, combate, chefe, vitória,
+               derrota e luto. Entre eles, peças de Beethoven e de Grieg.
+Sons           corvos, gritos ao longe e sustos na terra do Rei Demônio; ferreiro, porcos, ovelhas e a voz de 25 criaturas.
+Sentimento     quem morre é chorado, ganha túmulo e visita. Ao amanhecer, o mundo lembra o que você fez.
+Quem já jogava começa de novo na Vila dos Campos, porque as construções mudaram. Seu nível de aventureiro, teclas e opções continuam.
+
 NOVIDADES DA VERSÃO 23
 Ribeira        vila nova na margem leste da capital, dos dois lados do Rio Aldren: enseada, cais de pedra, bastiões redondos,
                pontes com torres, doca de madeira com carga, barranco de estacas com escada. Saia pelo portão leste da capital.
@@ -149,9 +272,9 @@ Esse nível de aventureiro é separado do nível de luta de Pausa > Combate, que
 
 CRIATURAS E MASMORRAS
 Mais de cinquenta espécies, de gosmas a dragões. Círculo no chão avisa o golpe: saia antes de ele encher.
-Dez masmorras, com três a cinco andares: grades, alavancas, chaves, runas, espinhos, lava, salas secretas e chefe no fim.
+Nove masmorras de 10 a 12 andares, cada andar um lugar diferente com a sua tarefa, e o chefe no último. A décima é o Castelo de Noxarath.
 Chefe com escudo azul está protegido por cristais: quebre os cristais. Na metade da vida, todo chefe muda de comportamento.
-Se você cair lá dentro, volta na porta e os andares vencidos continuam vencidos.
+Se você cair lá dentro, volta na porta e recomeça do andar em que estava. Isso fica salvo.
 Nove chefes do mundo ficam em lugares fixos e voltam depois de 25 minutos de jogo.
 De tempos em tempos acontece alguma coisa: invasão de vila, festival com fogos, wyvern errante, Lua de Sangue.
 Neve, nevasca, chuva, neblina do pântano e cinzas mudam conforme a região.
@@ -245,13 +368,18 @@ para cima para pescoço e cabeça. Parte sem armadura abre na hora; com armadura
 Para diminuir ou desligar o sangue, use a opção de violência no menu de pausa.
 
 JOGAR COM AMIGOS
-Cada um abre o próprio index.html, com a mesma versão do jogo. Até 4 pessoas.
-1. Quem vai receber abre Pausa > Jogar com amigos > Convidar amigo e manda o código.
+Até 5 pessoas, cada uma na sua casa. Todos com a mesma versão do jogo, no Mundo aberto (a história é para um só).
+COM LINK
+1. Pausa > Jogar com amigos > Criar link para amigos > Copiar link. Mande para eles e deixe o seu jogo aberto.
+2. Quem abre o link espera carregar e aperta "Entrar no mundo do seu amigo". Não precisa baixar nem instalar nada.
+O link usa a internet para achar vocês: um serviço público (PeerServer) entrega o convite e servidores do Google e da
+Cloudflare mostram o caminho. Eles e os seus amigos veem seu endereço IP. Mande só para quem você conhece.
+Algumas redes, principalmente de celular, não deixam ligar direto. Trocar de rede costuma resolver.
+COM CÓDIGO (sem o serviço de encontro)
+1. Pausa > Jogar com amigos > Convidar com código e mande o código. Em casas diferentes, os dois marcam antes
+   "Amigo em outra casa".
 2. O amigo escolhe Entrar com convite, cola o código, gera a resposta e manda de volta.
-3. Quem convidou cola a resposta e aperta Conectar. Um convite para cada amigo.
-Se estiverem na mesma rede, é só isso. Se estiverem em casas diferentes, os dois marcam antes "Amigo em
-outra casa". Nesse caso o jogo consulta um servidor público do Google só para achar o caminho; ele e o
-seu amigo veem seu endereço IP. Mande o código só para quem você conhece. Algumas redes não permitem.
+3. Quem convidou cola a resposta e aperta Conectar. Um convite novo para cada amigo.
 Y abre a conversa. Duelo entre amigos só vale se os dois marcarem a opção.
 O mundo é o do anfitrião. O seu fica guardado e volta quando você sai.
 Criaturas, masmorras e missões da guilda são de cada um: o seu amigo não vê as mesmas que você.

@@ -1,7 +1,7 @@
 ELDÁRIA NO CELULAR (ANDROID)
 
 INSTALAR
-1. Mande o arquivo Eldaria_14.1.apk (ainda sem as novidades das versões 15 a 20) para o celular (cabo, Drive, WhatsApp como documento).
+1. Mande o arquivo Eldaria_30.apk para o celular (cabo, Drive, WhatsApp como documento).
 2. Toque nele. O Android pede para permitir a instalação por esse aplicativo: permita.
 3. Se o Play Protect avisar que não conhece o desenvolvedor, é porque o jogo não veio da loja.
 Precisa de Android 8 ou mais novo. O jogo inteiro fica dentro do aplicativo e funciona sem internet.
@@ -17,6 +17,7 @@ Espada (em cima)    saca e guarda; segure para trocar pelo cajado
 Mira                trava no inimigo
 Chama               fogo na lâmina; segure para a Ressonância
 Escada              aparece perto de paredes: segure para escalar
+Seta para baixo     correndo, rola; parado, agacha e levanta (em cima, na fila da espada)
 Pulo                toque de novo no ar para o segundo pulo
 Asas                voar e pousar; no voo, o escudo vira "descer"
 Magias (embaixo)    com a espada, segure para carregar ou manter a defesa de pé, e solte; com o cajado, toque para escolher
@@ -33,6 +34,6 @@ Celular quente ou em economia de bateria roda mais devagar.
 IPHONE
 O iPhone não instala um arquivo solto como o Android. A edição de iPhone funciona de dois jeitos:
 1. Pelo Safari: abra o endereço do jogo, espere aparecer "Pronto", toque em Compartilhar e em Adicionar à Tela de Início.
-   O jogo fica com ícone, abre em tela cheia e funciona sem internet. Ocupa cerca de 60 MB.
+   O jogo fica com ícone, abre em tela cheia e funciona sem internet. Ocupa cerca de 180 MB.
 2. Pelo aplicativo Eldaria_iPhone.ipa, instalado por um computador com Sideloadly ou AltStore e o seu Apple ID.
    Com conta gratuita da Apple, ele vence em 7 dias e precisa ser instalado de novo.

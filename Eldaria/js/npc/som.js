@@ -42,7 +42,7 @@
   };
   S.encerra=a=>{S.ativas=S.ativas.filter(v=>v.ate>(J.X.ac()?.currentTime||0));};
   S.dialogo=(a,txt,first=false)=>{
-    if(!a||a.le||!V.cfg.vozes||typeof txt!=='string')return txt;
+    if(!a||a.le||a===window.AKARI||!V.cfg.vozes||typeof txt!=='string')return txt;
     const match=lookup[txt]||Object.keys(dic).find(k=>txt.startsWith(dic[k][1]+' '));
     if(match){S.fala(a,txt,3,match);return txt;}
     if(a._ultimaFalaJP>G.time)return txt;
@@ -81,9 +81,9 @@
     return [dic[k][1],dic[l][1]];
   };
   S.passo=(dt,P)=>{
-    let k=3,trab=2;
+    let k=3,trab=3;
     for(const a of V.corpos.L){
-      if(!a.c || a.dist>19 || a.morto || a.dorme)continue;
+      if(!a.c || a.dist>(a.oficio==='ferreiro'?36:19) || a.morto || a.dorme)continue;
       const sp=a.sp||0, pos={x:a.x,y:a.y,z:a.z,R:19};
       if(a.cv||a.carro){
         if(sp>.3 && !(a._carroSom>G.time)){A.play('carro',pos,.37); a._carroSom=G.time+2.6;}
@@ -95,9 +95,12 @@
         a.pas=0;if(k<=0)continue;k--;S.st.passos++;
         const sup=J.T.wAt(a.x,a.z)>a.y+.05?'agua':a.dentro?'madeira':Math.abs(a.y-J.T.hAt(a.x,a.z))>.25?'pedra':G.piso(a.x,a.z);
         A.play('passo_'+sup,pos,sp>3?.65:.39);
-      }else if(trab>0 && a.dist<15 && a.acao && a.hs==='rotina' && !a.mov && !(a._oficioSom>G.time)){
-        const trabalho={ferreiro:'martelo',lenhador:'serra',mineiro:'quebra_pedra',construtor:'martelada',estudioso:'livro',pescador:'pesca',mercador:'moeda',taverneiro:'garrafa',lavrador:'roupa',mago:'circulo0'};
+      }else if(trab>0 && (a.dist<15 || a.oficio==='ferreiro') && a.acao && a.hs==='rotina' && !a.mov && !(a._oficioSom>G.time)){
+        const trabalho={ferreiro:'bigorna',construtor:'martelada',estudioso:'livro',pescador:'pesca',mercador:'moeda',taverneiro:'garrafa',lavrador:'roupa',mago:'circulo0'};
         const id=trabalho[a.oficio];if(!id || !/trab|forja|pesca|le|mina|corta|constr|estud|banca|mart|venda|plant|magia/i.test([a.acao.pose,a.acao.k,a.acao.tipo,a.acao.id].join(' ')))continue;
+        if(a.oficio==='ferreiro'){ // série de marteladas no ferro quente e uma pausa, como quem trabalha
+          a._malho=(a._malho||0)+1;a._oficioSom=G.time+(a._malho%7?.62+Math.random()*.16:3+Math.random()*3);pos.R=52;A.play('bigorna',pos,.62);if(a._malho%7===6)A.play('vapor',pos,.3);trab--;continue;
+        }
         a._oficioSom=G.time+2.6+Math.random()*4;A.play(id,pos,.39);trab--;
       }
     }

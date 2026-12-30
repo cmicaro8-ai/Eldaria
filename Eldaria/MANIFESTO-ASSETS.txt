@@ -8,7 +8,7 @@ Movimentos (dados/animacoes.js)
   Atribuição: não exigida, incluída por cortesia. Alteração: reamostrados a 30 quadros por segundo.
   Uma cópia da edição paga (Pro) apareceu na busca e não foi usada.
 
-Herói e inimigos (dados/anime.js)
+Herói e inimigos até a versão 23 (dados/anime.js; desde a versão 24, só o esqueleto e poucas peças ainda são usados)
   Amostras oficiais do VRoid: HairSample_Male, Sakurada_Fumiriya e Vita. Autor: pixiv, projeto VRoid.
   Licença: CC0 1.0. Cópia usada: https://github.com/madjin/vrm-samples
   Alteração: convertidas para o esqueleto do jogo, reduzidas e recoloridas (ferramentas/anime).
@@ -82,3 +82,181 @@ O vídeo enviado e o modelo pago "Reino Medieval Low-poly" (CGTrader), indicados
 VERSÃO 23
 Castelo do rio, vila da Ribeira, porto, pátio dos canhões, salões, taverna e as 16 casas (js/mundo/solares.js e js/mundo/ribeira.js): formas, cores e móveis feitos por código neste projeto, com as texturas já listadas. Nenhum modelo, imagem, som ou animação externa nova.
 O trailer "Medieval Kingdom Megapack" (pacote pago da Unreal), enviado pelo dono do jogo, serviu só de referência visual de composição. Nada dele foi copiado, comprado ou extraído.
+
+VERSÃO 25 · PROTAGONISTA
+Roupa do protagonista (dados/gente_trajes2.js, malha "sombrio"): desenho e modelagem próprios, feitos por código para este jogo
+  (ferramentas/modelos/sombrio) sobre o corpo de base do MakeHuman, CC0 1.0. O quimono da versão 25 saiu do jogo.
+Rosto do protagonista (dados/gente_rostos.js, malha "h1"): corpo de base do MakeHuman, CC0 1.0. Proporções, relevo e pintura seguem a imagem e o vídeo
+  de referência enviados pelo dono do jogo, que também deram a cor e o desgaste do tecido. Os arquivos enviados não acompanham o jogo.
+Cabelo, laço e física: feitos para o jogo (ferramentas/modelos/ronin/cabelo.py e js/marcial/solto.js).
+Animações de sacar, guardar e sacudir a espada: calculadas pelo jogo (js/marcial/corpo.js). Nada foi tirado de outros jogos, filmes ou animes.
+Ferramenta de medida usada só na produção: pycolmap 4.2.1, BSD 3-Clause. https://github.com/colmap/colmap
+
+VERSÃO 24 · REFORMA
+Os modelos com licença CC BY 4.0 exigem o nome do autor: esta lista cumpre a exigência e precisa acompanhar o jogo.
+Alterações em todos: redução de polígonos, encaixe no esqueleto do jogo, cores escurecidas, texturas menores.
+Vieram pelo acervo aberto Objaverse (https://huggingface.co/datasets/allenai/objaverse), que guarda modelos do Sketchfab.
+
+Rostos, corpos, pele e olhos das pessoas (dados/gente_rostos.js)
+  MakeHuman e MPFB: base e acervo oficial, CC0 1.0. https://static.makehumancommunity.org
+  Peles CC0 de Toigo, Mindfront, OnlyTheGhosts, RehmanPolanski, bobby_03 e Naim Abbassi.
+  Cabelos: Culturalibre, Elvs (unkempt french braid), RehmanPolanski e Sonntag78, CC0; Elvs (braided rows) e
+  Punkduck (alpha7 long), CC BY 4.0. Os fios, a barba e as expressões finais foram refeitos por ferramentas/modelos.
+
+Roupas do povo feitas a partir do acervo do MakeHuman (dados/gente_trajes1.js e gente_trajes2.js)
+  CC BY 4.0: Punkduck (medieval dress, medieval boots, lace-up blouse), Mindfront (f dress 05 e 09, cardigan long open
+  front), Elvs (ladies apron, male boho top), MaciekG (leather boots, wizard robe), MadManny (tight leather boots).
+  CC0 1.0: Toigo (bodice-style top, wool pants, fisherman sweater, ballet flats), Donitz (monk robe),
+  RehmanPolanski (viking tunic, pants, boots).
+
+Akari (dados/gente_akari.js), CC BY 4.0
+  "Anime Swordswoman - Image to 3D - SupaVoxel", de Xavi Vidal (https://sketchfab.com/xvidal3).
+  https://sketchfab.com/3d-models/anime-swordswoman-image-to-3d-supavoxel-3f6e6154eaaa4e2d9693c621c8889bb0
+  Alterações: malha reduzida de 849 mil para 25.676 triângulos, textura refeita, esqueleto, física da saia e das mechas,
+  cajado, aura e animações acrescentados. A espada do nome não existe na personagem.
+  Movimento dela: 100STYLE, de Ian Mason, CC BY 4.0 (GracefulArms e Neutral), e CMU 16_45 (mocap.cs.cmu.edu, uso livre).
+  Vozes dela e do protagonista: Style-Bert-VITS2 com modelos do AivisHub (ACML 1.0): みちのくあいり para a Akari; a voz do
+  protagonista parte de um dos modelos já creditados em audio/CREDITOS.txt, com tratamento de timbre feito para o jogo.
+
+Armaduras e trajes (dados/gente_trajes1.js e gente_trajes2.js), CC BY 4.0
+  - "Old Armor (Tier_01)", de Vahil. https://sketchfab.com/3d-models/5bcdf7ef7522419aac7c54ca168c496b
+  - "Lion Armor", de Vahil. https://sketchfab.com/3d-models/e6c95315147e4a548eacc8af511de778
+  - "Leather Armor", de Vahil. https://sketchfab.com/3d-models/0693e6cbc82b47f7a8c08a7bb87ae72b
+  - "Free - Man Armor - Full Body", de kaanpirate. https://sketchfab.com/3d-models/0b299e0b26bb4719a86f591a15756b5f
+  - "Viking lamellar armor", de nordwar. https://sketchfab.com/3d-models/297c2536534c4045aa0be028d10d39d4
+  - "Fantasy scaled armor", de nordwar. https://sketchfab.com/3d-models/c592ef6e41b346bca2e7de9109388276
+  - "Warrior low with textures", de koker06. https://sketchfab.com/3d-models/e88deabf5fe2474dafea00a5193e980c
+  - "(another) Fantasy armor", de Kiratta. https://sketchfab.com/3d-models/fb3f13d753074606ac677d2d61396272
+  - "Female Knight Model", de Desmond.Ballantyne. https://sketchfab.com/3d-models/28f5b2cf36ef4d42a582bb8847b69642
+  - "Village head", de Paofu. https://sketchfab.com/3d-models/600e821c90e74cc8ae1bb078609327f0
+  - "LOW-Poly Peasant militia Archer", de kifir. https://sketchfab.com/3d-models/97ad3d275290478d91d1120da7defc43
+  - "Paladin", de bumstrum. https://sketchfab.com/3d-models/4f1c320f2cec49dc9bf38c6aad2d8ea9
+  - "knight of the blood order", de bumstrum. https://sketchfab.com/3d-models/98a655cb943d41d68974848ac2409559
+  - "Skeleton Lord", de bumstrum. https://sketchfab.com/3d-models/a3f7b44275cf4c489ad62c535268ac16
+  - "Strong Knight", de bumstrum. https://sketchfab.com/3d-models/9d912e0fedb44b619fbd2a083bbf174f
+  - "Overlord", de bumstrum. https://sketchfab.com/3d-models/4e61da8bb7f3440db3df42ee26c4b797
+  - "cultist", de bumstrum. https://sketchfab.com/3d-models/60f6f26ac2054b09a0b4757fbc771d18
+  - "Medieval Knight - rigged for UE4/5", de Andywoodhead. https://sketchfab.com/3d-models/1c7a83c0832a4ab28d9f1a46d282fcf9
+  - "viking - human riged model", de mohsenmousavi2313. https://sketchfab.com/3d-models/60e84691cdc14f17a21a2867d64c4bb4
+  - "Gambeson", de Leon.Steiner. https://sketchfab.com/3d-models/0fc44d2876ed449ca9473e78c83a8d39
+  - "Victorian Vampire", de QueenRose. https://sketchfab.com/3d-models/668e21f076f047f7a1f21b18691f16ba
+  - "free knight armor 2k", de deymar. https://sketchfab.com/3d-models/8009434a1776469ea8cb3225c2d63dfb
+  - "Medieval Character", de kitington. https://sketchfab.com/3d-models/92584cd390424192b5e77cbb002de4a8
+
+Monstros de duas pernas (dados/gente_monstros.js), CC BY 4.0
+  - "Low-poly orc", de Riltariki. https://sketchfab.com/3d-models/62f1637181cb4f6aa38897f5b7ab5edf
+  - "Goblin Ghoul", de rodrigobento. https://sketchfab.com/3d-models/a6c6fffee3d34823b6d87a7054782577
+  - "Troll", de bumstrum. https://sketchfab.com/3d-models/8621813ed6c24f569f109ca1ac7ba609
+  - "Zombie", de pxltiger. https://sketchfab.com/3d-models/73ef58af341e46afba1da53366ed79cf
+  - "Ghoul", de bumstrum. https://sketchfab.com/3d-models/f37f43b23fd541df8a2926571acfce70
+  - "Skeleton animated", de danielmclogan. https://sketchfab.com/3d-models/9210377c7a514cf6b48a31b9d3991ff3
+  - "Demon Minotaur", de Stas_SayHallo. https://sketchfab.com/3d-models/5f49f448e4b144fbac1eab1230df0220
+  - "Monster", de bumstrum. https://sketchfab.com/3d-models/4cb82518b83e4176a4b131273b6294c5
+  - "Pig Demon", de Lexinator117. https://sketchfab.com/3d-models/bba636efaee04b3ea988b2ae4487cfc1
+  - "Lizardman", de bumstrum. https://sketchfab.com/3d-models/a710eb3eaeab4200a2ff83abc9b0c4db
+  - "Treeman", de bumstrum. https://sketchfab.com/3d-models/e3a094316a8c4820a94d271afffe497c
+  - "Zombie: The Burnt", de K3NMA. https://sketchfab.com/3d-models/263514e15f3c4ef792796399876ca8a8
+  - "Wraith", de Mehrus. https://sketchfab.com/3d-models/37fb72ef0c0642f68c968589fbda60d4
+  - Golem, titã, colosso e elemental de gelo: montados para este jogo com a rocha escaneada
+    "Namaqualand Boulder 05", da Poly Haven (CC0 1.0).
+
+Animais e feras (dados/gente_bichos.js), CC BY 4.0
+  - "Bear", de Nyilonelycompany. https://sketchfab.com/3d-models/ce0d5eb86cf5459bb6bd20244cb44b27
+  - "Pig", de bokadigimon. https://sketchfab.com/3d-models/6d78fe9cec03483ba6d3e4ff30dc6265
+  - "Cow frame test", de Nyilonelycompany. https://sketchfab.com/3d-models/c5782e43dcf442718a25b49bed00f582
+  - "goat animation", de dinomaster. https://sketchfab.com/3d-models/6efcfd71eb54471da0ddeccc79336d80
+  - "Low Poly wolf", de manoeldarochadeoliveira. https://sketchfab.com/3d-models/c6baa6970e724c6a97d5e1ecb8823179
+  - "Hell Hound", de Mehrus. https://sketchfab.com/3d-models/23cc6fa23e6b41f49f3467986ca1e61e
+  - "Rat", de Mehrus. https://sketchfab.com/3d-models/978e06562faa4c95b842d451ed23338c
+  - "Spider - #3December2020 Day17", de LordDiego. https://sketchfab.com/3d-models/7503367b467c450c8ecb2789bef3eb1e
+  - "Bat animated character", de GoldGryphon. https://sketchfab.com/3d-models/5b3b856dbbb54e01987f5a1c272d49f2
+  - "European Dragon", de Nonexistent101. https://sketchfab.com/3d-models/82f393a2e6c048ad80c171ce3b3a7b87
+  - "Prowler Dragon Variant Rig", de SuperKapoo913. https://sketchfab.com/3d-models/7ee71aaf323d426bbbdf28d73d55bbd9
+  - "Four Legged Predator", de timsblends. https://sketchfab.com/3d-models/7f68f9daa698433299092bfecaae4e9e
+  - "Cheshire Manticore", de Spinnee. https://sketchfab.com/3d-models/f979f94f09f34d8b89d295e2470d8e44
+  - "Snake", de Magnus_Furberg. https://sketchfab.com/3d-models/c8ce54d20c8e4169b0a8f0975e90f254
+  - "White Horse", de VapTor. https://sketchfab.com/3d-models/fbdc9eeed40549829d7ccd25054a1171
+  - "Chicken- Free", de animated3d.us. https://sketchfab.com/3d-models/f0acb761248b489689ef87c726d43959
+  - "Crow", de alexanders823. https://sketchfab.com/3d-models/d5a9b0df4da3493688b63ce42c8a83e2
+  - "Deer", de TyVtuber. https://sketchfab.com/3d-models/06598a376fb64c909a69dbfb9fe28d84
+
+Movimentos novos (dados/andar.js), capturados de pessoas reais
+  100STYLE, de Ian Mason e colegas, CC BY 4.0. https://zenodo.org/records/8127870
+  CMU Graphics Lab Motion Capture Database, uso livre. https://mocap.cs.cmu.edu (conversão BVH de Bruce Hahne, cgspeed)
+  Universal Animation Library, de Quaternius, CC0 1.0: corrida forte (Sprint_Loop), com o tronco mais em pé
+
+Texturas, plantas, rochas e móveis (dados/texturas.js, plantas.js e objetos.js), CC0 1.0
+  Poly Haven (https://polyhaven.com), chão e paredes: forrest_ground_01, forest_leaves_03, brown_mud_dry, rock_face_03,
+  coast_sand_01, brown_mud_leaves_01, burned_ground_01, cobblestone_floor_07, aerial_mud_1, white_plaster_rough_01,
+  stone_wall, rock_wall_08, medieval_blocks_03, roof_07, grey_roof_01, reed_roof_04, dark_wooden_planks, rough_wood,
+  medieval_wood, rock_wall_16, large_grey_tiles, rough_linen, metal_plate_02, mossy_stone_wall, mossy_rock.
+  Poly Haven, plantas, cascas e rochas: fern_02, weed_plant_02, nettle_plant, grass_medium_02, periwinkle_plant,
+  dandelion_01, celandine_01, bark_brown_02, jolcham_oak_bark_01, bark_willow, pine_bark, japanese_sycamore,
+  namaqualand_boulder_02, 03 e 05, rock_07, rock_09.
+  Poly Haven, móveis e objetos: wine_barrel_01, treasure_chest, GothicBed_01, WoodenTable_01, round_wooden_table_01,
+  gallinera_chair, wooden_bookshelf_worn, GothicCabinet_01, GothicCommode_01, gothic_statue, large_castle_door,
+  wooden_crate_02, wooden_stool_01, wooden_bucket_01, brass_candleholders, brass_goblets, wooden_bowl_01, jug_01,
+  ceramic_vase_04, ceramic_pot, brass_pot_01, fancy_picture_frame_01, kite_shield, cross_pein_hammer, wooden_axe_02,
+  marble_bust_01, lion_head, bull_head, wooden_ladder, spinning_wheel_01, wooden_lantern_01, dining_chair_02,
+  horse_statue_01, book_encyclopedia_set_01.
+  ambientCG (https://ambientcg.com): Snow010A, LeafSet004, 014, 016 e 024, Foliage003.
+
+Protagonista da versão 28 (dados/gente_heroi.js) e o rosto e o cabelo dele nas outras idades (dados/gente_vila.js), CC BY 4.0
+  "Blue-Sword-Man", de ricky745464e65. https://sketchfab.com/3d-models/blue-sword-man-f76e01e2db81461a9a4e7f00bdb6cb56
+  Licença: https://creativecommons.org/licenses/by/4.0/  Obrigatório manter este crédito.
+  Mudanças: espada retirada, roupa recolorida de preto com detalhes vermelhos, malha reduzida, esqueleto do jogo e expressões
+  novas; o rosto e o cabelo foram adaptados para o bebê, a criança e o jovem.
+Família, Daichi e moradores da vila do prólogo: corpo de base do MakeHuman, CC0 1.0, com roupas feitas para o jogo.
+A Akari jovem usa o rosto e o cabelo do mesmo modelo da Akari, já descrito neste arquivo, com corpo do MakeHuman e o
+  "medieval dress", de Punkduck (coleção do MakeHuman), CC BY 4.0. A menina da vila parte do mesmo modelo da Akari.
+
+Animações da versão 30 (dados/espada.js, dados/andar.js)
+  Mesh2Motion, CC0 1.0. https://github.com/scottpetrovic/mesh2motion-app (passo de lado, andar para trás, minerar, martelar).
+  Universal Animation Library, de Quaternius, CC0 1.0. https://quaternius.com (andar, correr, espada).
+  Rachar lenha, tora e pedra dos trabalhadores: feitos para o jogo.
+Vila, casas por dentro, berço, brinquedos e passarinho do prólogo: feitos por código, com as texturas já listadas aqui.
+
+Prólogo: músicas, sons e vozes
+  Quatro músicas compostas para este jogo (ferramentas/audio/prologo/musica.py), tocadas com amostras de
+  VSCO 2 Community Edition, de Versilian Studios, CC0 1.0 (https://github.com/sgossner/VSCO-2-CE), e do
+  Salamander Grand Piano, de Alexander Holm, CC BY 3.0.
+  Vozes (dados/som_voz_historia.js): geradas para este jogo com Style-Bert-VITS2 e modelos do AivisHub, licença ACML 1.0:
+  Lux, de Lami (Kurogami jovem); みちのくあいり, de Kozukata Gakuen Project (Kurogami criança, Akari e menino); 凛音エル, de kokuren e
+  Dennou Tenshi Kogyo (Hana, moradoras e menina); 阿井田 茂, de Furuyama Kirio (Haruto); 澤原 玄二郎, de Furuyama Kirio (Daichi e moradores).
+  Risadas (ferramentas/audio/prologo/risos.py): gravações do Freesound, todas CC0 1.0, ajustadas no tom e no volume:
+  203719 "Laughing male.aif", de bwav (Haruto); 119459 "Male Laughter.wav", de Eneasz (Daichi); 238638 "Female Genuine Laughter", de
+  MadamVicious (Hana); 144823 "laughter_13yo_femail_short.wav", de Zabuhailo (Akari); 365632 "Boy or Young Child Laughing", de OBXJohn
+  (Kurogami criança); 371302 "C2_baby-laughing-04.mp3", de Iamgiorgio (bebê). https://freesound.org
+  Passarinho da janela: feito por cálculo (ferramentas/audio/prologo/ave.py).
+
+Músicas, ambientes e vozes de criaturas: audio/CREDITOS.txt e AUDIO-JP.md.
+
+Feitos por código neste projeto: céu, nuvens, grama, magias, fogo, trama dos tecidos, vitrais, tapetes, estandartes,
+gosma, olho do vazio, cruzes dos túmulos e a edição dos momentos de sentimento (js/alma.js).
+Small Magic, Forspoken e Final Fantasy XVI serviram só de referência de clima e de ritmo. Nada foi extraído deles.
+
+Versão 31
+  Magias de Aqua, Terra e Ventus, ícones, campo de provas e os 13 cenários das masmorras: feitos por código neste projeto, com as
+  texturas, estátuas e móveis já listados acima. A cabeça do Dragão das Marés usa o dragão já listado acima.
+  Sons das magias novas: misturas das gravações já creditadas em audio/CREDITOS.txt, mais síntese (ferramentas/audio/banco31.py).
+  Vozes dos versos: mesmo sintetizador das outras vozes (AUDIO-JP.md).
+
+Versão 32 (capítulo 2, A Queda da Vila)
+  Floresta, acampamento, cabana, túmulos, ruínas, marca, painéis e efeitos das lutas: feitos por código neste projeto, com os modelos,
+  as texturas e as animações já listados acima. Nenhum modelo, textura ou gravação nova de fora entrou.
+  Vozes (dados/som_voz_hist2.js, 116 falas): geradas para este jogo com Style-Bert-VITS2 e modelos do AivisHub, licença ACML 1.0:
+  Lux, de Lami (Kurogami e um goblin); 阿井田 茂, de Furuyama Kirio (Asahiro, Haruto, o carregador, o soldado de elite e o Rei Demônio);
+  澤原 玄二郎, de Furuyama Kirio (Gantetsu, general, demônio e moradores); みちのくあいり, de Kozukata Gakuen Project (Mizuki);
+  凛音エル, de kokuren e Dennou Tenshi Kogyo (Hana e moradoras); ろてじん 長老ボイス, de Rotejin (um goblin).
+  Receita: ferramentas/audio/cap2.
+
+Só no vídeo do trailer (não entra no jogo)
+  "Hour of the Witch", de Scott Buckley, CC BY 4.0. https://www.scottbuckley.com.au  Crédito na tela final do vídeo.
+
+Fontes de letra (pasta fontes/), todas SIL Open Font License 1.1
+  marcellus: Marcellus, de Brian J. Bonislawsky (Astigmatic).  texto e texto-forte: Alegreya Sans, de The Alegreya Sans Project Authors.
+  titulo: UnifrakturCook, de j. 'mach' wust e Peter Wiegel.  kanji: Noto Serif CJK JP, da Adobe.
+
+Versão 33 (5 amigos e convite por link)
+Nenhum asset novo. Serviço externo usado só por quem cria ou abre um link: PeerServer público (0.peerjs.com, projeto
+PeerJS, licença MIT); nenhum código dele foi copiado para o jogo. STUN públicos do Google e da Cloudflare.
